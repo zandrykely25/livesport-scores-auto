@@ -25,7 +25,7 @@ def sauvegarder_memoire(memoire):
         json.dump(memoire, f, indent=2, ensure_ascii=False)
 
 def publier_facebook(message):
-        url = "https" + "://graph." + "facebook" + ".com/" + f"{FB_PAGE_ID}/feed"
+    url = "https" + "://graph." + "facebook" + ".com/" + f"{FB_PAGE_ID}/feed"
     payload = {"message": message, "access_token": FB_PAGE_TOKEN}
     r = requests.post(url, data=payload, timeout=15)
     print(f"Publication FB ({r.status_code}) : {message[:40]}...")
