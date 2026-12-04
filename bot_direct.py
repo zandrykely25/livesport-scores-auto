@@ -13,7 +13,7 @@ HEADERS = {"X-Api-Key": SPORTAPI_KEY}
 
 def lire_texte(val, defaut=""):
     if isinstance(val, dict):
-        return str(val.get("name") or val.get("short") or defaut)
+        return str(val.get("name") or val.get("short") or val.get("type") or defaut)
     return str(val) if val is not None else defaut
 
 def charger_memoire():
@@ -33,7 +33,7 @@ def publier_facebook(message):
     url = "https" + "://graph." + "facebook" + ".com/" + f"{FB_PAGE_ID}/feed"
     payload = {"message": message, "access_token": FB_PAGE_TOKEN}
     r = requests.post(url, data=payload, timeout=15)
-    print(f"Publication FB ({r.status_code}) : {message[:40]}...")
+    print(f"Publication FB ({r.status_code}) : {r.text[:100]}")
 
 def recuperer_matchs_du_jour():
     date_jour = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -51,7 +51,11 @@ def verifier_direct():
     print(f"Matchs trouvés aujourd'hui : {len(matchs)}")
     changements = False
 
-    statuts_en_cours = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "FIRST_HALF", "SECOND_HALF", "HALF_TIME"]
+    statuts_trouves = set()
+    statuts_en_cours = [
+        "1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "INPROGRESS",
+        "STARTED", "FIRST_HALF", "SECOND_HALF", "HALF_TIME", "1ST_HALF", "2ND_HALF"
+    ]
 
     for match in matchs:
         if not isinstance(match, dict):
@@ -61,7 +65,8 @@ def verifier_direct():
         if not match_id:
             continue
 
-        status = lire_texte(match.get("status", "")).upper()
+        status = lire_texte(match.get("status", "")).upper().strip()
+        statuts_trouves.add(status)
         if status not in statuts_en_cours:
             continue
 
@@ -80,7 +85,7 @@ def verifier_direct():
             memoire[match_id] = []
 
         # 1. DÉBUT DU MATCH
-        if status in ["1H", "LIVE", "IN_PLAY", "FIRST_HALF"] and "START" not in memoire[match_id]:
+        if status in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and "START" not in memoire[match_id]:
             msg = (
                 f"⏱️ COUP D'ENVOI | {ligue.upper()}\n\n"
                 f"🏟️ {domicile} vs {exterieur}\n"
@@ -152,9 +157,10 @@ def verifier_direct():
                 memoire[match_id].append(cle_ev)
                 changements = True
 
+    print("Statuts vus aujourd'hui :", list(statuts_trouves))
     if changements:
         sauvegarder_memoire(memoire)
 
 if __name__ == "__main__":
     verifier_direct()
-        
+                    
