@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import requests
 from datetime import datetime, timezone
@@ -11,10 +12,42 @@ FICHIER_MEMOIRE = "direct_vus.json"
 BASE_URL = "https://" + "sportapi.ai/api"
 HEADERS = {"X-Api-Key": SPORTAPI_KEY}
 
+# Liste des championnats autorisés (vous pouvez ajouter ou retirer des noms ici)
+LIGUES_AUTORISEES = [
+    "premier league",
+    "ligue 1",
+    "la liga",
+    "laliga",
+    "serie a",
+    "bundesliga",
+    "champions league",
+    "europa league",
+    "conference league",
+    "world cup",
+    "coupe du monde",
+    "euro",
+    "africa cup",
+    "can",
+    "nations league",
+    "fa cup",
+    "copa del rey",
+    "coupe de france",
+    "coppa italia",
+    "dfb pokal"
+]
+
 def lire_texte(val, defaut=""):
     if isinstance(val, dict):
         return str(val.get("name") or val.get("short") or val.get("type") or defaut)
     return str(val) if val is not None else defaut
+
+def nettoyer_hashtag(texte):
+    propre = re.sub(r'[^a-zA-Z0-9À-ÿ]', '', texte)
+    return f"#{propre.upper()}" if propre else "#FOOTBALL"
+
+def est_ligue_autorisee(nom_ligue):
+    nom_min = nom_ligue.lower()
+    return any(mot in nom_min for mot in LIGUES_AUTORISEES)
 
 def charger_memoire():
     if os.path.exists(FICHIER_MEMOIRE):
@@ -51,7 +84,7 @@ def verifier_direct():
     print(f"Matchs trouvés aujourd'hui : {len(matchs)}")
     changements = False
 
-    statuts_trouves = set()
+    mention_page = f"@[{FB_PAGE_ID}]"
     statuts_en_cours = [
         "1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "INPROGRESS",
         "STARTED", "FIRST_HALF", "SECOND_HALF", "HALF_TIME", "1ST_HALF", "2ND_HALF"
@@ -66,11 +99,14 @@ def verifier_direct():
             continue
 
         status = lire_texte(match.get("status", "")).upper().strip()
-        statuts_trouves.add(status)
         if status not in statuts_en_cours:
             continue
 
-        ligue = lire_texte(match.get("league") or match.get("tournament"), "Football")
+        ligue = lire_texte(match.get("league") or match.get("tournament") or match.get("competition"), "")
+        if not ligue or not est_ligue_autorisee(ligue):
+            continue
+
+        tag_ligue = nettoyer_hashtag(ligue)
         domicile = lire_texte(match.get("home_team") or match.get("homeTeam") or (match.get("teams", {}).get("home") if isinstance(match.get("teams"), dict) else None), "Équipe A")
         exterieur = lire_texte(match.get("away_team") or match.get("awayTeam") or (match.get("teams", {}).get("away") if isinstance(match.get("teams"), dict) else None), "Équipe B")
 
@@ -87,10 +123,10 @@ def verifier_direct():
         # 1. DÉBUT DU MATCH
         if status in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and "START" not in memoire[match_id]:
             msg = (
-                f"⏱️ COUP D'ENVOI | {ligue.upper()}\n\n"
+                f"⏱️ COUP D'ENVOI | {tag_ligue}\n\n"
                 f"🏟️ {domicile} vs {exterieur}\n"
                 f"📊 Score : {domicile} 0 - 0 {exterieur}\n\n"
-                f"📲 Suivez le direct sur Live Sport TV\n\n"
+                f"📲 Suivez le direct sur {mention_page}\n\n"
                 f"#Football #Direct #LiveSportTV"
             )
             publier_facebook(msg)
@@ -100,10 +136,10 @@ def verifier_direct():
         # 2. MI-TEMPS
         if status in ["HT", "HALF_TIME"] and "HT" not in memoire[match_id]:
             msg = (
-                f"⏸️ MI-TEMPS | {ligue.upper()}\n\n"
+                f"⏸️ MI-TEMPS | {tag_ligue}\n\n"
                 f"🏟️ Pause à la mi-temps dans cette rencontre.\n"
                 f"📊 {domicile} {score_dom} - {score_ext} {exterieur}\n\n"
-                f"📲 Restez connectés sur Live Sport TV\n\n"
+                f"📲 Restez connectés sur {mention_page}\n\n"
                 f"#Football #MiTemps #LiveSportTV"
             )
             publier_facebook(msg)
@@ -134,13 +170,13 @@ def verifier_direct():
 
             if "goal" in ev_type or "penalty" in ev_detail or "penalty" in ev_type:
                 if "missed" in ev_detail or "missed" in ev_type:
-                    entete = f"❌ PENALTY RATÉ | {ligue.upper()}"
+                    entete = f"❌ PENALTY RATÉ | {tag_ligue}"
                     details = f"⏱️ {minute}' — 👤 Tireur : {joueur} manque son penalty !"
                 elif "penalty" in ev_detail or "penalty" in ev_type:
-                    entete = f"⚽ BUT SUR PENALTY | {ligue.upper()}"
+                    entete = f"⚽ BUT SUR PENALTY | {tag_ligue}"
                     details = f"⏱️ {minute}' — 👤 Buteur : {joueur} (Pen.)"
                 else:
-                    entete = f"⚽ BUT EN DIRECT | {ligue.upper()}"
+                    entete = f"⚽ BUT EN DIRECT | {tag_ligue}"
                     details = f"⏱️ {minute}' — 👤 Buteur : {joueur}"
                     if passeur:
                         details += f"\n🎯 Passe décisive : {passeur}"
@@ -150,17 +186,16 @@ def verifier_direct():
                     f"🏟️ {domicile} {score_dom} - {score_ext} {exterieur}\n"
                     f"📊 Nouveau score : {score_dom} - {score_ext}\n"
                     f"{details}\n\n"
-                    f"📲 Toute l'actu foot sur Live Sport TV\n\n"
+                    f"📲 Toute l'actu foot sur {mention_page}\n\n"
                     f"#Football #ButEnDirect #LiveSportTV"
                 )
                 publier_facebook(msg)
                 memoire[match_id].append(cle_ev)
                 changements = True
 
-    print("Statuts vus aujourd'hui :", list(statuts_trouves))
     if changements:
         sauvegarder_memoire(memoire)
 
 if __name__ == "__main__":
     verifier_direct()
-                    
+    
