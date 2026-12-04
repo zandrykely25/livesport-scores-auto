@@ -11,6 +11,11 @@ FICHIER_MEMOIRE = "direct_vus.json"
 BASE_URL = "https://" + "sportapi.ai/api"
 HEADERS = {"X-Api-Key": SPORTAPI_KEY}
 
+def lire_texte(val, defaut=""):
+    if isinstance(val, dict):
+        return str(val.get("name") or val.get("short") or defaut)
+    return str(val) if val is not None else defaut
+
 def charger_memoire():
     if os.path.exists(FICHIER_MEMOIRE):
         with open(FICHIER_MEMOIRE, "r", encoding="utf-8") as f:
@@ -43,30 +48,39 @@ def recuperer_matchs_du_jour():
 def verifier_direct():
     memoire = charger_memoire()
     matchs = recuperer_matchs_du_jour()
+    print(f"Matchs trouvés aujourd'hui : {len(matchs)}")
     changements = False
 
-    statuts_en_cours = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY"]
+    statuts_en_cours = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "FIRST_HALF", "SECOND_HALF", "HALF_TIME"]
 
     for match in matchs:
+        if not isinstance(match, dict):
+            continue
+
         match_id = str(match.get("id", ""))
         if not match_id:
             continue
 
-        status = str(match.get("status", {}).get("short", match.get("status", ""))).upper()
+        status = lire_texte(match.get("status", "")).upper()
         if status not in statuts_en_cours:
             continue
 
-        ligue = match.get("league", {}).get("name", "Football")
-        domicile = match.get("home_team", {}).get("name", match.get("teams", {}).get("home", {}).get("name", "Équipe A"))
-        exterieur = match.get("away_team", {}).get("name", match.get("teams", {}).get("away", {}).get("name", "Équipe B"))
-        score_dom = match.get("score", {}).get("home", match.get("goals", {}).get("home", 0)) or 0
-        score_ext = match.get("score", {}).get("away", match.get("goals", {}).get("away", 0)) or 0
+        ligue = lire_texte(match.get("league") or match.get("tournament"), "Football")
+        domicile = lire_texte(match.get("home_team") or match.get("homeTeam") or (match.get("teams", {}).get("home") if isinstance(match.get("teams"), dict) else None), "Équipe A")
+        exterieur = lire_texte(match.get("away_team") or match.get("awayTeam") or (match.get("teams", {}).get("away") if isinstance(match.get("teams"), dict) else None), "Équipe B")
+
+        score_obj = match.get("score") if isinstance(match.get("score"), dict) else {}
+        goals_obj = match.get("goals") if isinstance(match.get("goals"), dict) else {}
+        score_dom = match.get("home_score") if match.get("home_score") is not None else (score_obj.get("home") if score_obj.get("home") is not None else goals_obj.get("home", 0))
+        score_ext = match.get("away_score") if match.get("away_score") is not None else (score_obj.get("away") if score_obj.get("away") is not None else goals_obj.get("away", 0))
+        score_dom = 0 if score_dom is None else score_dom
+        score_ext = 0 if score_ext is None else score_ext
 
         if match_id not in memoire:
             memoire[match_id] = []
 
         # 1. DÉBUT DU MATCH
-        if status in ["1H", "LIVE", "IN_PLAY"] and "START" not in memoire[match_id]:
+        if status in ["1H", "LIVE", "IN_PLAY", "FIRST_HALF"] and "START" not in memoire[match_id]:
             msg = (
                 f"⏱️ COUP D'ENVOI | {ligue.upper()}\n\n"
                 f"🏟️ {domicile} vs {exterieur}\n"
@@ -79,7 +93,7 @@ def verifier_direct():
             changements = True
 
         # 2. MI-TEMPS
-        if status == "HT" and "HT" not in memoire[match_id]:
+        if status in ["HT", "HALF_TIME"] and "HT" not in memoire[match_id]:
             msg = (
                 f"⏸️ MI-TEMPS | {ligue.upper()}\n\n"
                 f"🏟️ Pause à la mi-temps dans cette rencontre.\n"
@@ -100,21 +114,24 @@ def verifier_direct():
                 events = ev_data if isinstance(ev_data, list) else ev_data.get("data", [])
 
         for idx, ev in enumerate(events):
-            ev_type = str(ev.get("type", "")).lower()
-            ev_detail = str(ev.get("detail", "")).lower()
-            minute = ev.get("minute", ev.get("time", {}).get("elapsed", "?"))
-            joueur = ev.get("player", {}).get("name", ev.get("player_name", "Joueur"))
-            passeur = ev.get("assist", {}).get("name", ev.get("assist_name", ""))
+            if not isinstance(ev, dict):
+                continue
+
+            ev_type = lire_texte(ev.get("type", "")).lower()
+            ev_detail = lire_texte(ev.get("detail", "")).lower()
+            minute = ev.get("minute") or (ev.get("time", {}).get("elapsed") if isinstance(ev.get("time"), dict) else "?")
+            joueur = lire_texte(ev.get("player") or ev.get("player_name"), "Joueur")
+            passeur = lire_texte(ev.get("assist") or ev.get("assist_name"), "")
 
             cle_ev = f"EV_{idx}_{minute}_{ev_type}"
             if cle_ev in memoire[match_id]:
                 continue
 
-            if "goal" in ev_type or "penalty" in ev_detail:
-                if "missed" in ev_detail:
+            if "goal" in ev_type or "penalty" in ev_detail or "penalty" in ev_type:
+                if "missed" in ev_detail or "missed" in ev_type:
                     entete = f"❌ PENALTY RATÉ | {ligue.upper()}"
                     details = f"⏱️ {minute}' — 👤 Tireur : {joueur} manque son penalty !"
-                elif "penalty" in ev_detail:
+                elif "penalty" in ev_detail or "penalty" in ev_type:
                     entete = f"⚽ BUT SUR PENALTY | {ligue.upper()}"
                     details = f"⏱️ {minute}' — 👤 Buteur : {joueur} (Pen.)"
                 else:
@@ -140,4 +157,4 @@ def verifier_direct():
 
 if __name__ == "__main__":
     verifier_direct()
-  
+        
