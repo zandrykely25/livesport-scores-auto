@@ -29,25 +29,40 @@
   "18853789": [
     "START"
   ],
-  "19012689": [
-    "START"
-  ],
-  "19012690": [
-    "START",
-    "SCORE_0_1"
-  ],
-  "18840016": [
-    "START",
-    "SCORE_0_1"
-  ],
-  "18862571": [
-    "START",
-    "SCORE_1_0"
-  ],
-  "18840015": [
-    "START"
-  ],
-  "18888918": [
-    "START"
-  ]
+  "19012689": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 1
+  },
+  "19012690": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 1
+  },
+  "18840016": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 2
+  },
+  "18862571": {
+    "start": true,
+    "ht": false,
+    "dom": 1,
+    "ext": 0
+  },
+  "18840015": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0
+  },
+  "18888918": {
+    "start": true,
+    "ht": false,
+    "dom": 1,
+    "ext": 0
+  }
 }
