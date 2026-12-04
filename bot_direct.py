@@ -45,11 +45,49 @@ def obtenir_hashtag_competition(nom_ligue, domicile="", exterieur=""):
             return DIESE + tag
     return None
 
+def obtenir_minute_match(match, status):
+    minute_api = match.get("minute") or match.get("elapsed")
+    if isinstance(match.get("time"), dict):
+        minute_api = minute_api or match["time"].get("elapsed") or match["time"].get("minute")
+    if minute_api and str(minute_api).isdigit():
+        return f"{minute_api}'"
+
+    debut_val = match.get("start_timestamp") or match.get("timestamp") or match.get("date") or match.get("start_time") or match.get("commence_time")
+    if debut_val:
+        try:
+            maintenant = datetime.now(timezone.utc)
+            if isinstance(debut_val, (int, float)) or str(debut_val).isdigit():
+                dt_debut = datetime.fromtimestamp(int(debut_val), tz=timezone.utc)
+            else:
+                dt_debut = datetime.fromisoformat(str(debut_val).replace("Z", "+00:00"))
+                if dt_debut.tzinfo is None:
+                    dt_debut = dt_debut.replace(tzinfo=timezone.utc)
+
+            ecart_min = int((maintenant - dt_debut).total_seconds() // 60)
+            if ecart_min >= 0:
+                if status in ["1H", "FIRST_HALF", "1ST_HALF"]:
+                    return "45+'" if ecart_min > 45 else f"{max(1, ecart_min)}'"
+                elif status in ["2H", "SECOND_HALF", "2ND_HALF"]:
+                    min_2h = ecart_min - 15
+                    if min_2h < 46:
+                        min_2h = 46
+                    return "90+'" if min_2h > 90 else f"{min_2h}'"
+                elif status in ["ET", "EXTRA_TIME"]:
+                    min_et = ecart_min - 25
+                    return f"{max(91, min_et)}'"
+                else:
+                    return f"{min(90, max(1, ecart_min))}'"
+        except Exception:
+            pass
+    return ""
+
 def charger_memoire():
     if os.path.exists(FICHIER_MEMOIRE):
         with open(FICHIER_MEMOIRE, "r", encoding="utf-8") as f:
-            try: return json.load(f)
-            except json.JSONDecodeError: return {}
+            try:
+                return json.load(f)
+            except json.JSONDecodeError:
+                return {}
     return {}
 
 def sauvegarder_memoire(memoire):
@@ -64,7 +102,8 @@ def publier_facebook(message):
 def recuperer_matchs_du_jour():
     date_jour = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     r = requests.get(f"{BASE_URL}/fixtures/date/{date_jour}", headers=HEADERS, timeout=15)
-    if r.status_code != 200: return []
+    if r.status_code != 200:
+        return []
     data = r.json()
     return data if isinstance(data, list) else data.get("data", data.get("fixtures", []))
 
@@ -76,78 +115,77 @@ def verifier_direct():
     statuts_en_cours = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "SECOND_HALF", "HALF_TIME", "1ST_HALF", "2ND_HALF"]
 
     for match in matchs:
-        if not isinstance(match, dict): continue
+        if not isinstance(match, dict):
+            continue
         match_id = str(match.get("id", ""))
-        if not match_id: continue
+        if not match_id:
+            continue
         status = lire_texte(match.get("status", "")).upper().strip()
-        if status not in statuts_en_cours: continue
+        if status not in statuts_en_cours:
+            continue
 
         ligue = lire_texte(match.get("league") or match.get("tournament") or match.get("competition") or match.get("league_name"), "")
         domicile = lire_texte(match.get("home_team") or match.get("homeTeam") or (match.get("teams", {}).get("home") if isinstance(match.get("teams"), dict) else None), "Équipe A").upper()
         exterieur = lire_texte(match.get("away_team") or match.get("awayTeam") or (match.get("teams", {}).get("away") if isinstance(match.get("teams"), dict) else None), "Équipe B").upper()
 
         tag_ligue = obtenir_hashtag_competition(ligue, domicile, exterieur)
-        if not tag_ligue: continue
+        if not tag_ligue:
+            continue
 
         score_obj = match.get("score") if isinstance(match.get("score"), dict) else {}
         goals_obj = match.get("goals") if isinstance(match.get("goals"), dict) else {}
         score_dom = int(match.get("home_score") if match.get("home_score") is not None else (score_obj.get("home") if score_obj.get("home") is not None else goals_obj.get("home", 0)) or 0)
         score_ext = int(match.get("away_score") if match.get("away_score") is not None else (score_obj.get("away") if score_obj.get("away") is not None else goals_obj.get("away", 0)) or 0)
 
-        if match_id not in memoire: memoire[match_id] = []
+        if match_id not in memoire or isinstance(memoire[match_id], list):
+            anciens_tags = memoire.get(match_id, []) if isinstance(memoire.get(match_id), list) else []
+            memoire[match_id] = {
+                "start": "START" in anciens_tags,
+                "ht": "HT" in anciens_tags,
+                "dom": 0,
+                "ext": 0
+            }
 
-        if status in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and "START" not in memoire[match_id]:
+        etat = memoire[match_id]
+
+        if status in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat.get("start"):
             msg = f"⏱️ COUP D'ENVOI | {tag_ligue}\n\n🏟️ {domicile} vs {exterieur}\n📊 Score : {domicile} 0 - 0 {exterieur}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct"
             publier_facebook(msg)
-            memoire[match_id].append("START")
+            etat["start"] = True
             changements = True
 
-        if status in ["HT", "HALF_TIME"] and "HT" not in memoire[match_id]:
+        if status in ["HT", "HALF_TIME"] and not etat.get("ht"):
             msg = f"⏸️ MI-TEMPS | {tag_ligue}\n\nC'est la pause à la mi-temps dans cette rencontre !\n🏟️ {domicile} vs {exterieur}\n📊 Score : {domicile} {score_dom} - {score_ext} {exterieur}\n\n📲 Restez connectés pour la seconde période sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}MiTemps"
             publier_facebook(msg)
-            memoire[match_id].append("HT")
+            etat["ht"] = True
             changements = True
 
-        events = match.get("events") or match.get("incidents") or match.get("goal_scorers") or []
-        if not events:
-            for ep in ["events", "incidents"]:
-                r_ev = requests.get(f"{BASE_URL}/fixtures/{match_id}/{ep}", headers=HEADERS, timeout=10)
-                if r_ev.status_code == 200:
-                    ev_data = r_ev.json()
-                    events = ev_data if isinstance(ev_data, list) else ev_data.get("data", [])
-                    if events: break
+        ancien_dom = etat.get("dom", 0)
+        ancien_ext = etat.get("ext", 0)
 
-        but_publie = False
-        for idx, ev in enumerate(events):
-            if not isinstance(ev, dict): continue
-            ev_type = lire_texte(ev.get("type") or ev.get("incidentType"), "").lower()
-            ev_detail = lire_texte(ev.get("detail") or ev.get("incidentClass"), "").lower()
-            minute = ev.get("minute") or ev.get("time") or (ev.get("time", {}).get("elapsed") if isinstance(ev.get("time"), dict) else "")
-            joueur = lire_texte(ev.get("player") or ev.get("player_name") or ev.get("scorer"), "").strip()
-            passeur = lire_texte(ev.get("assist") or ev.get("assist_name") or ev.get("assist1"), "").strip()
+        if score_dom != ancien_dom or score_ext != ancien_ext:
+            minute_str = obtenir_minute_match(match, status)
+            bloc_minute = f" ({minute_str})" if minute_str else ""
 
-            cle_ev = f"EV_{idx}_{minute}_{ev_type}"
-            if cle_ev in memoire[match_id]: continue
-
-            if "goal" in ev_type or "penalty" in ev_detail or "penalty" in ev_type:
-                details = f"⏱️ {minute}'" if minute else ""
-                if joueur and joueur.lower() not in ["none", "null", "joueur"]:
-                    details += f" — 👤 Buteur : {joueur}" if details else f"👤 Buteur : {joueur}"
-                if passeur and passeur.lower() not in ["none", "null"]:
-                    details += f"\n🎯 Passe décisive : {passeur}"
-                entete = f"❌ PENALTY RATÉ | {tag_ligue}" if "missed" in ev_detail or "missed" in ev_type else f"⚽ BUT EN DIRECT | {tag_ligue}"
-                bloc = f"{details}\n" if details else ""
-                msg = f"{entete}\n\n🏟️ {domicile} {score_dom} - {score_ext} {exterieur}\n📊 Score : {score_dom} - {score_ext}\n{bloc}\n📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
+            if score_dom > ancien_dom:
+                msg = (
+                    f"⚽ BUT POUR {domicile}{bloc_minute} | {tag_ligue}\n"
+                    f"🚩 {domicile} {score_dom}-{score_ext} {exterieur}\n"
+                    f"📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n"
+                    f"{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
+                )
                 publier_facebook(msg)
-                memoire[match_id].extend([cle_ev, f"SCORE_{score_dom}_{score_ext}"])
-                but_publie = True
-                changements = True
+            elif score_ext > ancien_ext:
+                msg = (
+                    f"⚽ BUT POUR {exterieur}{bloc_minute} | {tag_ligue}\n"
+                    f"🚩 {domicile} {score_dom}-{score_ext} {exterieur}\n"
+                    f"📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n"
+                    f"{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
+                )
+                publier_facebook(msg)
 
-        cle_score = f"SCORE_{score_dom}_{score_ext}"
-        if (score_dom + score_ext) > 0 and not but_publie and cle_score not in memoire[match_id]:
-            msg = f"⚽ BUT EN DIRECT | {tag_ligue}\n\n🏟️ {domicile} {score_dom} - {score_ext} {exterieur}\n📊 Score : {score_dom} - {score_ext}\n\n📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
-            publier_facebook(msg)
-            memoire[match_id].append(cle_score)
+            etat["dom"] = score_dom
+            etat["ext"] = score_ext
             changements = True
 
     if changements:
@@ -155,3 +193,4 @@ def verifier_direct():
 
 if __name__ == "__main__":
     verifier_direct()
+               
