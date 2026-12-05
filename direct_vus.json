@@ -1327,14 +1327,34 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095236867578897",
+        "eq": "MANCHESTER CITY",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18888921": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095236885578897",
+        "eq": "BARCELONA",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   }
 }
