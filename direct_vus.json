@@ -1286,8 +1286,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095237035578897",
+        "eq": "LORIENT",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862580": {
     "start": true,
