@@ -1113,7 +1113,7 @@
   "18862572": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 1,
     "posts": [
       {
@@ -1121,6 +1121,15 @@
         "pid": "1502491749612223_122095117803578897",
         "eq": "WERDER BREMEN",
         "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095121679578897",
+        "eq": "EINTRACHT FRANKFURT",
+        "sd": 1,
         "se": 1,
         "min": "",
         "ok": false
