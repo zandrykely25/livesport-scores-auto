@@ -577,7 +577,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -603,6 +603,15 @@
         "eq": "ROCHDALE",
         "sd": 2,
         "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095089459578897",
+        "eq": "NEWPORT COUNTY",
+        "sd": 2,
+        "se": 2,
         "min": "",
         "ok": false
       }
@@ -735,7 +744,7 @@
     "start": true,
     "ht": false,
     "dom": 6,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -799,6 +808,15 @@
         "se": 1,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 7,
+        "pid": "1502491749612223_122095089441578897",
+        "eq": "CARLISLE UNITED",
+        "sd": 6,
+        "se": 2,
+        "min": "",
+        "ok": false
       }
     ]
   },
@@ -858,7 +876,7 @@
   "18862629": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 1,
     "posts": [
       {
@@ -875,6 +893,15 @@
         "pid": "1502491749612223_122095077471578897",
         "eq": "IPSWICH TOWN",
         "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095089495578897",
+        "eq": "LEEDS UNITED",
+        "sd": 2,
         "se": 1,
         "min": "",
         "ok": false
@@ -927,8 +954,18 @@
   "18862630": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 2,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095089549578897",
+        "eq": "MANCHESTER UNITED",
+        "sd": 2,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   }
 }
