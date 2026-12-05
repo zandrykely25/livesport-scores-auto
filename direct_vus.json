@@ -1008,7 +1008,7 @@
     "start": true,
     "ht": false,
     "dom": 1,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -1016,6 +1016,15 @@
         "eq": "FROSINONE",
         "sd": 1,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095101849578897",
+        "eq": "INTER MILAN",
+        "sd": 1,
+        "se": 1,
         "min": "",
         "ok": false
       }
