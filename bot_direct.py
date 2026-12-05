@@ -70,45 +70,10 @@ def obtenir_minute_match(match, status):
         except Exception: pass
     return ""
 
-
 def publier_facebook(message):
     r = requests.post(f"{GRAPH_URL}/{FB_PAGE_ID}/feed", data={"message": message, "access_token": FB_PAGE_TOKEN}, timeout=15)
     print(f"Publication FB ({r.status_code}) : {r.text[:80]}")
     return r.json().get("id") if r.status_code == 200 else None
-
-def modifier_facebook(post_id, message):
-    r = requests.post(f"{GRAPH_URL}/{post_id}", data={"message": message, "access_token": FB_PAGE_TOKEN}, timeout=15)
-    print(f"Modification FB ({r.status_code}) : {r.text[:80]}")
-    return r.status_code == 200
-
-def msg_but(eq, dom, s_dom, s_ext, ext, tag, min_s="", buteur="", passeur=""):
-    b_min = f" ({min_s})" if min_s else ""
-    det = f"👤 Buteur : {buteur}" + (f" (🎯 Passe : {passeur})" if passeur else "") + "\n" if buteur else ""
-    return f"⚽ BUT POUR {eq}{b_min} | {tag}\n🚩 Direct : {dom} {s_dom}-{s_ext} {ext}\n{det}📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
-def get_buts_api(match, match_id):
-    evs = match.get("events") or match.get("incidents") or []
-    if not evs:
-        for ep in [f"fixtures/{match_id}/events", f"fixtures/{match_id}/incidents", f"fixtures/{match_id}"]:
-            r = requests.get(f"{BASE_URL}/{ep}", headers=HEADERS, timeout=10)
-            if r.status_code == 200:
-                d = r.json()
-                evs = d if isinstance(d, list) else (d.get("events") or d.get("incidents") or d.get("data") or [])
-                if evs: break
-    buts = []
-    for e in evs:
-        if not isinstance(e, dict): continue
-        t = lire_texte(e.get("type") or e.get("incidentType"), "").lower()
-        det = lire_texte(e.get("detail") or e.get("incidentClass"), "").lower()
-        if "goal" in t and "missed" not in det and "disallowed" not in det:
-            m = e.get("minute") or e.get("time") or (e.get("time", {}).get("elapsed") if isinstance(e.get("time"), dict) else "")
-            j = lire_texte(e.get("player") or e.get("player_name") or e.get("scorer"), "").strip()
-            p = lire_texte(e.get("assist") or e.get("assist_name") or e.get("assist1"), "").strip()
-            buts.append({
-                "minute": f"{m}'" if str(m).isdigit() else str(m),
-                "buteur": "" if j.lower() in ["none", "null", "joueur", "unknown"] else j,
-                "passeur": "" if p.lower() in ["none", "null", "unknown"] else p
-            })
-    return buts
 
 def verifier_direct():
     memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
@@ -145,36 +110,16 @@ def verifier_direct():
             anc = memoire.get(mid, []) if isinstance(memoire.get(mid), list) else []
             memoire[mid] = {"start": "START" in anc, "ht": "HT" in anc, "dom": 0, "ext": 0, "posts": []}
         etat = memoire[mid]
-        etat.setdefault("posts", [])
 
         if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
-             m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
-             if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
-                 publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
-             etat["start"] = True; changements = True
-                   
+            m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
+            if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
+                publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
+            etat["start"] = True; changements = True
 
         if st in ["HT", "HALF_TIME"] and not etat["ht"]:
             publier_facebook(f"⏸️ MI-TEMPS | {tag}\n\nC'est la pause à la mi-temps dans cette rencontre !\n🏟️ {dom} vs {ext}\n📊 Score : {dom} {s_dom} - {s_ext} {ext}\n\n📲 Restez connectés pour la seconde période sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}MiTemps")
             etat["ht"] = True; changements = True
-
-        if s_dom != etat["dom"] or s_ext != etat["ext"]:
-            min_s = obtenir_minute_match(m, st)
-            eq = dom if s_dom > etat["dom"] else (ext if s_ext > etat["ext"] else "")
-            if eq:
-                pid = publier_facebook(msg_but(eq, dom, s_dom, s_ext, ext, tag, min_s))
-                if pid:
-                    etat["posts"].append({"idx": (s_dom + s_ext) - 1, "pid": pid, "eq": eq, "sd": s_dom, "se": s_ext, "min": min_s, "ok": False})
-            etat["dom"], etat["ext"], changements = s_dom, s_ext, True
-
-        a_maj = [p for p in etat["posts"] if not p.get("ok")]
-        if a_maj:
-            buts_api = get_buts_api(m, mid)
-            for p in a_maj:
-                if p["idx"] < len(buts_api) and buts_api[p["idx"]]["buteur"]:
-                    b = buts_api[p["idx"]]
-                    if modifier_facebook(p["pid"], msg_but(p["eq"], dom, p["sd"], p["se"], ext, tag, b["minute"] or p["min"], b["buteur"], b["passeur"])):
-                        p["ok"] = True; changements = True
 
     if changements:
         with open(FICHIER_MEMOIRE, "w", encoding="utf-8") as f:
@@ -182,3 +127,4 @@ def verifier_direct():
 
 if __name__ == "__main__":
     verifier_direct()
+    
