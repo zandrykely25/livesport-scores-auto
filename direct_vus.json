@@ -191,7 +191,7 @@
   "18862577": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 1,
     "posts": [
       {
@@ -201,6 +201,15 @@
         "sd": 0,
         "se": 1,
         "min": "90'",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095033185578897",
+        "eq": "UNION BERLIN",
+        "sd": 1,
+        "se": 1,
+        "min": "",
         "ok": false
       }
     ]
@@ -215,9 +224,19 @@
   "18862574": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095033059578897",
+        "eq": "FREIBURG",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862570": {
     "start": true,
@@ -252,5 +271,96 @@
         "ok": false
       }
     ]
+  },
+  "19012673": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012674": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012677": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012679": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012682": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012683": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012684": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012685": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012688": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012687": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "19012691": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "18862627": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "18862629": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
   }
 }
