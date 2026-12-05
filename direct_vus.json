@@ -1192,7 +1192,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -1209,6 +1209,15 @@
         "eq": "VILLARREAL",
         "sd": 2,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095154817578897",
+        "eq": "REAL SOCIEDAD",
+        "sd": 2,
+        "se": 1,
         "min": "",
         "ok": false
       }
