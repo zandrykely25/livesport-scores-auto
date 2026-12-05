@@ -278,7 +278,7 @@
   "18862570": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 1,
     "posts": [
       {
@@ -295,6 +295,15 @@
         "pid": "1502491749612223_122095068057578897",
         "eq": "BAYER LEVERKUSEN",
         "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095072275578897",
+        "eq": "BAYER LEVERKUSEN",
+        "sd": 2,
         "se": 1,
         "min": "",
         "ok": false
@@ -321,7 +330,7 @@
   "19012673": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 0,
     "posts": [
       {
@@ -338,6 +347,15 @@
         "pid": "1502491749612223_122095060041578897",
         "eq": "CHESTERFIELD",
         "sd": 2,
+        "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095072173578897",
+        "eq": "CHESTERFIELD",
+        "sd": 3,
         "se": 0,
         "min": "",
         "ok": false
@@ -717,5 +735,12 @@
         "ok": false
       }
     ]
+  },
+  "18862581": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
   }
 }
