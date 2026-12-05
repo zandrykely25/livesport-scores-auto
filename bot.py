@@ -54,8 +54,8 @@ def verifier_fins_de_match():
     date_hier = (maintenant_utc - timedelta(days=1)).strftime("%Y-%m-%d")
     date_aujourd_hui = maintenant_utc.strftime("%Y-%m-%d")
 
-    base_api = "https://" + "api.football-data.org" + "/v4/matches"
-    url = f"{base_api}?dateFrom={date_hier}&dateTo={date_aujourd_hui}&status=FINISHED"
+    base_api = "https://" + "api.football-data.org/v4/matches"
+url = f"{base_api}?dateFrom={date_hier}&dateTo={date_aujourd_hui}&status=FINISHED"
     headers = {"X-Auth-Token": API_KEY}
 
     try:
