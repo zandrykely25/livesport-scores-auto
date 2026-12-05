@@ -327,7 +327,7 @@
   "19012677": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 1,
     "posts": [
       {
@@ -344,6 +344,15 @@
         "pid": "1502491749612223_122095047243578897",
         "eq": "STEVENAGE",
         "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095056801578897",
+        "eq": "EXETER CITY",
+        "sd": 2,
         "se": 1,
         "min": "",
         "ok": false
@@ -499,7 +508,7 @@
   "19012691": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 0,
     "posts": [
       {
@@ -519,6 +528,15 @@
         "se": 0,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095056813578897",
+        "eq": "YORK CITY",
+        "sd": 3,
+        "se": 0,
+        "min": "",
+        "ok": false
       }
     ]
   },
@@ -526,7 +544,7 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 2,
+    "ext": 3,
     "posts": [
       {
         "idx": 0,
@@ -543,6 +561,15 @@
         "eq": "CRYSTAL PALACE",
         "sd": 0,
         "se": 2,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095056837578897",
+        "eq": "CRYSTAL PALACE",
+        "sd": 0,
+        "se": 3,
         "min": "",
         "ok": false
       }
@@ -568,8 +595,18 @@
   "18888925": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095056867578897",
+        "eq": "RAYO VALLECANO",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   }
 }
