@@ -492,7 +492,7 @@
   "19012688": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 0,
     "posts": [
       {
@@ -500,6 +500,15 @@
         "pid": "1502491749612223_122095047279578897",
         "eq": "WIGAN ATHLETIC",
         "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095061325578897",
+        "eq": "WIGAN ATHLETIC",
+        "sd": 2,
         "se": 0,
         "min": "",
         "ok": false
