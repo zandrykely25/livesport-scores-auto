@@ -453,7 +453,7 @@
   "19012679": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 2,
     "posts": [
       {
@@ -488,6 +488,15 @@
         "pid": "1502491749612223_122095086051578897",
         "eq": "GRIMSBY TOWN",
         "sd": 2,
+        "se": 2,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 4,
+        "pid": "1502491749612223_122095091817578897",
+        "eq": "GRIMSBY TOWN",
+        "sd": 3,
         "se": 2,
         "min": "",
         "ok": false
@@ -823,7 +832,7 @@
   "18862627": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 3,
     "posts": [
       {
@@ -870,6 +879,15 @@
         "se": 3,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 5,
+        "pid": "1502491749612223_122095091931578897",
+        "eq": "ASTON VILLA",
+        "sd": 3,
+        "se": 3,
+        "min": "",
+        "ok": false
       }
     ]
   },
@@ -912,7 +930,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -929,6 +947,15 @@
         "eq": "RAYO VALLECANO",
         "sd": 2,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095091979578897",
+        "eq": "LEVANTE",
+        "sd": 2,
+        "se": 1,
         "min": "",
         "ok": false
       }
