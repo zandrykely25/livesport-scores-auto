@@ -210,7 +210,7 @@
     "start": true,
     "ht": false,
     "dom": 1,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -227,6 +227,15 @@
         "eq": "UNION BERLIN",
         "sd": 1,
         "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095074561578897",
+        "eq": "HAMBURGER SV",
+        "sd": 1,
+        "se": 2,
         "min": "",
         "ok": false
       }
@@ -278,7 +287,7 @@
   "18862570": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 1,
     "posts": [
       {
@@ -304,6 +313,15 @@
         "pid": "1502491749612223_122095072275578897",
         "eq": "BAYER LEVERKUSEN",
         "sd": 2,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095074399578897",
+        "eq": "BAYER LEVERKUSEN",
+        "sd": 3,
         "se": 1,
         "min": "",
         "ok": false
@@ -444,7 +462,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -461,6 +479,15 @@
         "eq": "PORT VALE",
         "sd": 2,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095074183578897",
+        "eq": "LEYTON ORIENT",
+        "sd": 2,
+        "se": 1,
         "min": "",
         "ok": false
       }
@@ -591,7 +618,7 @@
   "19012687": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 1,
     "posts": [
       {
@@ -608,6 +635,15 @@
         "pid": "1502491749612223_122095054143578897",
         "eq": "SHREWSBURY TOWN",
         "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095074267578897",
+        "eq": "SHREWSBURY TOWN",
+        "sd": 2,
         "se": 1,
         "min": "",
         "ok": false
