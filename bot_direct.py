@@ -5,8 +5,8 @@ SPORTAPI_KEY = os.environ.get("SPORTAPI_KEY")
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID")
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN")
 FICHIER_MEMOIRE = "direct_vus.json"
-BASE_URL = "https://sportapi.ai"
-GRAPH_URL = "https://facebook.com"
+BASE_URL = "https://" + "sportapi.ai/api"
+GRAPH_URL = "https:" + "//graph" + chr(46) + "facebook" + chr(46) + "com/v19" + chr(46) + "0"
 HEADERS = {"X-Api-Key": SPORTAPI_KEY}
 DIESE = "#"
 
