@@ -318,7 +318,7 @@
     "start": true,
     "ht": false,
     "dom": 1,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -326,6 +326,15 @@
         "eq": "EXETER CITY",
         "sd": 1,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095047243578897",
+        "eq": "STEVENAGE",
+        "sd": 1,
+        "se": 1,
         "min": "",
         "ok": false
       }
@@ -376,8 +385,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095047255578897",
+        "eq": "NEWPORT COUNTY",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012685": {
     "start": true,
@@ -399,9 +418,19 @@
   "19012688": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095047279578897",
+        "eq": "WIGAN ATHLETIC",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012687": {
     "start": true,
