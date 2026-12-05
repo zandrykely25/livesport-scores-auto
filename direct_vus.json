@@ -1000,7 +1000,7 @@
     "start": true,
     "ht": false,
     "dom": 3,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 1,
@@ -1017,6 +1017,15 @@
         "eq": "MANCHESTER UNITED",
         "sd": 3,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095117839578897",
+        "eq": "COVENTRY CITY",
+        "sd": 3,
+        "se": 1,
         "min": "",
         "ok": false
       }
@@ -1079,7 +1088,7 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -1089,6 +1098,15 @@
         "se": 1,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095117797578897",
+        "eq": "LEICESTER CITY",
+        "sd": 0,
+        "se": 2,
+        "min": "",
+        "ok": false
       }
     ]
   },
@@ -1096,8 +1114,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095117803578897",
+        "eq": "WERDER BREMEN",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862631": {
     "start": true,
