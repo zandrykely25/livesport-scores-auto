@@ -1286,7 +1286,7 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -1294,6 +1294,15 @@
         "eq": "LORIENT",
         "sd": 0,
         "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095242081578897",
+        "eq": "LORIENT",
+        "sd": 0,
+        "se": 2,
         "min": "",
         "ok": false
       }
