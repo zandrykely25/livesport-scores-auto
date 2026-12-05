@@ -13,7 +13,8 @@ def charger_memoire():
     if os.path.exists(FICHIER_MEMOIRE):
         try:
             with open(FICHIER_MEMOIRE, "r", encoding="utf-8") as f:
-                return json.load(f)
+                data = json.load(f)
+                return list(data.keys()) if isinstance(data, dict) else data
         except Exception:
             return []
     return []
