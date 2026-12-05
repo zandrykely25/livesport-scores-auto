@@ -80,7 +80,6 @@ def msg_but(eq, dom, s_dom, s_ext, ext, tag, min_s="", buteur="", passeur=""):
     b_min = f" ({min_s})" if min_s else ""
     det = f"👤 Buteur : {buteur}" + (f" (🎯 Passe : {passeur})" if passeur else "") + "\n" if buteur else ""
     return f"⚽ BUT POUR {eq}{b_min} | {tag}\n🚩 Direct : {dom} {s_dom}-{s_ext} {ext}\n{det}📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
-
 def get_buts_api(match, match_id):
     evs = match.get("events") or match.get("incidents") or []
     if not evs:
@@ -110,7 +109,12 @@ def verifier_direct():
     memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
     date_jour = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     r = requests.get(f"{BASE_URL}/fixtures/date/{date_jour}", headers=HEADERS, timeout=15)
-    matchs = (r.json() if isinstance(r.json(), list) else r.json().get("data", r.json().get("fixtures", []))) if r.status_code == 200 else []
+    print(f"Statut SportAPI : {r.status_code}")
+    if r.status_code != 200:
+        print(f"Erreur SportAPI : {r.text[:200]}")
+        return
+    data_json = r.json()
+    matchs = data_json if isinstance(data_json, list) else data_json.get("data", data_json.get("fixtures", []))
     print(f"Matchs trouvés : {len(matchs)}")
     changements = False
     statuts = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "SECOND_HALF", "HALF_TIME", "1ST_HALF", "2ND_HALF"]
