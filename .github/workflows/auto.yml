@@ -2,7 +2,7 @@ name: Publication Scores Foot
 
 on:
   schedule:
-    - cron: '*/3 * * * *'
+    - cron: '*/6 * * * *'
   workflow_dispatch:
 
 permissions:
