@@ -1329,7 +1329,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -1346,6 +1346,15 @@
         "eq": "BARROW",
         "sd": 2,
         "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095250553578897",
+        "eq": "KIDDERMINSTER HARRIERS",
+        "sd": 2,
+        "se": 1,
         "min": "",
         "ok": false
       }
