@@ -1243,8 +1243,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095213239578897",
+        "eq": "ANGERS SCO",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862584": {
     "start": true,
