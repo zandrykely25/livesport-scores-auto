@@ -322,16 +322,36 @@
   "19012682": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095040409578897",
+        "eq": "PORT VALE",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012683": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095040421578897",
+        "eq": "READING",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012684": {
     "start": true,
@@ -343,9 +363,19 @@
   "19012685": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095040451578897",
+        "eq": "ROTHERHAM UNITED",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012688": {
     "start": true,
@@ -374,16 +404,36 @@
   "19012691": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095040499578897",
+        "eq": "YORK CITY",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862627": {
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095040547578897",
+        "eq": "CRYSTAL PALACE",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862629": {
     "start": true,
