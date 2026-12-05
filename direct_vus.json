@@ -349,7 +349,7 @@
     "start": true,
     "ht": false,
     "dom": 3,
-    "ext": 0,
+    "ext": 1,
     "posts": [
       {
         "idx": 0,
@@ -377,6 +377,15 @@
         "se": 0,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095082877578897",
+        "eq": "CHELTENHAM TOWN",
+        "sd": 3,
+        "se": 1,
+        "min": "",
+        "ok": false
       }
     ]
   },
@@ -400,7 +409,7 @@
   "19012677": {
     "start": true,
     "ht": false,
-    "dom": 2,
+    "dom": 3,
     "ext": 1,
     "posts": [
       {
@@ -426,6 +435,15 @@
         "pid": "1502491749612223_122095056801578897",
         "eq": "EXETER CITY",
         "sd": 2,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095082895578897",
+        "eq": "EXETER CITY",
+        "sd": 3,
         "se": 1,
         "min": "",
         "ok": false
@@ -680,7 +698,7 @@
   "19012691": {
     "start": true,
     "ht": false,
-    "dom": 5,
+    "dom": 6,
     "ext": 1,
     "posts": [
       {
@@ -736,13 +754,22 @@
         "se": 1,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 6,
+        "pid": "1502491749612223_122095082985578897",
+        "eq": "YORK CITY",
+        "sd": 6,
+        "se": 1,
+        "min": "",
+        "ok": false
       }
     ]
   },
   "18862627": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 3,
     "posts": [
       {
@@ -768,6 +795,15 @@
         "pid": "1502491749612223_122095056837578897",
         "eq": "CRYSTAL PALACE",
         "sd": 0,
+        "se": 3,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095083027578897",
+        "eq": "ASTON VILLA",
+        "sd": 1,
         "se": 3,
         "min": "",
         "ok": false
@@ -842,5 +878,12 @@
         "ok": false
       }
     ]
+  },
+  "18862630": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
   }
 }
