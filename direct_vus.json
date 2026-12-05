@@ -68,9 +68,19 @@
   "18862626": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122094961461578897",
+        "eq": "CHELSEA",
+        "sd": 1,
+        "se": 0,
+        "min": "90'",
+        "ok": false
+      }
+    ]
   },
   "18877570": {
     "start": true,
