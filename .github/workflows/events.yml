@@ -1,0 +1,37 @@
+name: Robot 3 Mi-Temps et Cartons Rouges
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-events:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer requests
+        run: pip install requests
+
+      - name: Lancer Robot 3
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python bot_events.py
+
+      - name: Sauvegarder events_vus.json
+        run: |
+          git config user.name "Bot Events"
+          git config user.email "bot-events@noreply.local"
+          git add events_vus.json 2>/dev/null || true
+          git diff --staged --quiet || (git commit -m "MAJ events_vus.json" && git push)
+          
