@@ -68,7 +68,7 @@
   "18862626": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 0,
     "posts": [
       {
@@ -76,6 +76,15 @@
         "pid": "1502491749612223_122094961461578897",
         "eq": "CHELSEA",
         "sd": 1,
+        "se": 0,
+        "min": "90'",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095008711578897",
+        "eq": "CHELSEA",
+        "sd": 2,
         "se": 0,
         "min": "90'",
         "ok": false
@@ -109,5 +118,29 @@
     "dom": 0,
     "ext": 0,
     "posts": []
+  },
+  "18862578": {
+    "start": true,
+    "ht": false,
+    "dom": 0,
+    "ext": 0,
+    "posts": []
+  },
+  "18888924": {
+    "start": true,
+    "ht": false,
+    "dom": 1,
+    "ext": 2,
+    "posts": [
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095008765578897",
+        "eq": "RACING DE SANTANDER",
+        "sd": 1,
+        "se": 2,
+        "min": "90'",
+        "ok": false
+      }
+    ]
   }
 }
