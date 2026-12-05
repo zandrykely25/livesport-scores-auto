@@ -586,7 +586,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 2,
+    "ext": 3,
     "posts": [
       {
         "idx": 0,
@@ -621,6 +621,15 @@
         "eq": "NEWPORT COUNTY",
         "sd": 2,
         "se": 2,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 4,
+        "pid": "1502491749612223_122095105341578897",
+        "eq": "NEWPORT COUNTY",
+        "sd": 2,
+        "se": 3,
         "min": "",
         "ok": false
       }
