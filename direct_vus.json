@@ -471,7 +471,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -497,6 +497,15 @@
         "eq": "LEYTON ORIENT",
         "sd": 2,
         "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095080429578897",
+        "eq": "LEYTON ORIENT",
+        "sd": 2,
+        "se": 2,
         "min": "",
         "ok": false
       }
@@ -628,7 +637,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -654,6 +663,15 @@
         "eq": "SHREWSBURY TOWN",
         "sd": 2,
         "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095080453578897",
+        "eq": "BURTON ALBION",
+        "sd": 2,
+        "se": 2,
         "min": "",
         "ok": false
       }
@@ -785,7 +803,7 @@
   "18888925": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 0,
     "posts": [
       {
@@ -793,6 +811,15 @@
         "pid": "1502491749612223_122095056867578897",
         "eq": "RAYO VALLECANO",
         "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095080483578897",
+        "eq": "RAYO VALLECANO",
+        "sd": 2,
         "se": 0,
         "min": "",
         "ok": false
