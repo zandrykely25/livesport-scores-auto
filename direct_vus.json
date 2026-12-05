@@ -1035,7 +1035,7 @@
     "start": true,
     "ht": false,
     "dom": 4,
-    "ext": 2,
+    "ext": 4,
     "posts": [
       {
         "idx": 0,
@@ -1088,6 +1088,15 @@
         "eq": "INTER MILAN",
         "sd": 4,
         "se": 2,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 7,
+        "pid": "1502491749612223_122095148385578897",
+        "eq": "INTER MILAN",
+        "sd": 4,
+        "se": 4,
         "min": "",
         "ok": false
       }
@@ -1173,7 +1182,7 @@
   "18888927": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 0,
     "posts": [
       {
@@ -1181,6 +1190,15 @@
         "pid": "1502491749612223_122095144959578897",
         "eq": "VILLARREAL",
         "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095148415578897",
+        "eq": "VILLARREAL",
+        "sd": 2,
         "se": 0,
         "min": "",
         "ok": false
