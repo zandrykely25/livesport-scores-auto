@@ -226,9 +226,19 @@
   "18862569": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 0,
-    "posts": []
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095065567578897",
+        "eq": "AUGSBURG",
+        "sd": 1,
+        "se": 0,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "18862574": {
     "start": true,
