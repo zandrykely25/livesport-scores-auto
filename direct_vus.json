@@ -1149,7 +1149,7 @@
   "18862572": {
     "start": true,
     "ht": false,
-    "dom": 1,
+    "dom": 2,
     "ext": 1,
     "posts": [
       {
@@ -1166,6 +1166,15 @@
         "pid": "1502491749612223_122095121679578897",
         "eq": "EINTRACHT FRANKFURT",
         "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 2,
+        "pid": "1502491749612223_122095150449578897",
+        "eq": "EINTRACHT FRANKFURT",
+        "sd": 2,
         "se": 1,
         "min": "",
         "ok": false
