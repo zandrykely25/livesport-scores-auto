@@ -28,7 +28,7 @@ COMPETITIONS_STRICTES = {
 LIGUES_EXCLUES = [
     "2", "3", "segunda", "serie b", "serie c", "championship", "league one",
     "league two", "ligue 2", "national", "women", "féminine", "u21", "u20",
-    "u19", "u17", "reserve", "ii", "austrian", "austria", "caf", "afc", "concacaf", "ofc", "youth"
+    "u19", "u17", "reserve", "ii", "austrian", "austria", "caf", "afc", "concacaf", "ofc", "youth", "russia", "russian"
 ]
 
 def lire_texte(val, defaut=""):
@@ -47,24 +47,29 @@ def obtenir_hashtag_competition(nom_ligue, dom="", ext=""):
     return None
 
 def obtenir_minute_match(match, status):
-    m_api = match.get("minute") or match.get("elapsed") or (match.get("time", {}).get("elapsed") if isinstance(match.get("time"), dict) else None)
-    if m_api and str(m_api).isdigit():
-        return f"{m_api}'"
-    debut = match.get("start_timestamp") or match.get("timestamp") or match.get("date") or match.get("start_time")
+    for cle in ["minute", "elapsed", "match_minute", "current_minute"]:
+        val = match.get(cle)
+        if val and str(val).isdigit():
+            return f"{val}'"
+    if isinstance(match.get("time"), dict) and str(match["time"].get("elapsed", "")).isdigit():
+        return f"{match['time']['elapsed']}'"
+    debut = match.get("start_timestamp") or match.get("timestamp") or match.get("kickoff") or match.get("date") or match.get("start_time")
     if debut:
         try:
             now = datetime.now(timezone.utc)
             dt = datetime.fromtimestamp(int(debut), tz=timezone.utc) if str(debut).isdigit() else datetime.fromisoformat(str(debut).replace("Z", "+00:00"))
             if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
             ecart = int((now - dt).total_seconds() // 60)
-            if ecart >= 0:
+            if 0 <= ecart <= 130:
                 if status in ["1H", "FIRST_HALF", "1ST_HALF"]: return "45+'" if ecart > 45 else f"{max(1, ecart)}'"
                 if status in ["2H", "SECOND_HALF", "2ND_HALF"]:
                     m2 = max(46, ecart - 15)
                     return "90+'" if m2 > 90 else f"{m2}'"
-                return f"{min(90, max(1, ecart))}'"
+                if ecart <= 95:
+                    return f"{max(1, ecart)}'"
         except Exception: pass
     return ""
+
 
 def publier_facebook(message):
     r = requests.post(f"{GRAPH_URL}/{FB_PAGE_ID}/feed", data={"message": message, "access_token": FB_PAGE_TOKEN}, timeout=15)
@@ -142,8 +147,10 @@ def verifier_direct():
         etat = memoire[mid]
         etat.setdefault("posts", [])
 
-        if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
-            publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
+       if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
+            m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
+            if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
+                publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
             etat["start"] = True; changements = True
 
         if st in ["HT", "HALF_TIME"] and not etat["ht"]:
