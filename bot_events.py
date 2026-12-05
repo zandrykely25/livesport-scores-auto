@@ -100,14 +100,16 @@ def verifier_evenements():
         s_ext = goals.get("away") if goals.get("away") is not None else 0
 
         if mid not in memoire:
-            memoire[mid] = {"ht": False, "reds": []}
+            memoire[mid] = {"ht": False, "reds": [], "goals": []}
         etat = memoire[mid]
+        etat.setdefault("ht", False)
+        etat.setdefault("reds", [])
+        etat.setdefault("goals", [])
 
         # 1. MI-TEMPS
         if st == "HT" and not etat["ht"]:
             msg_ht = (
-                f"⏸️ MI-TEMPS | {tag}\n\n"
-                f"C'est la pause à la mi-temps dans cette rencontre !\n"
+                f"⏸️ MI-TEMPS | {tag}\n"
                 f"🏟️ {dom} vs {ext}\n"
                 f"📊 Score : {dom} {s_dom} - {s_ext} {ext}\n\n"
                 f"📲 Restez connectés pour la seconde période sur {DIESE}LiveSportTV\n\n"
@@ -117,15 +119,36 @@ def verifier_evenements():
                 etat["ht"] = True
                 changements = True
 
-        # 2. CARTONS ROUGES UNIQUEMENT (PAS DE CARTONS JAUNES, PAS DE PENALTYS)
+        # 2. BUTS AVEC PASSEUR ET CARTONS ROUGES
         for idx, ev in enumerate(events):
             ev_type = (ev.get("type") or "").lower()
             ev_detail = (ev.get("detail") or "").lower()
+            minute = ev.get("time", {}).get("elapsed") or ""
+            extra = ev.get("time", {}).get("extra")
+            min_txt = f"{minute}+{extra}'" if extra else (f"{minute}'" if minute else "")
 
-            if ev_type == "card" and "red" in ev_detail:
-                minute = ev.get("time", {}).get("elapsed") or ""
-                extra = ev.get("time", {}).get("extra")
-                min_txt = f"{minute}+{extra}'" if extra else (f"{minute}'" if minute else "")
+            # A. BUTS MARQUÉS (hors penaltys ratés)
+            if ev_type == "goal" and "missed" not in ev_detail:
+                buteur = (ev.get("player", {}).get("name") or "Buteur").strip().upper()
+                passeur = (ev.get("assist", {}).get("name") or "").strip()
+                cle_goal = f"{idx}_{buteur}_{minute}"
+
+                if cle_goal not in etat["goals"]:
+                    ligne_goal = f"⚽GOAL {buteur} {min_txt}".strip()
+                    ligne_assist = f"🎯Assist {passeur}\n" if passeur else ""
+                    msg_goal = (
+                        f"{ligne_goal}\n"
+                        f"{ligne_assist}"
+                        f"🚩 Direct : {dom} {s_dom}-{s_ext}  {ext}\n"
+                        f"📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n"
+                        f"{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
+                    )
+                    if publier_facebook(msg_goal):
+                        etat["goals"].append(cle_goal)
+                        changements = True
+
+            # B. CARTONS ROUGES UNIQUEMENT
+            elif ev_type == "card" and "red" in ev_detail:
                 joueur = (ev.get("player", {}).get("name") or "Joueur").strip()
                 equipe_ev = (ev.get("team", {}).get("name") or "").upper()
                 cle_red = f"{idx}_{joueur}_{minute}"
@@ -155,4 +178,4 @@ def verifier_evenements():
 
 if __name__ == "__main__":
     verifier_evenements()
-      
+            
