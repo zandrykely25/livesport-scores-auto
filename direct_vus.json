@@ -1338,7 +1338,7 @@
     "start": true,
     "ht": false,
     "dom": 2,
-    "ext": 1,
+    "ext": 2,
     "posts": [
       {
         "idx": 0,
@@ -1366,13 +1366,22 @@
         "se": 1,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095261257578897",
+        "eq": "KIDDERMINSTER HARRIERS",
+        "sd": 2,
+        "se": 2,
+        "min": "",
+        "ok": false
       }
     ]
   },
   "18862632": {
     "start": true,
     "ht": false,
-    "dom": 0,
+    "dom": 1,
     "ext": 1,
     "posts": [
       {
@@ -1383,13 +1392,22 @@
         "se": 1,
         "min": "",
         "ok": false
+      },
+      {
+        "idx": 1,
+        "pid": "1502491749612223_122095261299578897",
+        "eq": "BRENTFORD",
+        "sd": 1,
+        "se": 1,
+        "min": "",
+        "ok": false
       }
     ]
   },
   "18888921": {
     "start": true,
     "ht": false,
-    "dom": 3,
+    "dom": 4,
     "ext": 0,
     "posts": [
       {
@@ -1415,6 +1433,15 @@
         "pid": "1502491749612223_122095256673578897",
         "eq": "BARCELONA",
         "sd": 3,
+        "se": 0,
+        "min": "",
+        "ok": false
+      },
+      {
+        "idx": 3,
+        "pid": "1502491749612223_122095261323578897",
+        "eq": "BARCELONA",
+        "sd": 4,
         "se": 0,
         "min": "",
         "ok": false
