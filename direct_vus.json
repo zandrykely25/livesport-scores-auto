@@ -311,8 +311,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095052211578897",
+        "eq": "MANSFIELD TOWN",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012677": {
     "start": true,
@@ -344,8 +354,18 @@
     "start": true,
     "ht": false,
     "dom": 0,
-    "ext": 0,
-    "posts": []
+    "ext": 1,
+    "posts": [
+      {
+        "idx": 0,
+        "pid": "1502491749612223_122095052235578897",
+        "eq": "OLDHAM ATHLETIC",
+        "sd": 0,
+        "se": 1,
+        "min": "",
+        "ok": false
+      }
+    ]
   },
   "19012682": {
     "start": true,
