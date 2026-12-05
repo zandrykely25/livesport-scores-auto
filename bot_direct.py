@@ -147,11 +147,12 @@ def verifier_direct():
         etat = memoire[mid]
         etat.setdefault("posts", [])
 
-       if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
-            m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
-            if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
-                publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
-            etat["start"] = True; changements = True
+        if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
+             m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
+             if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
+                 publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
+             etat["start"] = True; changements = True
+                   
 
         if st in ["HT", "HALF_TIME"] and not etat["ht"]:
             publier_facebook(f"⏸️ MI-TEMPS | {tag}\n\nC'est la pause à la mi-temps dans cette rencontre !\n🏟️ {dom} vs {ext}\n📊 Score : {dom} {s_dom} - {s_ext} {ext}\n\n📲 Restez connectés pour la seconde période sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}MiTemps")
