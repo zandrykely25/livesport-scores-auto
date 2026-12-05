@@ -127,19 +127,22 @@ def verifier_evenements():
             extra = ev.get("time", {}).get("extra")
             min_txt = f"{minute}+{extra}'" if extra else (f"{minute}'" if minute else "")
 
-            # A. BUTS MARQUÉS (hors penaltys ratés)
+                        # A. BUTS MARQUÉS (hors penaltys ratés)
             if ev_type == "goal" and "missed" not in ev_detail:
                 buteur = (ev.get("player", {}).get("name") or "Buteur").strip().upper()
                 passeur = (ev.get("assist", {}).get("name") or "").strip()
+                equipe_but = (ev.get("team", {}).get("name") or "").upper()
+                min_goal = f'{minute}+{extra}"' if extra else (f'{minute}"' if minute else "")
                 cle_goal = f"{idx}_{buteur}_{minute}"
 
                 if cle_goal not in etat["goals"]:
-                    ligne_goal = f"⚽GOAL {buteur} {min_txt}".strip()
-                    ligne_assist = f"🎯Assist {passeur}\n" if passeur else ""
+                    ligne_buteur = f"⚽ {buteur} {min_goal}".strip()
+                    ligne_assist = f"🎯Assist : {passeur}\n" if passeur else ""
                     msg_goal = (
-                        f"{ligne_goal}\n"
+                        f"🔔 GOAL FOR {equipe_but} | {tag}\n"
+                        f"{ligne_buteur}\n"
                         f"{ligne_assist}"
-                        f"🚩 Direct : {dom} {s_dom}-{s_ext}  {ext}\n"
+                        f"🚩 Direct : {dom} {s_dom}-{s_ext} {ext}\n"
                         f"📲 Toute l'actu foot en direct sur {DIESE}LiveSportTV\n\n"
                         f"{DIESE}Football {DIESE}LiveSportTV {DIESE}ButEnDirect"
                     )
