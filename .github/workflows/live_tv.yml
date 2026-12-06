@@ -19,26 +19,31 @@ jobs:
           sudo apt-get install -y xvfb google-chrome-stable ffmpeg curl
 
       - name: Telecharger musique libre de droits
-        run: curl -L "https://soundhelix.com" -o audio.mp3
+        run: |
+          MP3_URL="https://soundhelix.com"
+          curl -L "$MP3_URL" -o audio.mp3
 
       - name: Lancer le direct vers Facebook Live
         env:
           FB_STREAM_KEY: ${{ secrets.FB_STREAM_KEY }}
           MATCHS: ${{ github.event.inputs.matchs_forces }}
         run: |
-          URL="https://github.io"
+          BASE_TV="https://github.io"
           if [ -n "$MATCHS" ]; then
-            URL="${URL}?matchs=${MATCHS}"
+            URL="${BASE_TV}?matchs=${MATCHS}"
+          else
+            URL="$BASE_TV"
           fi
+          RTMP_SERVER="rtmps://https://facebook.com{FB_STREAM_KEY}"
           Xvfb :99 -screen 0 1920x1080x24 &
           export DISPLAY=:99
           sleep 2
-          google-chrome --no-sandbox --disable-gpu --kiosk --window-size=1920,1080 "$URL" &
+          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage --kiosk --window-size=1920,1080 "$URL" &
           sleep 5
           ffmpeg -re -f x11grab -framerate 30 -video_size 1920x1080 -i :99.0 \
             -stream_loop -1 -i audio.mp3 \
             -c:v libx264 -preset veryfast -b:v 2500k -maxrate 2500k -bufsize 5000k \
             -pix_fmt yuv420p -g 60 \
             -c:a aac -b:a 128k -ar 44100 \
-            -f flv "rtmps://https://facebook.com{FB_STREAM_KEY}"
+            -f flv "$RTMP_SERVER"
             
