@@ -28,10 +28,10 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python bot_events.py
 
-      - name: Sauvegarder events_vus.json
+      - name: Sauvegarder events_vus.json et live_tv.json
         run: |
           git config user.name "Bot Events"
           git config user.email "bot-events@noreply.local"
-          git add events_vus.json 2>/dev/null || true
-          git diff --staged --quiet || (git commit -m "MAJ events_vus.json" && git push)
+          git add events_vus.json live_tv.json 2>/dev/null || true
+          git diff --staged --quiet || (git commit -m "MAJ events_vus.json et live_tv.json" && git push)
           
