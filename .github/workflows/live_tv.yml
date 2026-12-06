@@ -20,6 +20,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y xvfb openbox google-chrome-stable ffmpeg
+          sudo mkdir -p /etc/opt/chrome/policies/managed
+          echo '{"TranslateEnabled": false}' | sudo tee /etc/opt/chrome/policies/managed/no_translate.json
 
       - name: Preparer la piste voix toutes les 2 minutes
         run: |
@@ -46,8 +48,8 @@ jobs:
           sleep 2
           openbox &
           sleep 1
-          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage \
-            --no-first-run --no-default-browser-check --disable-features=Translate \
+          google-chrome --no-sandbox --disable-gpu --disable-accelerated-video-decode --disable-dev-shm-usage \
+            --no-first-run --no-default-browser-check --lang=fr \
             --user-data-dir=/tmp/chrome --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
           sleep 5
 
