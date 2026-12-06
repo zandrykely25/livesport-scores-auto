@@ -65,5 +65,40 @@
       "0_MAMADOU KONE_49",
       "2_MAMADOU KONE_58"
     ]
+  },
+  "1550221": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "0_CESARE CASADEI_13"
+    ]
+  },
+  "1639399": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "0_BUTEUR_69"
+    ]
+  },
+  "1565546": {
+    "ht": true,
+    "reds": [],
+    "goals": [
+      "0_OLEKSANDR PIKHALYONOK_18"
+    ]
+  },
+  "1639400": {
+    "ht": true,
+    "reds": [],
+    "goals": []
+  },
+  "1651384": {
+    "ht": true,
+    "reds": [],
+    "goals": [
+      "0_LI SHUAI_14",
+      "1_MATEUS VITAL_17",
+      "4_LIU ZHURUN_32"
+    ]
   }
 }
