@@ -221,7 +221,8 @@
     "reds": [],
     "goals": [
       "0_DODO_5",
-      "1_R. PRSA_24"
+      "1_R. PRSA_24",
+      "5_BUTEUR_67"
     ]
   },
   "1575246": {
@@ -232,7 +233,7 @@
     ]
   },
   "1649672": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_JORDAN CLARK_10",
