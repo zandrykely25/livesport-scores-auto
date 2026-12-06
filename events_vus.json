@@ -112,13 +112,37 @@
   "1581577": {
     "ht": true,
     "reds": [],
-    "goals": []
+    "goals": [
+      "0_BUTEUR_46"
+    ]
   },
   "1649686": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "1_CJ HAMILTON_27"
     ]
+  },
+  "1570478": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "0_AIMAR OROZ_3"
+    ]
+  },
+  "1607483": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1607487": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1607488": {
+    "ht": false,
+    "reds": [],
+    "goals": []
   }
 }
