@@ -8,15 +8,12 @@ on:
         required: false
         default: ""
 
-permissions:
-  contents: write
-
 jobs:
   stream-facebook:
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
-      - name: Recuperer le depot et les fichiers audio/video
+      - name: Recuperer le depot et les fichiers audio
         uses: actions/checkout@v4
 
       - name: Installer Chrome, Xvfb, Openbox et FFmpeg
@@ -25,18 +22,6 @@ jobs:
           sudo apt-get install -y xvfb openbox google-chrome-stable ffmpeg
           sudo mkdir -p /etc/opt/chrome/policies/managed
           echo '{"TranslateEnabled": false}' | sudo tee /etc/opt/chrome/policies/managed/no_translate.json
-
-      - name: Convertir intermede.mp4 en GIF anime fluide
-        run: |
-          if [ -f intermede.mp4 ] && [ ! -f intermede.gif ]; then
-            ffmpeg -i intermede.mp4 -vf "fps=15,scale=854:-1:flags=lanczos" -loop 0 intermede.gif
-            git config user.name "Live TV Bot"
-            git config user.email "bot@https://github.com"
-            git add intermede.gif
-            git commit -m "Conversion auto intermede.gif"
-            git push
-            sleep 15
-          fi
 
       - name: Preparer la piste voix toutes les 2 minutes
         run: |
@@ -63,7 +48,7 @@ jobs:
           sleep 2
           openbox &
           sleep 1
-          google-chrome --no-sandbox --disable-gpu --disable-accelerated-video-decode --disable-dev-shm-usage \
+          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage \
             --no-first-run --no-default-browser-check --lang=fr \
             --user-data-dir=/tmp/chrome --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
           sleep 5
