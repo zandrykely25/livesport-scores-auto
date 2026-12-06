@@ -178,7 +178,9 @@
   },
   "1550223": {
     "ht": true,
-    "reds": [],
+    "reds": [
+      "11_Fisayo Dele-Bashiru_74"
+    ],
     "goals": [
       "1_FRANCK KESSIÉ_20",
       "2_NIKOLA KRSTOVIĆ_27",
@@ -191,7 +193,8 @@
     "reds": [],
     "goals": [
       "0_ALEJANDRO GOMES RODRÍGUEZ_23",
-      "3_REMI HIMBERT_49"
+      "3_REMI HIMBERT_49",
+      "6_LUCAS MARONNIER_71"
     ]
   },
   "1557501": {
@@ -199,7 +202,8 @@
     "reds": [],
     "goals": [
       "2_THIERNO BARRY_19",
-      "3_HUGO LARSSON_22"
+      "3_HUGO LARSSON_22",
+      "9_KIERNAN DEWSBURY-HALL_68"
     ]
   },
   "1557504": {
@@ -222,7 +226,8 @@
     "goals": [
       "0_DODO_5",
       "1_R. PRSA_24",
-      "5_BUTEUR_67"
+      "5_BUTEUR_67",
+      "5_ALEX TANQUE_67"
     ]
   },
   "1575246": {
@@ -248,6 +253,18 @@
     "goals": []
   },
   "1649676": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "2_JORDAN GIBSON_20"
+    ]
+  },
+  "1648544": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1654046": {
     "ht": false,
     "reds": [],
     "goals": []
