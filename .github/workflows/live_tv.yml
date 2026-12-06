@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       matchs_forces:
-        description: "IDs des matchs à forcer (ex: 12345,67890) ou vide pour Auto"
+        description: "IDs des matchs a forcer (ex: 12345,67890) ou vide pour Auto"
         required: false
         default: ""
 
@@ -20,7 +20,8 @@ jobs:
 
       - name: Telecharger musique libre de droits
         run: curl -L "https://soundhelix.com" -o audio.mp3
-              - name: Lancer le direct vers Facebook Live
+
+      - name: Lancer le direct vers Facebook Live
         env:
           FB_STREAM_KEY: ${{ secrets.FB_STREAM_KEY }}
           MATCHS: ${{ github.event.inputs.matchs_forces }}
