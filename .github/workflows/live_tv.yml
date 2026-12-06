@@ -13,16 +13,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
+      - name: Recuperer le depot et les fichiers audio
+        uses: actions/checkout@v4
+
       - name: Installer Chrome, Xvfb, Openbox et FFmpeg
         run: |
           sudo apt-get update
-          sudo apt-get install -y xvfb openbox google-chrome-stable ffmpeg curl
+          sudo apt-get install -y xvfb openbox google-chrome-stable ffmpeg
 
-      - name: Telecharger musique libre de droits
+      - name: Preparer la piste voix toutes les 2 minutes
         run: |
-          MP3_URL="https://www.soundhelix."
-          MP3_URL="${MP3_URL}com/examples/mp3/SoundHelix-Song-1.mp3"
-          curl -L "$MP3_URL" -o audio.mp3
+          ffmpeg -i voix.wav -af "apad=whole_dur=120" -c:a libmp3lame -q:a 2 voix_2min.mp3
 
       - name: Lancer le direct vers Facebook Live
         env:
@@ -51,7 +52,10 @@ jobs:
           sleep 5
 
           ffmpeg -re -f x11grab -draw_mouse 0 -framerate 30 -video_size 1280x720 -i :99.0 \
-            -stream_loop -1 -i audio.mp3 \
+            -stream_loop -1 -i musique.mp3 \
+            -stream_loop -1 -i voix_2min.mp3 \
+            -filter_complex "[1:a]volume=0.55[bg];[2:a]volume=1.0[fg];[bg][fg]amix=inputs=2:duration=longest:dropout_transition=2[aout]" \
+            -map 0:v -map "[aout]" \
             -vf "fps=30,format=yuv420p" \
             -c:v libx264 -preset ultrafast -tune zerolatency -b:v 2000k -minrate 2000k -maxrate 2000k -bufsize 4000k \
             -g 60 -keyint_min 60 -sc_threshold 0 \
