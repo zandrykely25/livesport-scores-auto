@@ -128,28 +128,30 @@
     ]
   },
   "1570478": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_AIMAR OROZ_3"
     ]
   },
   "1607483": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
-      "3_BUTEUR_45"
+      "3_BUTEUR_45",
+      "3_M. ALLELA_45"
     ]
   },
   "1607487": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
-      "3_BUTEUR_34"
+      "3_BUTEUR_34",
+      "3_M. HAMROUNI_43"
     ]
   },
   "1607488": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "2_M. W. DJOUMEKOU R._21"
@@ -158,6 +160,8 @@
   "1565545": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "0_BUTEUR_20"
+    ]
   }
 }
