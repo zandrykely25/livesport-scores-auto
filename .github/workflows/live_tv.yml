@@ -36,20 +36,23 @@ jobs:
           else
             URL="$BASE_TV"
           fi
+
           RTMP_SERVER="rtmps://live-api-s.facebook."
           RTMP_SERVER="${RTMP_SERVER}com:443/rtmp/${FB_STREAM_KEY}"
-          Xvfb :99 -screen 0 1920x1080x24 -ac +extension GLX +render -noreset &
+
+          Xvfb :99 -screen 0 1280x720x24 -ac +extension GLX +render -noreset &
           export DISPLAY=:99
           sleep 2
           openbox &
           sleep 1
-          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage --window-position=0,0 --window-size=1920,1080 --kiosk "$URL" &
-          sleep 6
-          ffmpeg -re -f x11grab -draw_mouse 0 -framerate 30 -video_size 1920x1080 -i :99.0 \
+          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
+          sleep 5
+
+          ffmpeg -re -f x11grab -draw_mouse 0 -framerate 30 -video_size 1280x720 -i :99.0 \
             -stream_loop -1 -i audio.mp3 \
-            -c:v libx264 -preset veryfast -b:v 2500k -minrate 2500k -maxrate 2500k -bufsize 5000k \
-            -nal-hrd cbr -x264-params "keyint=60:min-keyint=60:scenecut=0" \
-            -pix_fmt yuv420p \
+            -c:v libx264 -preset ultrafast -tune zerolatency -b:v 2000k -minrate 2000k -maxrate 2000k -bufsize 4000k \
+            -pix_fmt yuv420p -g 60 -keyint_min 60 -sc_threshold 0 \
             -c:a aac -b:a 128k -ar 44100 \
+            -flvflags no_duration_filesize \
             -f flv "$RTMP_SERVER"
             
