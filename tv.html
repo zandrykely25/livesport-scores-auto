@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Sport TV - Multiplex Direct</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #060b16;
+      --bg-gradient: radial-gradient(circle at 50% 20%, #102347 0%, #060b16 75%);
+      --card-bg: rgba(13, 25, 48, 0.88);
+      --card-border: rgba(56, 189, 248, 0.25);
+      --neon-green: #10b981;
+      --neon-green-glow: rgba(16, 185, 129, 0.45);
+      --live-red: #ef4444;
+      --text-main: #ffffff;
+      --text-muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-dark);
+      background-image: var(--bg-gradient);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 45px 10px 45px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 16px; cursor: pointer; }
+
+    .live-badge {
+      background: var(--live-red);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 1.5px;
+      padding: 6px 14px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 0 18px rgba(239, 68, 68, 0.6);
+    }
+
+    .live-dot {
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      border-radius: 50%;
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    .channel-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      font-weight: 900;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ffffff, #cbd5e1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .header-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .clock-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 8px 16px;
+      border-radius: 8px;
+      color: #e2e8f0;
+    }
+        main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      padding: 15px 45px 25px 45px;
+      align-items: stretch;
+    }
+
+    .match-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .match-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, transparent, #38bdf8, var(--neon-green), transparent);
+    }
+
+    .comp-header {
+      text-align: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.1);
+      padding: 6px 14px;
+      border-radius: 50px;
+      align-self: center;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .teams-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 18px 0;
+      gap: 10px;
+    }
+
+    .team-box {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .team-logo-wrap {
+      width: 96px; height: 96px;
+      background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.02) 70%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .team-logo { width: 72px; height: 72px; object-fit: contain; }
+
+    .team-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #f8fafc;
+      max-width: 145px;
+    }
+
+    .score-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      min-width: 125px;
+    }
+
+    .minute-badge {
+      background: var(--neon-green);
+      color: #042f2e;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 16px;
+      padding: 4px 14px;
+      border-radius: 6px;
+      box-shadow: 0 0 16px var(--neon-green-glow);
+    }
+
+    .minute-badge.paused { background: #f59e0b; color: #1e1b4b; }
+    .minute-badge.finished { background: #475569; color: #f8fafc; box-shadow: none; }
+
+    .score-digits {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 52px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #ffffff;
+      line-height: 1;
+    }
+
+    .scorers-box {
+      background: rgba(6, 11, 22, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 12px 14px;
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .scorers-col { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+    .scorers-col.away { text-align: right; }
+    .scorer-item { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    footer {
+      background: rgba(9, 17, 34, 0.96);
+      border-top: 2px solid #1e3a8a;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .ticker-label {
+      background: linear-gradient(135deg, #1d4ed8, #0284c7);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 0 24px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      z-index: 2;
+      white-space: nowrap;
+    }
+
+    .ticker-track-wrap { flex: 1; overflow: hidden; white-space: nowrap; }
+
+    .ticker-track {
+      display: inline-block;
+      padding-left: 100%;
+      animation: tickerScroll 35s linear infinite;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .ticker-match { display: inline-flex; align-items: center; gap: 8px; margin-right: 45px; }
+    .ticker-min { color: var(--neon-green); font-size: 14px; }
+
+    #admin-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 15, 0.88);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #admin-modal.open { display: flex; }
+
+    .admin-panel {
+      background: #0f172a;
+      border: 1px solid #38bdf8;
+      border-radius: 16px;
+      width: 680px;
+      max-width: 92vw;
+      padding: 28px;
+    }
+
+    .admin-panel h2 { font-family: 'Montserrat', sans-serif; font-size: 20px; margin-bottom: 6px; color: #38bdf8; }
+    .admin-panel p { font-size: 13px; color: #94a3b8; margin-bottom: 20px; }
+    .slot-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .slot-row label { font-size: 13px; font-weight: 700; color: #e2e8f0; }
+    .slot-row select { background: #1e293b; color: #fff; border: 1px solid #475569; padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+    .admin-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 22px; }
+    .btn { padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 14px; cursor: pointer; border: none; }
+    .btn-reset { background: #334155; color: #f8fafc; }
+    .btn-save { background: var(--neon-green); color: #042f2e; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand" onclick="toggleAdmin()" title="Cliquer ou appuyer sur M pour choisir les matchs">
+      <div class="live-badge"><span class="live-dot"></span> LIVE</div>
+      <div class="channel-title">Live Sport TV</div>
+    </div>
+    <div class="header-info">
+      <span id="data-source-badge">MULTIPLEX DIRECT</span>
+      <div class="clock-box" id="clock">20:30</div>
+    </div>
+  </header>
+
+  <main id="featured-grid"></main>
+
+  <footer>
+    <div class="ticker-label">AUTRES SCORES EN DIRECT</div>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track" id="ticker-content">Chargement des matchs en cours...</div>
+    </div>
+  </footer>
+
+  <div id="admin-modal">
+    <div class="admin-panel">
+      <h2>🎛️ Régie Multiplex — Choix des 3 Affiches</h2>
+      <p>Sélectionnez manuellement les matchs à afficher ou laissez en mode « Automatique (Priorité Prestige) ».</p>
+      <div class="slot-row">
+        <label>Affiche 1 (Gauche)</label>
+        <select id="select-slot-0"></select>
+      </div>
+      <div class="slot-row">
+        <label>Affiche 2 (Centre)</label>
+        <select id="select-slot-1"></select>
+      </div>
+      <div class="slot-row">
+        <label>Affiche 3 (Droite)</label>
+        <select id="select-slot-2"></select>
+      </div>
+      <div class="admin-actions">
+        <button class="btn btn-reset" onclick="resetManualSlots()">Tout remettre en Auto</button>
+        <button class="btn btn-save" onclick="saveManualSlots()">Appliquer & Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const COMPETITION_PRIORITY = [
+      "Champions League", "World Cup", "Euro", "Africa Cup", "CAN",
+      "Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue 1",
+      "Europa League", "Conference League", "Nations League",
+      "FA Cup", "Copa del Rey", "Coupe de France"
+    ];
+
+    const DEMO_MATCHES = [
+      {
+        id: "101",
+        competition: "UEFA Champions League",
+        status: "68'",
+        statusType: "live",
+        home: { name: "Real Madrid", logo: "https://api-sports.io", score: 2 },
+        away: { name: "FC Barcelona", logo: "https://api-sports.io", score: 1 },
+        scorersHome: ["Vinicius Jr 23'", "Bellingham 54'"],
+        scorersAway: ["Lewandowski 41'"]
+      },
+      {
+        id: "102",
+        competition: "Premier League",
+        status: "52'",
+        statusType: "live",
+        home: { name: "Arsenal", logo: "https://api-sports.io", score: 1 },
+        away: { name: "Liverpool", logo: "https://api-sports.io", score: 1 },
+        scorersHome: ["Saka 19'"],
+        scorersAway: ["Salah 45+2'"]
+      },
+      {
+        id: "103",
+        competition: "Ligue 1",
+        status: "MI-TEMPS",
+        statusType: "paused",
+        home: { name: "Paris SG", logo: "https://api-sports.io", score: 3 },
+        away: { name: "Marseille", logo: "https://api-sports.io", score: 0 },
+        scorersHome: ["Dembélé 12'", "Barcola 28'", "Hakimi 39'"],
+        scorersAway: []
+      },
+      {
+        id: "104",
+        competition: "Serie A",
+        status: "74'",
+        statusType: "live",
+        home: { name: "Inter Milan", logo: "https://api-sports.io", score: 2 },
+        away: { name: "Juventus", logo: "https://api-sports.io", score: 2 },
+        scorersHome: ["Lautaro 14'", "Thuram 61'"],
+        scorersAway: ["Vlahovic 33'", "Yildiz 70'"]
+      }
+    ];
+            let allMatches = [];
+    let manualSlots = [null, null, null];
+
+    function initFromUrlOrStorage() {
+      const params = new URLSearchParams(window.location.search);
+      const urlMatchs = params.get("matchs");
+      if (urlMatchs) {
+        const ids = urlMatchs.split(",").map(s => s.trim());
+        manualSlots = [ids[0] || null, ids[1] || null, ids[2] || null];
+      } else {
+        const saved = localStorage.getItem("lstv_manual_slots");
+        if (saved) {
+          try { manualSlots = JSON.parse(saved); } catch(e) {}
+        }
+      }
+    }
+
+    function getPriorityScore(compName) {
+      if (!compName) return 999;
+      const lower = compName.toLowerCase();
+      for (let i = 0; i < COMPETITION_PRIORITY.length; i++) {
+        if (lower.includes(COMPETITION_PRIORITY[i].toLowerCase())) return i;
+      }
+      return 500;
+    }
+
+    async function fetchMatches() {
+      try {
+        const response = await fetch("./live_tv.json?t=" + Date.now());
+        if (!response.ok) throw new Error("Fichier non trouvé");
+        const data = await response.json();
+        if (data && Array.isArray(data.matches) && data.matches.length > 0) {
+          allMatches = data.matches;
+          document.getElementById("data-source-badge").textContent = "DIRECT API • SYNCHRONISÉ";
+        } else {
+          throw new Error("Aucun match dans live_tv.json");
+        }
+      } catch (err) {
+        allMatches = DEMO_MATCHES;
+        document.getElementById("data-source-badge").textContent = "MODE APERÇU (DÉMO)";
+      }
+      renderDashboard();
+    }
+
+    function getFeaturedMatches() {
+      const sortedByPrestige = [...allMatches].sort((a, b) => getPriorityScore(a.competition) - getPriorityScore(b.competition));
+      const chosen = [null, null, null];
+      const usedIds = new Set();
+
+      for (let i = 0; i < 3; i++) {
+        if (manualSlots[i]) {
+          const found = allMatches.find(m => String(m.id) === String(manualSlots[i]));
+          if (found) {
+            chosen[i] = found;
+            usedIds.add(String(found.id));
+          }
+        }
+      }
+
+      for (let i = 0; i < 3; i++) {
+        if (!chosen[i]) {
+          const nextBest = sortedByPrestige.find(m => !usedIds.has(String(m.id)));
+          if (nextBest) {
+            chosen[i] = nextBest;
+            usedIds.add(String(nextBest.id));
+          }
+        }
+      }
+      return chosen.filter(Boolean);
+    }
+
+    function renderDashboard() {
+      const featured = getFeaturedMatches();
+      const featuredIds = new Set(featured.map(m => String(m.id)));
+      const grid = document.getElementById("featured-grid");
+
+      grid.innerHTML = featured.map(match => {
+        let badgeClass = "minute-badge";
+        if (match.statusType === "paused") badgeClass += " paused";
+        if (match.statusType === "finished") badgeClass += " finished";
+
+        const homeScorersHtml = (match.scorersHome || []).map(s => `<div class="scorer-item">⚽ ${s}</div>`).join("");
+        const awayScorersHtml = (match.scorersAway || []).map(s => `<div class="scorer-item">${s} ⚽</div>`).join("");
+
+        return `
+          <div class="match-card">
+            <div class="comp-header">${match.competition}</div>
+            <div class="teams-row">
+              <div class="team-box">
+                <div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div>
+                <div class="team-name">${match.home.name}</div>
+              </div>
+              <div class="score-center">
+                <div class="${badgeClass}">${match.status}</div>
+                <div class="score-digits">${match.home.score} - ${match.away.score}</div>
+              </div>
+              <div class="team-box">
+                <div class="team-logo-wrap"><img class="team-logo" src="${match.away.logo}" alt="${match.away.name}"></div>
+                <div class="team-name">${match.away.name}</div>
+              </div>
+            </div>
+            <div class="scorers-box">
+              <div class="scorers-col">${homeScorersHtml || "—"}</div>
+              <div class="scorers-col away">${awayScorersHtml || "—"}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const remaining = allMatches.filter(m => !featuredIds.has(String(m.id)));
+      const tickerList = remaining.length > 0 ? remaining : allMatches;
+
+      document.getElementById("ticker-content").innerHTML = tickerList.map(m =>
+        `<span class="ticker-match"><span style="color:#38bdf8">[${m.competition}]</span> <span>${m.home.name} <strong>${m.home.score} - ${m.away.score}</strong> ${m.away.name}</span> <span class="ticker-min">(${m.status})</span></span>`
+      ).join(" • ");
+    }
+
+    function toggleAdmin() {
+      const modal = document.getElementById("admin-modal");
+      if (!modal.classList.contains("open")) {
+        populateAdminSelects();
+        modal.classList.add("open");
+      } else {
+        modal.classList.remove("open");
+      }
+    }
+
+    function populateAdminSelects() {
+      for (let i = 0; i < 3; i++) {
+        const select = document.getElementById(`select-slot-${i}`);
+        select.innerHTML = `<option value="">🤖 Automatique (Meilleure affiche disponible)</option>` +
+          allMatches.map(m => `<option value="${m.id}" ${String(manualSlots[i]) === String(m.id) ? "selected" : ""}>[ID: ${m.id}] ${m.competition} : ${m.home.name} ${m.home.score}-${m.away.score} ${m.away.name} (${m.status})</option>`).join("");
+      }
+    }
+
+    function saveManualSlots() {
+      for (let i = 0; i < 3; i++) {
+        const val = document.getElementById(`select-slot-${i}`).value;
+        manualSlots[i] = val ? val : null;
+      }
+      localStorage.setItem("lstv_manual_slots", JSON.stringify(manualSlots));
+      renderDashboard();
+      toggleAdmin();
+    }
+
+    function resetManualSlots() {
+      manualSlots = [null, null, null];
+      localStorage.removeItem("lstv_manual_slots");
+      populateAdminSelects();
+      renderDashboard();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key.toLowerCase() === "m") toggleAdmin();
+    });
+
+    function updateClock() {
+      const now = new Date();
+      document.getElementById("clock").textContent = now.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+    }
+
+    initFromUrlOrStorage();
+    updateClock();
+    setInterval(updateClock, 1000);
+    fetchMatches();
+    setInterval(fetchMatches, 30000);
+  </script>
+</body>
+</html>
