@@ -39,6 +39,7 @@
       justify-content: space-between;
       align-items: center;
       padding: 14px 36px 6px 36px;
+      z-index: 10;
     }
 
     .brand { display: flex; align-items: center; gap: 14px; cursor: pointer; }
@@ -97,14 +98,54 @@
       border-radius: 8px;
       color: #f8fafc;
     }
-
-    main {
+        main {
       flex: 1;
       display: grid;
       grid-template-rows: 1.15fr 1fr;
       grid-template-columns: 1fr 1fr;
       gap: 18px;
       padding: 8px 36px 14px 36px;
+    }
+
+    /* ÉCRAN VIDÉO INTERMÈDE (QUAND 0 GRAND MATCH EN DIRECT) */
+    #intermede-screen {
+      display: none;
+      flex: 1;
+      padding: 8px 36px 14px 36px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-frame {
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+      background: #000;
+      position: relative;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-overlay-tag {
+      position: absolute;
+      bottom: 18px;
+      right: 22px;
+      background: rgba(6, 11, 22, 0.82);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 7px 16px;
+      border-radius: 50px;
+      letter-spacing: 1px;
     }
 
     .match-card {
@@ -164,7 +205,6 @@
       margin: 6px 0;
     }
 
-    /* Cartes du bas : logo au-dessus du nom pour une lisibilité parfaite */
     .team-box {
       flex: 1;
       display: flex;
@@ -174,7 +214,6 @@
       gap: 8px;
     }
 
-    /* Grande affiche du haut : nom et logo côte à côte */
     .featured-main .team-box { flex-direction: row; gap: 18px; }
     .featured-main .team-box.home { justify-content: flex-end; text-align: right; }
     .featured-main .team-box.away { justify-content: flex-start; text-align: left; }
@@ -238,8 +277,7 @@
     }
 
     .featured-main .score-digits { font-size: 62px; }
-
-    .scorers-box {
+        .scorers-box {
       background: rgba(6, 11, 22, 0.65);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 10px;
@@ -264,6 +302,7 @@
       display: flex;
       align-items: center;
       overflow: hidden;
+      z-index: 10;
     }
 
     .ticker-label {
@@ -320,8 +359,8 @@
     .btn-reset { background: #334155; color: #f8fafc; }
     .btn-save { background: var(--neon-green); color: #042f2e; }
   </style>
-    </head>
-    <body>
+</head>
+<body>
 
   <header>
     <div class="brand" onclick="toggleAdmin()" title="Cliquer ou appuyer sur M pour choisir les matchs">
@@ -330,14 +369,21 @@
     </div>
     <div class="header-info">
       <span id="data-source-badge">MULTIPLEX DIRECT</span>
-      <div class="clock-box" id="clock">23:00</div>
+      <div class="clock-box" id="clock">00:55</div>
     </div>
   </header>
 
   <main id="featured-grid"></main>
 
+  <div id="intermede-screen">
+    <div class="video-frame">
+      <video id="intermede-video" src="./intermede.mp4" autoplay loop muted playsinline></video>
+      <div class="video-overlay-tag">⚽ PAUSE FOOT & FUN • RETOUR AUX SCORES DÈS LE COUP D'ENVOI</div>
+    </div>
+  </div>
+
   <footer>
-    <div class="ticker-label">AUTRES SCORES EN DIRECT</div>
+    <div class="ticker-label" id="ticker-title">AUTRES SCORES EN DIRECT</div>
     <div class="ticker-track-wrap">
       <div class="ticker-track" id="ticker-content">Chargement des matchs en cours...</div>
     </div>
@@ -365,48 +411,12 @@
       </div>
     </div>
   </div>
-
-  <script>
-    const LOGO_BASE = "https://media.api-sports" + ".io/football/teams/";
-
+    <script>
     const COMPETITION_PRIORITY = [
       "Champions League", "World Cup", "Euro", "Africa Cup", "CAN",
       "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1",
       "Europa League", "Conference League", "Nations League",
       "FA Cup", "Copa del Rey", "Coupe de France"
-    ];
-
-    const DEMO_MATCHES = [
-      {
-        id: "101",
-        competition: "UEFA Champions League",
-        status: "68'",
-        statusType: "live",
-        home: { name: "Real Madrid", logo: LOGO_BASE + "541.png", score: 2 },
-        away: { name: "Bayern Munich", logo: LOGO_BASE + "157.png", score: 1 },
-        scorersHome: ["Vinicius Jr 23'", "Bellingham 54'"],
-        scorersAway: ["Kane 41'"]
-      },
-      {
-        id: "102",
-        competition: "La Liga",
-        status: "52'",
-        statusType: "live",
-        home: { name: "FC Barcelona", logo: LOGO_BASE + "529.png", score: 2 },
-        away: { name: "Atletico Madrid", logo: LOGO_BASE + "530.png", score: 1 },
-        scorersHome: ["Yamal 19'", "Lewandowski 48'"],
-        scorersAway: ["Griezmann 35'"]
-      },
-      {
-        id: "103",
-        competition: "La Liga",
-        status: "MI-TEMPS",
-        statusType: "paused",
-        home: { name: "Real Betis", logo: LOGO_BASE + "543.png", score: 1 },
-        away: { name: "Sevilla", logo: LOGO_BASE + "536.png", score: 1 },
-        scorersHome: ["Isco 28'"],
-        scorersAway: ["Lukebakio 42'"]
-      }
     ];
 
     let allMatches = [];
@@ -442,13 +452,11 @@
         const data = await response.json();
         if (data && Array.isArray(data.matches) && data.matches.length > 0) {
           allMatches = data.matches;
-          document.getElementById("data-source-badge").textContent = "DIRECT API • SYNCHRONISÉ";
         } else {
-          throw new Error("Aucun match dans live_tv.json");
+          allMatches = [];
         }
       } catch (err) {
-        allMatches = DEMO_MATCHES;
-        document.getElementById("data-source-badge").textContent = "MODE APERÇU (DÉMO)";
+        allMatches = [];
       }
       renderDashboard();
     }
@@ -481,9 +489,35 @@
     }
 
     function renderDashboard() {
+      const grid = document.getElementById("featured-grid");
+      const intermede = document.getElementById("intermede-screen");
+      const video = document.getElementById("intermede-video");
+      const badge = document.getElementById("data-source-badge");
+      const tickerTitle = document.getElementById("ticker-title");
+      const tickerContent = document.getElementById("ticker-content");
+
+      if (!allMatches || allMatches.length === 0) {
+        grid.style.display = "none";
+        intermede.style.display = "flex";
+        badge.textContent = "INTERMÈDE TV • EN ATTENTE DE MATCHS";
+        tickerTitle.textContent = "LIVE SPORT TV • 24H/24";
+        tickerContent.innerHTML = `<span class="ticker-match">⚽ Aucun grand match en direct pour le moment — Retour automatique au Multiplex dès le prochain coup d'envoi (LDC, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, CAN, Coupe du Monde) • Abonnez-vous et partagez le direct ! 🔥</span>`;
+        if (video && video.paused) {
+          video.play().catch(() => {});
+        }
+        return;
+      }
+
+      if (video && !video.paused) {
+        video.pause();
+      }
+      intermede.style.display = "none";
+      grid.style.display = "grid";
+      badge.textContent = "DIRECT API • SYNCHRONISÉ";
+      tickerTitle.textContent = "AUTRES SCORES EN DIRECT";
+
       const featured = getFeaturedMatches();
       const featuredIds = new Set(featured.map(m => String(m.id)));
-      const grid = document.getElementById("featured-grid");
 
       grid.innerHTML = featured.map((match, index) => {
         let badgeClass = "minute-badge";
@@ -521,7 +555,7 @@
       const remaining = allMatches.filter(m => !featuredIds.has(String(m.id)));
       const tickerList = remaining.length > 0 ? remaining : allMatches;
 
-      document.getElementById("ticker-content").innerHTML = tickerList.map(m =>
+      tickerContent.innerHTML = tickerList.map(m =>
         `<span class="ticker-match"><span style="color:#38bdf8">[${m.competition}]</span> <span>${m.home.name} <strong>${m.home.score} - ${m.away.score}</strong> ${m.away.name}</span> <span class="ticker-min">(${m.status})</span></span>`
       ).join(" • ");
     }
@@ -577,4 +611,5 @@
     setInterval(fetchMatches, 30000);
   </script>
 </body>
-</html>
+  </html>
+  
