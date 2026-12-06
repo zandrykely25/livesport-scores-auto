@@ -86,7 +86,7 @@ def verifier_evenements():
         m for m in tous_matchs
         if (m.get("fixture", {}).get("status", {}).get("short") or "") in ("1H", "HT", "2H", "ET", "BT", "P", "LIVE")
     ]
-        print(f"Matchs du jour : {len(tous_matchs)} | En direct : {len(matchs)}")
+    print(f"Matchs du jour : {len(tous_matchs)} | En direct : {len(matchs)}")
     changements = False
     matchs_tv = []
 
