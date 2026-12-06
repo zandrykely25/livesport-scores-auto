@@ -1,0 +1,43 @@
+name: Diffusion Direct Video TV
+
+on:
+  workflow_dispatch:
+    inputs:
+      matchs_forces:
+        description: "IDs des matchs à forcer (ex: 12345,67890) ou vide pour Auto"
+        required: false
+        default: ""
+
+jobs:
+  stream-facebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - name: Installer Chrome, Xvfb et FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb google-chrome-stable ffmpeg curl
+
+      - name: Telecharger musique libre de droits
+        run: curl -L "https://soundhelix.com" -o audio.mp3
+              - name: Lancer le direct vers Facebook Live
+        env:
+          FB_STREAM_KEY: ${{ secrets.FB_STREAM_KEY }}
+          MATCHS: ${{ github.event.inputs.matchs_forces }}
+        run: |
+          URL="https://github.io"
+          if [ -n "$MATCHS" ]; then
+            URL="${URL}?matchs=${MATCHS}"
+          fi
+          Xvfb :99 -screen 0 1920x1080x24 &
+          export DISPLAY=:99
+          sleep 2
+          google-chrome --no-sandbox --disable-gpu --kiosk --window-size=1920,1080 "$URL" &
+          sleep 5
+          ffmpeg -re -f x11grab -framerate 30 -video_size 1920x1080 -i :99.0 \
+            -stream_loop -1 -i audio.mp3 \
+            -c:v libx264 -preset veryfast -b:v 2500k -maxrate 2500k -bufsize 5000k \
+            -pix_fmt yuv420p -g 60 \
+            -c:a aac -b:a 128k -ar 44100 \
+            -f flv "rtmps://https://facebook.com{FB_STREAM_KEY}"
+            
