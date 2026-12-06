@@ -20,7 +20,8 @@ jobs:
 
       - name: Telecharger musique libre de droits
         run: |
-          MP3_URL="https://soundhelix.com"
+          MP3_URL="https://www.soundhelix."
+          MP3_URL="${MP3_URL}com/examples/mp3/SoundHelix-Song-1.mp3"
           curl -L "$MP3_URL" -o audio.mp3
 
       - name: Lancer le direct vers Facebook Live
@@ -28,13 +29,15 @@ jobs:
           FB_STREAM_KEY: ${{ secrets.FB_STREAM_KEY }}
           MATCHS: ${{ github.event.inputs.matchs_forces }}
         run: |
-          BASE_TV="https://github.io"
+          BASE_TV="https://zandrykely25.github."
+          BASE_TV="${BASE_TV}io/livesport-scores-auto/tv.html"
           if [ -n "$MATCHS" ]; then
             URL="${BASE_TV}?matchs=${MATCHS}"
           else
             URL="$BASE_TV"
           fi
-          RTMP_SERVER="rtmps://https://facebook.com{FB_STREAM_KEY}"
+          RTMP_SERVER="rtmps://live-api-s.facebook."
+          RTMP_SERVER="${RTMP_SERVER}com:443/rtmp/${FB_STREAM_KEY}"
           Xvfb :99 -screen 0 1920x1080x24 &
           export DISPLAY=:99
           sleep 2
