@@ -67,7 +67,7 @@
     ]
   },
   "1550221": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_CESARE CASADEI_13",
@@ -104,6 +104,11 @@
     ]
   },
   "1581577": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1649686": {
     "ht": false,
     "reds": [],
     "goals": []
