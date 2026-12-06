@@ -131,7 +131,8 @@
     "ht": true,
     "reds": [],
     "goals": [
-      "0_AIMAR OROZ_3"
+      "0_AIMAR OROZ_3",
+      "6_ANTE BUDIMIR_50"
     ]
   },
   "1607483": {
@@ -161,7 +162,40 @@
     "ht": false,
     "reds": [],
     "goals": [
-      "0_BUTEUR_20"
+      "0_BUTEUR_20",
+      "0_KIRIL·POPOV_19"
+    ]
+  },
+  "1550223": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1552845": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1557501": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1557504": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1581579": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1648826": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "0_DODO_5"
     ]
   }
 }
