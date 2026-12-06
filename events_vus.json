@@ -137,7 +137,9 @@
   },
   "1607483": {
     "ht": true,
-    "reds": [],
+    "reds": [
+      "15_Joueur_90"
+    ],
     "goals": [
       "3_BUTEUR_45",
       "3_M. ALLELA_45",
@@ -199,7 +201,7 @@
     ]
   },
   "1557504": {
-    "ht": false,
+    "ht": true,
     "reds": [
       "5_Amar Dedić_45"
     ],
@@ -233,7 +235,8 @@
     "goals": [
       "0_JORDAN CLARK_10",
       "1_LUKE MCCORMICK_12",
-      "2_CALLUM MARSHALL_18"
+      "2_CALLUM MARSHALL_18",
+      "2_ARCHIE LANG_18"
     ]
   }
 }
