@@ -45,7 +45,9 @@ jobs:
           sleep 2
           openbox &
           sleep 1
-          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
+          google-chrome --no-sandbox --disable-gpu --disable-dev-shm-usage \
+            --no-first-run --no-default-browser-check --user-data-dir=/tmp/chrome \
+            --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
           sleep 5
 
           ffmpeg -re -f x11grab -draw_mouse 0 -framerate 30 -video_size 1280x720 -i :99.0 \
