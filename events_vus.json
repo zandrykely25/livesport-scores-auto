@@ -140,7 +140,8 @@
     "reds": [],
     "goals": [
       "3_BUTEUR_45",
-      "3_M. ALLELA_45"
+      "3_M. ALLELA_45",
+      "8_G. AYADI_74"
     ]
   },
   "1607487": {
@@ -152,14 +153,16 @@
       "7_BUTEUR_61",
       "7_A. YAAKOUBI_61",
       "8_R. AZZOUZ_64",
-      "9_O. BAHRI_67"
+      "9_O. BAHRI_67",
+      "11_O. BAHRI_67"
     ]
   },
   "1607488": {
     "ht": true,
     "reds": [],
     "goals": [
-      "2_M. W. DJOUMEKOU R._21"
+      "2_M. W. DJOUMEKOU R._21",
+      "10_A. TLILI_64"
     ]
   },
   "1565545": {
@@ -175,7 +178,8 @@
     "ht": false,
     "reds": [],
     "goals": [
-      "1_FRANCK KESSIÉ_20"
+      "1_FRANCK KESSIÉ_20",
+      "2_NIKOLA KRSTOVIĆ_27"
     ]
   },
   "1552845": {
@@ -210,5 +214,15 @@
       "0_DODO_5",
       "1_R. PRSA_24"
     ]
+  },
+  "1575246": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1649672": {
+    "ht": false,
+    "reds": [],
+    "goals": []
   }
 }
