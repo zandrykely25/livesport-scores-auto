@@ -8,12 +8,15 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: write
+
 jobs:
   stream-facebook:
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
-      - name: Recuperer le depot et les fichiers audio
+      - name: Recuperer le depot et les fichiers audio/video
         uses: actions/checkout@v4
 
       - name: Installer Chrome, Xvfb, Openbox et FFmpeg
@@ -22,6 +25,18 @@ jobs:
           sudo apt-get install -y xvfb openbox google-chrome-stable ffmpeg
           sudo mkdir -p /etc/opt/chrome/policies/managed
           echo '{"TranslateEnabled": false}' | sudo tee /etc/opt/chrome/policies/managed/no_translate.json
+
+      - name: Convertir intermede.mp4 en WebM compatible Chrome Linux
+        run: |
+          if [ -f intermede.mp4 ] && [ ! -f intermede.webm ]; then
+            ffmpeg -i intermede.mp4 -c:v libvpx -crf 12 -b:v 1500k -an intermede.webm
+            git config user.name "Live TV Bot"
+            git config user.email "bot@https://github.com"
+            git add intermede.webm
+            git commit -m "Conversion auto intermede.webm"
+            git push
+            sleep 15
+          fi
 
       - name: Preparer la piste voix toutes les 2 minutes
         run: |
