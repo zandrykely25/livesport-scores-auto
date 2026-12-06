@@ -70,7 +70,8 @@
     "ht": false,
     "reds": [],
     "goals": [
-      "0_CESARE CASADEI_13"
+      "0_CESARE CASADEI_13",
+      "3_HAMED JUNIOR TRAORÈ_35"
     ]
   },
   "1639399": {
@@ -98,7 +99,13 @@
     "goals": [
       "0_LI SHUAI_14",
       "1_MATEUS VITAL_17",
-      "4_LIU ZHURUN_32"
+      "4_LIU ZHURUN_32",
+      "7_O. TATY MARITU_51"
     ]
+  },
+  "1581577": {
+    "ht": false,
+    "reds": [],
+    "goals": []
   }
 }
