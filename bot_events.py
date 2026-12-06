@@ -69,15 +69,24 @@ def verifier_evenements():
         print("Erreur : Clé APIFOOTBALL_KEY manquante.")
         return
 
-    memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
-    r = requests.get(f"{BASE_URL}/fixtures?live=all", headers=HEADERS, timeout=15)
+        memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
+    date_jour = datetime.utcnow().strftime("%Y-%m-%d")
+    r = requests.get(f"{BASE_URL}/fixtures?date={date_jour}", headers=HEADERS, timeout=15)
     print(f"Statut API-Football : {r.status_code}")
     if r.status_code != 200:
         print(f"Erreur API : {r.text[:200]}")
         return
 
-    matchs = r.json().get("response", [])
-    print(f"Matchs en direct trouvés : {len(matchs)}")
+    data_json = r.json()
+    if data_json.get("errors"):
+        print(f"Message API-Football : {data_json.get('errors')}")
+
+    tous_matchs = data_json.get("response", [])
+    matchs = [
+        m for m in tous_matchs
+        if (m.get("fixture", {}).get("status", {}).get("short") or "") in ("1H", "HT", "2H", "ET", "BT", "P", "LIVE")
+    ]
+        print(f"Matchs du jour : {len(tous_matchs)} | En direct : {len(matchs)}")
     changements = False
     matchs_tv = []
 
