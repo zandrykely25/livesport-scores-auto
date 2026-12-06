@@ -225,7 +225,7 @@
     ]
   },
   "1575246": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "1_SERHOU GUIRASSY_19"
@@ -240,5 +240,15 @@
       "2_CALLUM MARSHALL_18",
       "2_ARCHIE LANG_18"
     ]
+  },
+  "1570474": {
+    "ht": false,
+    "reds": [],
+    "goals": []
+  },
+  "1649676": {
+    "ht": false,
+    "reds": [],
+    "goals": []
   }
 }
