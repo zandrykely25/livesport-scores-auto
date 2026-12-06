@@ -114,7 +114,8 @@
     "reds": [],
     "goals": [
       "0_BUTEUR_46",
-      "0_G. MANVELYAN_46"
+      "0_G. MANVELYAN_46",
+      "4_BUTEUR_84"
     ]
   },
   "1649686": {
@@ -122,7 +123,8 @@
     "reds": [],
     "goals": [
       "1_CJ HAMILTON_27",
-      "3_JERRY YATES_48"
+      "3_JERRY YATES_48",
+      "7_JOSH BOWLER_67"
     ]
   },
   "1570478": {
@@ -135,12 +137,16 @@
   "1607483": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "3_BUTEUR_45"
+    ]
   },
   "1607487": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "3_BUTEUR_34"
+    ]
   },
   "1607488": {
     "ht": false,
@@ -148,5 +154,10 @@
     "goals": [
       "2_M. W. DJOUMEKOU R._21"
     ]
+  },
+  "1565545": {
+    "ht": false,
+    "reds": [],
+    "goals": []
   }
 }
