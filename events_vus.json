@@ -175,7 +175,7 @@
     ]
   },
   "1550223": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "1_FRANCK KESSIÉ_20",
@@ -184,14 +184,14 @@
     ]
   },
   "1552845": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_ALEJANDRO GOMES RODRÍGUEZ_23"
     ]
   },
   "1557501": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "2_THIERNO BARRY_19",
@@ -200,16 +200,20 @@
   },
   "1557504": {
     "ht": false,
-    "reds": [],
-    "goals": []
+    "reds": [
+      "5_Amar Dedić_45"
+    ],
+    "goals": [
+      "3_TRAI HUME_45"
+    ]
   },
   "1581579": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": []
   },
   "1648826": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_DODO_5",
@@ -219,14 +223,17 @@
   "1575246": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "1_SERHOU GUIRASSY_19"
+    ]
   },
   "1649672": {
     "ht": false,
     "reds": [],
     "goals": [
       "0_JORDAN CLARK_10",
-      "1_LUKE MCCORMICK_12"
+      "1_LUKE MCCORMICK_12",
+      "2_CALLUM MARSHALL_18"
     ]
   }
 }
