@@ -149,7 +149,10 @@
     "goals": [
       "3_BUTEUR_34",
       "3_M. HAMROUNI_43",
-      "7_BUTEUR_61"
+      "7_BUTEUR_61",
+      "7_A. YAAKOUBI_61",
+      "8_R. AZZOUZ_64",
+      "9_O. BAHRI_67"
     ]
   },
   "1607488": {
@@ -160,27 +163,35 @@
     ]
   },
   "1565545": {
-    "ht": false,
+    "ht": true,
     "reds": [],
     "goals": [
       "0_BUTEUR_20",
-      "0_KIRIL·POPOV_19"
+      "0_KIRIL·POPOV_19",
+      "1_MOR TALLA GAYE_43"
     ]
   },
   "1550223": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "1_FRANCK KESSIÉ_20"
+    ]
   },
   "1552845": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "0_ALEJANDRO GOMES RODRÍGUEZ_23"
+    ]
   },
   "1557501": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "2_THIERNO BARRY_19",
+      "3_HUGO LARSSON_22"
+    ]
   },
   "1557504": {
     "ht": false,
@@ -196,7 +207,8 @@
     "ht": false,
     "reds": [],
     "goals": [
-      "0_DODO_5"
+      "0_DODO_5",
+      "1_R. PRSA_24"
     ]
   }
 }
