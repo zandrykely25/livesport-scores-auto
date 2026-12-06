@@ -8,10 +8,10 @@
   <style>
     :root {
       --bg-dark: #060b16;
-      --bg-gradient: radial-gradient(circle at 50% 15%, #122852 0%, #060b16 78%);
-      --card-bg: rgba(13, 25, 48, 0.9);
-      --card-border: rgba(56, 189, 248, 0.28);
-      --gold-border: rgba(250, 204, 21, 0.55);
+      --bg-gradient: radial-gradient(circle at 50% 15%, #132c5c 0%, #060b16 80%);
+      --card-bg: rgba(13, 25, 48, 0.92);
+      --card-border: rgba(56, 189, 248, 0.3);
+      --gold-border: rgba(250, 204, 21, 0.65);
       --neon-green: #10b981;
       --live-red: #ef4444;
       --text-main: #ffffff;
@@ -38,7 +38,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 40px 8px 40px;
+      padding: 14px 36px 6px 36px;
     }
 
     .brand { display: flex; align-items: center; gap: 14px; cursor: pointer; }
@@ -72,7 +72,7 @@
 
     .channel-title {
       font-family: 'Montserrat', sans-serif;
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 900;
       text-transform: uppercase;
       background: linear-gradient(90deg, #ffffff, #cbd5e1);
@@ -83,50 +83,48 @@
     .header-info {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       color: var(--text-muted);
-      font-size: 15px;
+      font-size: 14px;
     }
 
     .clock-box {
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 7px 15px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 6px 14px;
       border-radius: 8px;
       color: #f8fafc;
     }
 
-    /* GRILLE : 1 GRANDE AFFICHE EN HAUT + 2 MOYENNES EN BAS */
     main {
       flex: 1;
       display: grid;
-      grid-template-rows: 1.25fr 1fr;
+      grid-template-rows: 1.15fr 1fr;
       grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      padding: 10px 40px 18px 40px;
+      gap: 18px;
+      padding: 8px 36px 14px 36px;
     }
 
     .match-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
-      padding: 16px 26px;
+      padding: 14px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
       position: relative;
       overflow: hidden;
     }
 
-    /* CARTE PRINCIPALE (GRANDE AFFICHE DU HAUT) */
     .match-card.featured-main {
       grid-column: 1 / 3;
       border: 1.5px solid var(--gold-border);
-      background: linear-gradient(135deg, rgba(16, 33, 66, 0.95), rgba(10, 20, 40, 0.95));
-      padding: 20px 42px;
+      background: linear-gradient(135deg, rgba(18, 38, 76, 0.96), rgba(9, 19, 38, 0.96));
+      padding: 18px 40px;
     }
 
     .match-card.featured-main::before {
@@ -142,10 +140,10 @@
       font-size: 12px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 1.4px;
+      letter-spacing: 1.3px;
       color: #38bdf8;
       background: rgba(56, 189, 248, 0.12);
-      padding: 5px 14px;
+      padding: 4px 14px;
       border-radius: 50px;
       align-self: center;
       border: 1px solid rgba(56, 189, 248, 0.25);
@@ -154,48 +152,51 @@
     .featured-main .comp-header {
       font-size: 14px;
       color: #fde047;
-      background: rgba(250, 204, 21, 0.12);
-      border-color: rgba(250, 204, 21, 0.35);
+      background: rgba(250, 204, 21, 0.14);
+      border-color: rgba(250, 204, 21, 0.4);
     }
 
-    /* DISPOSITION HORIZONTALE DES ÉQUIPES */
     .teams-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      margin: 8px 0;
+      gap: 10px;
+      margin: 6px 0;
     }
 
+    /* Cartes du bas : logo au-dessus du nom pour une lisibilité parfaite */
     .team-box {
       flex: 1;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 16px;
+      text-align: center;
+      gap: 8px;
     }
 
-    .team-box.home { justify-content: flex-end; text-align: right; }
-    .team-box.away { justify-content: flex-start; text-align: left; }
+    /* Grande affiche du haut : nom et logo côte à côte */
+    .featured-main .team-box { flex-direction: row; gap: 18px; }
+    .featured-main .team-box.home { justify-content: flex-end; text-align: right; }
+    .featured-main .team-box.away { justify-content: flex-start; text-align: left; }
 
     .team-logo-wrap {
-      width: 68px; height: 68px;
-      background: rgba(255, 255, 255, 0.06);
+      width: 64px; height: 64px;
+      background: rgba(255, 255, 255, 0.08);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       flex-shrink: 0;
     }
 
-    .featured-main .team-logo-wrap { width: 96px; height: 96px; padding: 12px; }
-
+    .featured-main .team-logo-wrap { width: 92px; height: 92px; padding: 12px; }
     .team-logo { width: 100%; height: 100%; object-fit: contain; }
 
     .team-name {
       font-family: 'Montserrat', sans-serif;
-      font-size: 20px;
+      font-size: 16px;
       font-weight: 800;
       color: #f8fafc;
       line-height: 1.2;
@@ -208,16 +209,18 @@
       flex-direction: column;
       align-items: center;
       gap: 6px;
-      min-width: 150px;
+      min-width: 110px;
     }
+
+    .featured-main .score-center { min-width: 160px; }
 
     .minute-badge {
       background: var(--neon-green);
       color: #042f2e;
       font-family: 'Montserrat', sans-serif;
       font-weight: 900;
-      font-size: 14px;
-      padding: 3px 12px;
+      font-size: 13px;
+      padding: 3px 11px;
       border-radius: 6px;
     }
 
@@ -227,7 +230,7 @@
 
     .score-digits {
       font-family: 'Montserrat', sans-serif;
-      font-size: 42px;
+      font-size: 38px;
       font-weight: 900;
       letter-spacing: 2px;
       color: #ffffff;
@@ -237,27 +240,27 @@
     .featured-main .score-digits { font-size: 62px; }
 
     .scorers-box {
-      background: rgba(6, 11, 22, 0.6);
-      border: 1px solid rgba(255, 255, 255, 0.07);
+      background: rgba(6, 11, 22, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 10px;
-      padding: 8px 16px;
-      min-height: 36px;
+      padding: 7px 14px;
+      min-height: 34px;
       display: flex;
       justify-content: space-between;
-      gap: 20px;
-      font-size: 13px;
+      gap: 14px;
+      font-size: 12px;
       color: #cbd5e1;
     }
 
-    .featured-main .scorers-box { font-size: 15px; padding: 10px 24px; }
-    .scorers-col { flex: 1; display: flex; flex-wrap: wrap; gap: 12px; }
+    .featured-main .scorers-box { font-size: 15px; padding: 9px 22px; }
+    .scorers-col { flex: 1; display: flex; flex-wrap: wrap; gap: 10px; }
     .scorers-col.away { justify-content: flex-end; text-align: right; }
     .scorer-item { font-weight: 600; }
 
     footer {
       background: rgba(9, 17, 34, 0.96);
       border-top: 2px solid #1e3a8a;
-      height: 50px;
+      height: 46px;
       display: flex;
       align-items: center;
       overflow: hidden;
@@ -269,7 +272,7 @@
       font-family: 'Montserrat', sans-serif;
       font-weight: 800;
       font-size: 13px;
-      padding: 0 22px;
+      padding: 0 20px;
       height: 100%;
       display: flex;
       align-items: center;
@@ -284,7 +287,7 @@
       padding-left: 100%;
       animation: tickerScroll 35s linear infinite;
       font-family: 'Montserrat', sans-serif;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 700;
       color: #e2e8f0;
     }
@@ -317,8 +320,8 @@
     .btn-reset { background: #334155; color: #f8fafc; }
     .btn-save { background: var(--neon-green); color: #042f2e; }
   </style>
-</head>
-<body>
+    </head>
+    <body>
 
   <header>
     <div class="brand" onclick="toggleAdmin()" title="Cliquer ou appuyer sur M pour choisir les matchs">
@@ -327,7 +330,7 @@
     </div>
     <div class="header-info">
       <span id="data-source-badge">MULTIPLEX DIRECT</span>
-      <div class="clock-box" id="clock">22:45</div>
+      <div class="clock-box" id="clock">23:00</div>
     </div>
   </header>
 
@@ -364,6 +367,8 @@
   </div>
 
   <script>
+    const LOGO_BASE = "https://media.api-sports" + ".io/football/teams/";
+
     const COMPETITION_PRIORITY = [
       "Champions League", "World Cup", "Euro", "Africa Cup", "CAN",
       "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1",
@@ -377,8 +382,8 @@
         competition: "UEFA Champions League",
         status: "68'",
         statusType: "live",
-        home: { name: "Real Madrid", logo: "https://api-sports.io", score: 2 },
-        away: { name: "Bayern Munich", logo: "https://api-sports.io", score: 1 },
+        home: { name: "Real Madrid", logo: LOGO_BASE + "541.png", score: 2 },
+        away: { name: "Bayern Munich", logo: LOGO_BASE + "157.png", score: 1 },
         scorersHome: ["Vinicius Jr 23'", "Bellingham 54'"],
         scorersAway: ["Kane 41'"]
       },
@@ -387,8 +392,8 @@
         competition: "La Liga",
         status: "52'",
         statusType: "live",
-        home: { name: "FC Barcelona", logo: "https://api-sports.io", score: 2 },
-        away: { name: "Atletico Madrid", logo: "https://api-sports.io", score: 1 },
+        home: { name: "FC Barcelona", logo: LOGO_BASE + "529.png", score: 2 },
+        away: { name: "Atletico Madrid", logo: LOGO_BASE + "530.png", score: 1 },
         scorersHome: ["Yamal 19'", "Lewandowski 48'"],
         scorersAway: ["Griezmann 35'"]
       },
@@ -397,13 +402,14 @@
         competition: "La Liga",
         status: "MI-TEMPS",
         statusType: "paused",
-        home: { name: "Real Betis", logo: "https://api-sports.io", score: 1 },
-        away: { name: "Sevilla", logo: "https://api-sports.io", score: 1 },
+        home: { name: "Real Betis", logo: LOGO_BASE + "543.png", score: 1 },
+        away: { name: "Sevilla", logo: LOGO_BASE + "536.png", score: 1 },
         scorersHome: ["Isco 28'"],
         scorersAway: ["Lukebakio 42'"]
       }
     ];
-        let allMatches = [];
+
+    let allMatches = [];
     let manualSlots = [null, null, null];
 
     function initFromUrlOrStorage() {
@@ -493,8 +499,7 @@
             <div class="comp-header">${match.competition}</div>
             <div class="teams-row">
               <div class="team-box home">
-                <div class="team-name">${match.home.name}</div>
-                <div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div>
+                ${index === 0 ? `<div class="team-name">${match.home.name}</div><div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div>` : `<div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div><div class="team-name">${match.home.name}</div>`}
               </div>
               <div class="score-center">
                 <div class="${badgeClass}">${match.status}</div>
