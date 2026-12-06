@@ -179,7 +179,8 @@
     "reds": [],
     "goals": [
       "1_FRANCK KESSIÉ_20",
-      "2_NIKOLA KRSTOVIĆ_27"
+      "2_NIKOLA KRSTOVIĆ_27",
+      "3_ROMANO FLORIANI MUSSOLINI_35"
     ]
   },
   "1552845": {
@@ -223,6 +224,9 @@
   "1649672": {
     "ht": false,
     "reds": [],
-    "goals": []
+    "goals": [
+      "0_JORDAN CLARK_10",
+      "1_LUKE MCCORMICK_12"
+    ]
   }
 }
