@@ -26,14 +26,14 @@ jobs:
           sudo mkdir -p /etc/opt/chrome/policies/managed
           echo '{"TranslateEnabled": false}' | sudo tee /etc/opt/chrome/policies/managed/no_translate.json
 
-      - name: Convertir intermede.mp4 en WebM compatible Chrome Linux
+      - name: Convertir intermede.mp4 en GIF anime fluide
         run: |
-          if [ -f intermede.mp4 ] && [ ! -f intermede.webm ]; then
-            ffmpeg -i intermede.mp4 -c:v libvpx -crf 12 -b:v 1500k -an intermede.webm
+          if [ -f intermede.mp4 ] && [ ! -f intermede.gif ]; then
+            ffmpeg -i intermede.mp4 -vf "fps=15,scale=854:-1:flags=lanczos" -loop 0 intermede.gif
             git config user.name "Live TV Bot"
             git config user.email "bot@https://github.com"
-            git add intermede.webm
-            git commit -m "Conversion auto intermede.webm"
+            git add intermede.gif
+            git commit -m "Conversion auto intermede.gif"
             git push
             sleep 15
           fi
