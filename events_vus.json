@@ -248,12 +248,16 @@
       "1_LUKE MCCORMICK_12",
       "2_CALLUM MARSHALL_18",
       "2_ARCHIE LANG_18",
-      "5_CALLUM MARSHALL_50"
+      "5_CALLUM MARSHALL_50",
+      "6_JAMIE DONLEY_55",
+      "7_G. OLLEY_57"
     ]
   },
   "1570474": {
     "ht": false,
-    "reds": [],
+    "reds": [
+      "3_Aurelien Tchouameni_33"
+    ],
     "goals": []
   },
   "1649676": {
