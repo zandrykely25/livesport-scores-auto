@@ -333,7 +333,7 @@ def main():
     total_termines = 0
 
     for date_str in dates_check:
-                p = chr(46)
+        p = chr(46)
         url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
         try:
             r = requests.get(url, timeout=15)
