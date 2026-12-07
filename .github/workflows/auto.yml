@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: robot1-scores-finaux
+  cancel-in-progress: false
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
