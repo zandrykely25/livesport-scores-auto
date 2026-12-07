@@ -1,0 +1,39 @@
+name: Robot 4 Visuels HD Live Sport TV
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-visuels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer Pillow, requests et polices HD
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          pip install requests pillow
+
+      - name: Lancer Robot 4 Visuels HD
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python bot_visuels.py
+
+      - name: Sauvegarder visuels_vus.json
+        run: |
+          git config user.name "Bot Visuels"
+          git config user.email "bot-visuels@noreply.local"
+          git add visuels_vus.json 2>/dev/null || true
+          git diff --staged --quiet || (git commit -m "MAJ visuels_vus.json" && git pull --rebase && git push)
+          
