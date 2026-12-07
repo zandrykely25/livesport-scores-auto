@@ -27,6 +27,12 @@ jobs:
         run: |
           ffmpeg -i voix.wav -af "apad=whole_dur=120" -c:a libmp3lame -q:a 2 voix_2min.mp3
 
+      - name: Preparer la playlist musicale (6 morceaux Meta)
+        run: |
+          ffmpeg -i musique1.m4a -i musique2.m4a -i musique3.m4a -i musique4.m4a -i musique5.m4a -i musique6.m4a \
+            -filter_complex "[0:a][1:a][2:a][3:a][4:a][5:a]concat=n=6:v=0:a=1[out]" \
+            -map "[out]" -c:a libmp3lame -q:a 2 musique_playlist.mp3
+
       - name: Lancer le direct vers Facebook Live
         env:
           FB_STREAM_KEY: ${{ secrets.FB_STREAM_KEY }}
@@ -54,7 +60,7 @@ jobs:
           sleep 5
 
           ffmpeg -re -f x11grab -draw_mouse 0 -framerate 30 -video_size 1280x720 -i :99.0 \
-            -stream_loop -1 -i musique.mp3 \
+            -stream_loop -1 -i musique_playlist.mp3 \
             -stream_loop -1 -i voix_2min.mp3 \
             -filter_complex "[1:a]volume=0.55[bg];[2:a]volume=1.0[fg];[bg][fg]amix=inputs=2:duration=longest:dropout_transition=2[aout]" \
             -map 0:v -map "[aout]" \
