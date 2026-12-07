@@ -205,11 +205,11 @@ def verifier_evenements():
             etat.setdefault("ht", False)
             etat.setdefault("reds", [])
             etat.setdefault("goals", [])
-            etat.setdefault("seen_at", {})
+                        etat.setdefault("seen_at", {})
 
             if est_mi_temps and not etat["ht"]:
-                
-               if cle_ht not in etat["seen_at"]:
+                cle_ht = "ht_time"
+                if cle_ht not in etat["seen_at"]:
                     etat["seen_at"][cle_ht] = heure_mada.isoformat()
                     changements = True
                 if evenement_est_frais(None, None, etat["seen_at"][cle_ht]):
