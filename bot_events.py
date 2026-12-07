@@ -64,7 +64,7 @@ def publier_facebook(message):
         )
         print(f"[{maintenant_mada().strftime('%H:%M:%S')} Mada] Publication FB ({r.status_code}) : {r.text[:80]}")
         return r.status_code == 200
-        except Exception as e:
+    except Exception as e:
         print(f"Erreur envoi FB : {e}")
         return False
 
@@ -72,7 +72,7 @@ def verifier_evenements():
     heure_mada = maintenant_mada()
     date_espn = heure_mada.strftime("%Y%m%d")
     print(f"=== Vérification ESPN [{heure_mada.strftime('%Y-%m-%d %H:%M:%S')} Madagascar] ===")
-
+    
     memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
     changements = False
     matchs_tv = []
