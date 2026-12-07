@@ -193,11 +193,12 @@ def verifier_evenements():
                     "name": ext_nom_tv,
                     "logo": away_team.get("logo") or "",
                     "score": s_ext
-                },
+                                },
                 "scorersHome": buts_dom,
                 "scorersAway": buts_ext
             })
-                if mid not in memoire:
+
+            if mid not in memoire:
                 memoire[mid] = {"ht": False, "reds": [], "goals": [], "seen_at": {}}
                 changements = True
             etat = memoire[mid]
@@ -207,8 +208,8 @@ def verifier_evenements():
             etat.setdefault("seen_at", {})
 
             if est_mi_temps and not etat["ht"]:
-                cle_ht = "ht_time"
-                if cle_ht not in etat["seen_at"]:
+                
+               if cle_ht not in etat["seen_at"]:
                     etat["seen_at"][cle_ht] = heure_mada.isoformat()
                     changements = True
                 if evenement_est_frais(None, None, etat["seen_at"][cle_ht]):
