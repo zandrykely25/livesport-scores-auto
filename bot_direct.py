@@ -1,130 +1,195 @@
-import os, re, json, requests
-from datetime import datetime, timezone
+import os
+import time
+import json
+import random
+import requests
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
-SPORTAPI_KEY = os.environ.get("SPORTAPI_KEY")
+# --- CONFIGURATION ---
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID")
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN")
-FICHIER_MEMOIRE = "direct_vus.json"
-BASE_URL = "https://" + "sportapi.ai/api"
-GRAPH_URL = "https:" + "//graph" + chr(46) + "facebook" + chr(46) + "com/v19" + chr(46) + "0"
-HEADERS = {"X-Api-Key": SPORTAPI_KEY}
-DIESE = "#"
+MEMOIRE_FILE = "direct_vus.json"
+TZ_MADA = ZoneInfo("Indian/Antananarivo")
 
-COMPETITIONS_STRICTES = {
-    "premier league": "PREMIERLEAGUE", "english premier league": "PREMIERLEAGUE",
-    "french ligue 1": "LIGUE1", "ligue 1": "LIGUE1",
-    "la liga": "LALIGA", "laliga": "LALIGA", "spanish la liga": "LALIGA",
-    "italian serie a": "SERIEA", "serie a": "SERIEA",
-    "german bundesliga": "BUNDESLIGA", "bundesliga": "BUNDESLIGA",
-    "uefa champions league": "CHAMPIONSLEAGUE", "champions league": "CHAMPIONSLEAGUE",
-    "uefa europa league": "EUROPALEAGUE", "europa league": "EUROPALEAGUE",
-    "uefa conference league": "CONFERENCELEAGUE", "europa conference league": "CONFERENCELEAGUE",
-    "world cup": "WORLDCUP", "coupe du monde": "COUPEDUMONDE", "uefa euro": "EURO",
-    "africa cup of nations": "CAN", "african nations cup": "CAN",
-    "uefa nations league": "NATIONSLEAGUE", "nations league": "NATIONSLEAGUE",
-    "fa cup": "FACUP", "copa del rey": "COPADELREY", "coupe de france": "COUPEDEFRANCE"
-}
-
-LIGUES_EXCLUES = [
-    "2", "3", "segunda", "serie b", "serie c", "championship", "league one",
-    "league two", "ligue 2", "national", "women", "féminine", "u21", "u20",
-    "u19", "u17", "reserve", "ii", "austrian", "austria", "caf", "afc", "concacaf", "ofc", "youth", "russia", "russian"
-]
-
-def lire_texte(val, defaut=""):
-    if isinstance(val, dict):
-        return str(val.get("name") or val.get("title") or val.get("short") or val.get("type") or defaut)
-    return str(val) if val is not None else defaut
-
-def obtenir_hashtag_competition(nom_ligue, dom="", ext=""):
-    txt = f"{nom_ligue} {dom} {ext}".lower()
-    if any(re.search(rf'\b{re.escape(e)}\b', txt) for e in LIGUES_EXCLUES):
-        return None
-    nom_min = nom_ligue.lower().strip()
-    for cle, tag in COMPETITIONS_STRICTES.items():
-        if cle in nom_min:
-            return DIESE + tag
-    return None
-
-def obtenir_minute_match(match, status):
-    for cle in ["minute", "elapsed", "match_minute", "current_minute"]:
-        val = match.get(cle)
-        if val and str(val).isdigit():
-            return f"{val}'"
-    if isinstance(match.get("time"), dict) and str(match["time"].get("elapsed", "")).isdigit():
-        return f"{match['time']['elapsed']}'"
-    debut = match.get("start_timestamp") or match.get("timestamp") or match.get("kickoff") or match.get("date") or match.get("start_time")
-    if debut:
+# --- GESTION MÉMOIRE ---
+def charger_memoire():
+    if os.path.exists(MEMOIRE_FILE):
         try:
-            now = datetime.now(timezone.utc)
-            dt = datetime.fromtimestamp(int(debut), tz=timezone.utc) if str(debut).isdigit() else datetime.fromisoformat(str(debut).replace("Z", "+00:00"))
-            if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
-            ecart = int((now - dt).total_seconds() // 60)
-            if 0 <= ecart <= 130:
-                if status in ["1H", "FIRST_HALF", "1ST_HALF"]: return "45+'" if ecart > 45 else f"{max(1, ecart)}'"
-                if status in ["2H", "SECOND_HALF", "2ND_HALF"]:
-                    m2 = max(46, ecart - 15)
-                    return "90+'" if m2 > 90 else f"{m2}'"
-                if ecart <= 95:
-                    return f"{max(1, ecart)}'"
-        except Exception: pass
-    return ""
+            with open(MEMOIRE_FILE, "r", encoding="utf-8") as f:
+                return set(json.load(f))
+        except Exception:
+            return set()
+    return set()
 
-def publier_facebook(message):
-    r = requests.post(f"{GRAPH_URL}/{FB_PAGE_ID}/feed", data={"message": message, "access_token": FB_PAGE_TOKEN}, timeout=15)
-    print(f"Publication FB ({r.status_code}) : {r.text[:80]}")
-    return r.json().get("id") if r.status_code == 200 else None
+def sauvegarder_memoire(vus):
+    with open(MEMOIRE_FILE, "w", encoding="utf-8") as f:
+        json.dump(list(vus), f, ensure_ascii=False, indent=2)
 
-def verifier_direct():
-    memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
-    date_jour = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    r = requests.get(f"{BASE_URL}/fixtures/date/{date_jour}", headers=HEADERS, timeout=15)
-    print(f"Statut SportAPI : {r.status_code}")
-    if r.status_code != 200:
-        print(f"Erreur SportAPI : {r.text[:200]}")
+# --- VÉRIFICATION SI LES COMPOSITIONS SONT DISPONIBLES SUR ESPN ---
+def compositions_disponibles_espn(event_id, league_slug):
+    p = chr(46)
+    url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
+    try:
+        r = requests.get(url, timeout=10)
+        data = r.json()
+        rosters = data.get("rosters", [])
+        if len(rosters) >= 2:
+            titulaires_h = [pl for pl in rosters[0].get("roster", []) if pl.get("starter")]
+            titulaires_a = [pl for pl in rosters[1].get("roster", []) if pl.get("starter")]
+            if len(titulaires_h) >= 11 and len(titulaires_a) >= 11:
+                return True
+    except Exception:
+        pass
+    return False
+
+# --- PUBLICATION TEXTE FACEBOOK (AVEC COUPE-CIRCUIT ANTI-SPAM) ---
+def publier_texte_fb(message):
+    if not FB_PAGE_ID or not FB_PAGE_TOKEN:
+        print("⚠️ Identifiants Facebook manquants.")
+        return "ERROR"
+
+    p = chr(46)
+    url = f"https://graph{p}facebook{p}com/v19{p}0/{FB_PAGE_ID}/feed"
+    try:
+        resp = requests.post(
+            url,
+            data={"message": message, "access_token": FB_PAGE_TOKEN},
+            timeout=20
+        )
+        if resp.status_code == 200:
+            print(f"✅ Coup d'envoi publié (sans compo dispo) : {message.splitlines()[0]}")
+            return "OK"
+        else:
+            print(f"❌ Erreur Facebook ({resp.status_code}) : {resp.text}")
+            if "368" in resp.text or "spam" in resp.text.lower() or "limit" in resp.text.lower():
+                return "SPAM_LIMIT"
+            return "ERROR"
+    except Exception as e:
+        print(f"❌ Exception Facebook : {e}")
+        return "ERROR"
+
+# --- BOUCLE PRINCIPALE ESPN (FILET DE SÉCURITÉ SANS DOUBLON) ---
+def main():
+    vus = charger_memoire()
+    maintenant_mada = datetime.now(TZ_MADA)
+    date_str = maintenant_mada.strftime("%Y%m%d")
+
+    nouveaux_publies = 0
+    total_en_cours = 0
+    ignores_retard = 0
+    ignores_compo_ok = 0
+
+    MAX_POSTS_PAR_RUN = 3
+    RETARD_MAX_MINUTES = 4.0
+
+    p = chr(46)
+    url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
+    try:
+        r = requests.get(url, timeout=15)
+        data = r.json()
+    except Exception as e:
+        print(f"⚠️ Erreur récupération ESPN ({date_str}) : {e}")
         return
-    data_json = r.json()
-    matchs = data_json if isinstance(data_json, list) else data_json.get("data", data_json.get("fixtures", []))
-    print(f"Matchs trouvés : {len(matchs)}")
-    changements = False
-    statuts = ["1H", "HT", "2H", "ET", "BT", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "SECOND_HALF", "HALF_TIME", "1ST_HALF", "2ND_HALF"]
 
-    for m in matchs:
-        if not isinstance(m, dict) or not m.get("id"): continue
-        mid = str(m["id"])
-        st = lire_texte(m.get("status", "")).upper().strip()
-        if st not in statuts: continue
+    events = data.get("events", [])
+    for ev in events:
+        event_id = str(ev.get("id", ""))
+        cle_ko = f"{event_id}_KO"
 
-        ligue = lire_texte(m.get("league") or m.get("tournament") or m.get("competition") or m.get("league_name"), "")
-        dom = lire_texte(m.get("home_team") or m.get("homeTeam") or (m.get("teams", {}).get("home") if isinstance(m.get("teams"), dict) else None), "Équipe A").upper()
-        ext = lire_texte(m.get("away_team") or m.get("awayTeam") or (m.get("teams", {}).get("away") if isinstance(m.get("teams"), dict) else None), "Équipe B").upper()
-        tag = obtenir_hashtag_competition(ligue, dom, ext)
-        if not tag: continue
+        status_obj = ev.get("status", {})
+        status_state = status_obj.get("type", {}).get("state", "")
+        clock_val = float(status_obj.get("clock", 0) or 0)
+        period = int(status_obj.get("period", 0) or 0)
 
-        sc = m.get("score") if isinstance(m.get("score"), dict) else {}
-        gl = m.get("goals") if isinstance(m.get("goals"), dict) else {}
-        s_dom = int(m.get("home_score") if m.get("home_score") is not None else (sc.get("home") if sc.get("home") is not None else gl.get("home", 0)) or 0)
-        s_ext = int(m.get("away_score") if m.get("away_score") is not None else (sc.get("away") if sc.get("away") is not None else gl.get("away", 0)) or 0)
+        if status_state != "in":
+            continue
 
-        if mid not in memoire or isinstance(memoire[mid], list):
-            anc = memoire.get(mid, []) if isinstance(memoire.get(mid), list) else []
-            memoire[mid] = {"start": "START" in anc, "ht": "HT" in anc, "dom": 0, "ext": 0, "posts": []}
-        etat = memoire[mid]
+        total_en_cours += 1
+        if cle_ko in vus:
+            continue
 
-        if st in ["1H", "LIVE", "IN_PLAY", "INPROGRESS", "STARTED", "FIRST_HALF", "1ST_HALF"] and not etat["start"]:
-            m_deb = obtenir_minute_match(m, st).replace("'", "").replace("+", "")
-            if not m_deb or (m_deb.isdigit() and int(m_deb) <= 15):
-                publier_facebook(f"⏱️ COUP D'ENVOI | {tag}\n\n🏟️ {dom} vs {ext}\n📊 Score : {dom} 0 - 0 {ext}\n\n📲 Suivez toute la rencontre en direct sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}Direct")
-            etat["start"] = True; changements = True
+        # 1. VERROU ANTI-MATCH PASSÉ (minute > 4 ou 2e mi-temps ou coup d'envoi > 6 min)
+        minute_match = clock_val / 60.0 if clock_val > 120 else clock_val
+        trop_tard = False
 
-        if st in ["HT", "HALF_TIME"] and not etat["ht"]:
-            publier_facebook(f"⏸️ MI-TEMPS | {tag}\n\nC'est la pause à la mi-temps dans cette rencontre !\n🏟️ {dom} vs {ext}\n📊 Score : {dom} {s_dom} - {s_ext} {ext}\n\n📲 Restez connectés pour la seconde période sur {DIESE}LiveSportTV\n\n{DIESE}Football {DIESE}LiveSportTV {DIESE}MiTemps")
-            etat["ht"] = True; changements = True
+        if period > 1 or minute_match > RETARD_MAX_MINUTES:
+            trop_tard = True
 
-    if changements:
-        with open(FICHIER_MEMOIRE, "w", encoding="utf-8") as f:
-            json.dump(memoire, f, indent=2, ensure_ascii=False)
+        date_match_str = ev.get("date", "")
+        if date_match_str and not trop_tard:
+            try:
+                dt_match = datetime.fromisoformat(date_match_str.replace("Z", "+00:00")).astimezone(TZ_MADA)
+                retard_min = (maintenant_mada - dt_match).total_seconds() / 60.0
+                if retard_min > 6.0:
+                    trop_tard = True
+            except Exception:
+                pass
+
+        if trop_tard:
+            vus.add(cle_ko)
+            sauvegarder_memoire(vus)
+            ignores_retard += 1
+            continue
+
+        comp = ev.get("competitions", [{}])[0]
+        league_slug = (
+            ev.get("league", {}).get("slug")
+            or comp.get("league", {}).get("slug")
+            or ev.get("season", {}).get("slug")
+            or "all"
+        )
+
+        # 2. SI LES COMPOSITIONS EXISTENT -> LAISSER ROBOT 4 PUBLIER LA PHOTO HD
+        if compositions_disponibles_espn(event_id, league_slug):
+            vus.add(cle_ko)
+            sauvegarder_memoire(vus)
+            ignores_compo_ok += 1
+            continue
+
+        # 3. PLAFOND & PAUSE ANTI-SPAM
+        if nouveaux_publies >= MAX_POSTS_PAR_RUN:
+            print("⏸️ Plafond de 3 coups d'envoi atteint pour ce cycle.")
+            break
+
+        if nouveaux_publies > 0:
+            time.sleep(random.randint(25, 45))
+
+        competitors = comp.get("competitors", [])
+        home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0] if competitors else {})
+        away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1] if len(competitors) > 1 else {})
+
+        home_name = home.get("team", {}).get("shortDisplayName", home.get("team", {}).get("name", "Domicile"))
+        away_name = away.get("team", {}).get("shortDisplayName", away.get("team", {}).get("name", "Extérieur"))
+
+        nom_competition = (
+            ev.get("league", {}).get("name")
+            or comp.get("league", {}).get("name")
+            or ev.get("season", {}).get("slug", "Football").replace("-", " ").title()
+        )
+        if nom_competition.lower() in ("all", "football", "soccer", ""):
+            nom_competition = "Football"
+
+        tag_comp = "#" + "".join(c for c in nom_competition.upper() if c.isalnum())
+        heure_mada = maintenant_mada.strftime("%H:%M")
+
+        message = (
+            f"🚩 COUP D'ENVOI : {home_name} 🆚 {away_name}\n"
+            f"🏆 {tag_comp} | ⏱️ Début du match ({heure_mada} Mada)\n"
+            f"📺 Suivez le score et les buts en direct sur #LiveSportTV #Direct #Football"
+        )
+
+        statut_fb = publier_texte_fb(message)
+        if statut_fb == "OK":
+            vus.add(cle_ko)
+            sauvegarder_memoire(vus)
+            nouveaux_publies += 1
+        elif statut_fb == "SPAM_LIMIT":
+            print("🛑 Limite anti-spam Facebook détectée : arrêt immédiat.")
+            break
+
+    print(f"📊 Bilan Robot 2 : {total_en_cours} en cours | {ignores_retard} passés ignorés | {ignores_compo_ok} laissés à Robot 4 | {nouveaux_publies} publiés.")
 
 if __name__ == "__main__":
-    verifier_direct()
-    
+    main()
+
