@@ -64,10 +64,11 @@ def publier_facebook(message):
         )
         print(f"[{maintenant_mada().strftime('%H:%M:%S')} Mada] Publication FB ({r.status_code}) : {r.text[:80]}")
         return r.status_code == 200
-    except Exception as e:
+        except Exception as e:
         print(f"Erreur envoi FB : {e}")
         return False
-        def verifier_evenements():
+
+def verifier_evenements():
     heure_mada = maintenant_mada()
     date_espn = heure_mada.strftime("%Y%m%d")
     print(f"=== Vérification ESPN [{heure_mada.strftime('%Y-%m-%d %H:%M:%S')} Madagascar] ===")
