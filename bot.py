@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID")
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN")
 MEMOIRE_FILE = "scores_vus.json"
+LOGO_PAGE_FILE = "logo.png"
 TZ_MADA = ZoneInfo("Indian/Antananarivo")
 
 # --- GESTION MÉMOIRE ---
@@ -52,7 +53,7 @@ def telecharger_logo(url, size=(160, 160)):
         pass
     return None
 
-# --- ARRIÈRE-PLAN THÉMATIQUE GÉNÉRÉ (ANTI-COPYRIGHT FACEBOOK) ---
+# --- ARRIÈRE-PLAN THÉMATIQUE + FILIGRANE DIAGONAL LIVE SPORT TV ---
 def creer_fond_thematique(W, H, nom_competition):
     comp_lower = nom_competition.lower()
 
@@ -95,7 +96,7 @@ def creer_fond_thematique(W, H, nom_competition):
 
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     odraw = ImageDraw.Draw(overlay)
-    odraw.ellipse([W//2 - 420, 120, W//2 + 420, 960], fill=(accent[0], accent[1], accent[2], 22))
+    odraw.ellipse([W//2 - 420, 120, W//2 + 420, 960], fill=(accent[0], accent[1], accent[2], 24))
 
     if theme == "ucl":
         random.seed(42)
@@ -114,15 +115,48 @@ def creer_fond_thematique(W, H, nom_competition):
         odraw.line([(60, H // 2), (W - 60, H // 2)], fill=(255, 255, 255, 20), width=3)
         odraw.ellipse([W//2 - 220, H//2 - 220, W//2 + 220, H//2 + 220], outline=(accent[0], accent[1], accent[2], 35), width=4)
 
-    f_bg = get_font(110, bold=True)
-    titre_bg = nom_competition.upper()[:22]
-    odraw.text((W // 2, 230), titre_bg, font=f_bg, fill=(255, 255, 255, 16), anchor="mm")
-    odraw.text((W // 2, H - 180), "FULL TIME • SCORE FINAL", font=get_font(62, bold=True), fill=(255, 255, 255, 14), anchor="mm")
+    # Motif diagonal répété "LIVE SPORT TV" partout en arrière-plan
+    diag_layer = Image.new("RGBA", (W * 2, H * 2), (0, 0, 0, 0))
+    ddraw = ImageDraw.Draw(diag_layer)
+    f_repeat = get_font(34, bold=True)
+    f_big_diag = get_font(96, bold=True)
 
-    overlay = overlay.filter(ImageFilter.GaussianBlur(radius=1.5))
+    for y_pos in range(0, H * 2, 130):
+        offset = 185 if (y_pos // 130) % 2 == 1 else 0
+        for x_pos in range(-200, W * 2, 380):
+            ddraw.text(
+                (x_pos + offset, y_pos),
+                "LIVE SPORT TV",
+                font=f_repeat,
+                fill=(255, 255, 255, 42),
+                anchor="mm"
+            )
+
+    # Grande signature diagonale centrale "LIVE SPORT TV" bien visible
+    ddraw.text((W, H), "LIVE SPORT TV", font=f_big_diag, fill=(accent[0], accent[1], accent[2], 68), anchor="mm")
+
+    diag_rotated = diag_layer.rotate(32, resample=Image.Resampling.BICUBIC)
+    crop_x = (diag_rotated.width - W) // 2
+    crop_y = (diag_rotated.height - H) // 2
+    diag_cropped = diag_rotated.crop((crop_x, crop_y, crop_x + W, crop_y + H))
+
+    # Logo de la page en filigrane doux au centre si logo.png est présent dans le dépôt
+    if os.path.exists(LOGO_PAGE_FILE):
+        try:
+            page_logo = Image.open(LOGO_PAGE_FILE).convert("RGBA")
+            page_logo.thumbnail((420, 420), Image.Resampling.LANCZOS)
+            r_l, g_l, b_l, a_l = page_logo.split()
+            a_l = a_l.point(lambda p_val: int(p_val * 0.16))
+            page_logo = Image.merge("RGBA", (r_l, g_l, b_l, a_l))
+            overlay.paste(page_logo, ((W - page_logo.width) // 2, (H - page_logo.height) // 2), page_logo)
+        except Exception:
+            pass
+
     img = Image.alpha_composite(base, overlay)
+    img = Image.alpha_composite(img, diag_cropped)
     return img.convert("RGB"), accent
-        # --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
+
+# --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
 def extraire_donnees_match(event_id, league_slug, event_summary_data):
     p = chr(46)
     url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
@@ -136,6 +170,17 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
     competitors = comp.get("competitors", [])
     home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0] if competitors else {})
     away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1] if len(competitors) > 1 else {})
+
+    header_league = data.get("header", {}).get("league", {})
+    nom_competition = (
+        header_league.get("name")
+        or header_league.get("abbreviation")
+        or event_summary_data.get("league", {}).get("name")
+        or comp.get("league", {}).get("name")
+        or league_slug.replace("-", " ").replace(chr(46), " ").title()
+    )
+    if nom_competition.lower() in ("all", "football", "soccer", ""):
+        nom_competition = "Football"
 
     home_id = home.get("id")
     away_id = away.get("id")
@@ -152,8 +197,16 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
         type_txt = str(ev.get("type", {}).get("text", "")).lower()
         clock = ev.get("clock", {}).get("displayValue", "")
         team_id = str(ev.get("team", {}).get("id", ""))
-        participants = ev.get("participants", [])
-        joueur = participants[0].get("athlete", {}).get("shortName", "") if participants else ""
+        participants = ev.get("participants") or ev.get("athletesInvolved") or []
+        joueur = ""
+        if participants:
+            p0 = participants[0]
+            joueur = (
+                p0.get("athlete", {}).get("shortName")
+                or p0.get("shortName")
+                or p0.get("displayName")
+                or ""
+            )
 
         if "goal" in type_txt or "penalty - scored" in type_txt or "own goal" in type_txt:
             mention = f"{joueur} {clock}".strip()
@@ -201,6 +254,7 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
                 stats["red_h" if is_home else "red_a"] = sval
 
     return {
+        "competition": nom_competition,
         "home_name": home.get("team", {}).get("shortDisplayName", home.get("team", {}).get("name", "Domicile")),
         "away_name": away.get("team", {}).get("shortDisplayName", away.get("team", {}).get("name", "Extérieur")),
         "home_logo": home.get("team", {}).get("logo", ""),
@@ -211,7 +265,8 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
         "buteurs_away": buteurs_away,
         "stats": stats,
     }
-    # --- GÉNÉRATION VISUEL HD (1080x1350) ---
+
+# --- GÉNÉRATION VISUEL HD (1080x1350) ---
 def generer_affiche_score_final(infos, nom_competition):
     W, H = 1080, 1350
     img, accent = creer_fond_thematique(W, H, nom_competition)
@@ -227,14 +282,14 @@ def generer_affiche_score_final(infos, nom_competition):
     f_footer = get_font(24, bold=True)
 
     # 1. Bandeau Supérieur Compétition + Badge SCORE FINAL
-    draw.rounded_rectangle([80, 45, W - 80, 115], radius=22, fill=(10, 14, 24, 210), outline=accent, width=2)
-    draw.text((W // 2, 80), f"🏆 {nom_competition.upper()}", font=f_comp, fill=(255, 255, 255), anchor="mm")
+    draw.rounded_rectangle([80, 45, W - 80, 115], radius=22, fill=(10, 14, 24, 222), outline=accent, width=2)
+    draw.text((W // 2, 80), nom_competition.upper(), font=f_comp, fill=(255, 255, 255), anchor="mm")
 
     draw.rounded_rectangle([W//2 - 170, 135, W//2 + 170, 185], radius=18, fill=accent)
     draw.text((W // 2, 160), "SCORE FINAL", font=f_badge, fill=(10, 15, 25), anchor="mm")
 
-    # 2. Bloc Principal Logos + Score Central
-    draw.rounded_rectangle([55, 210, W - 55, 570], radius=30, fill=(12, 18, 30, 200), outline=(255, 255, 255, 45), width=2)
+    # 2. Bloc Principal Logos + Score Central (opacité élevée pour lecture parfaite des scores)
+    draw.rounded_rectangle([55, 210, W - 55, 570], radius=30, fill=(10, 16, 28, 220), outline=(255, 255, 255, 55), width=2)
 
     logo_h = telecharger_logo(infos["home_logo"], (175, 175))
     logo_a = telecharger_logo(infos["away_logo"], (175, 175))
@@ -251,49 +306,61 @@ def generer_affiche_score_final(infos, nom_competition):
     draw.text((W // 2, 345), score_txt, font=f_score, fill=(255, 255, 255), anchor="mm")
     draw.text((W // 2, 445), "TERMINÉ", font=f_badge, fill=accent, anchor="mm")
 
-    # 3. Zone Buteurs
+    # 3. Zone Buteurs (lisibilité protégée contre l'arrière-plan)
     y_cursor = 595
     if infos["buteurs_home"] or infos["buteurs_away"]:
         max_b = max(len(infos["buteurs_home"]), len(infos["buteurs_away"]), 1)
         h_box = min(max_b * 36 + 40, 260)
-        draw.rounded_rectangle([55, y_cursor, W - 55, y_cursor + h_box], radius=24, fill=(12, 18, 30, 190), outline=(255, 255, 255, 30), width=1)
+        draw.rounded_rectangle([55, y_cursor, W - 55, y_cursor + h_box], radius=24, fill=(10, 16, 28, 218), outline=(255, 255, 255, 40), width=1)
 
         for idx, b in enumerate(infos["buteurs_home"][:6]):
-            draw.text((90, y_cursor + 28 + idx * 36), f"⚽ {b}", font=f_scorer, fill=(235, 245, 255), anchor="lm")
+            draw.text((90, y_cursor + 28 + idx * 36), f"• {b}", font=f_scorer, fill=(240, 248, 255), anchor="lm")
         for idx, b in enumerate(infos["buteurs_away"][:6]):
-            draw.text((W - 90, y_cursor + 28 + idx * 36), f"{b} ⚽", font=f_scorer, fill=(235, 245, 255), anchor="rm")
+            draw.text((W - 90, y_cursor + 28 + idx * 36), f"{b} •", font=f_scorer, fill=(240, 248, 255), anchor="rm")
 
         y_cursor += h_box + 25
 
-    # 4. Panneau Statistiques Complètes
+    # 4. Panneau Statistiques Complètes avec vrais cartons Jaunes/Rouges
     st = infos["stats"]
     lignes_stats = [
-        ("POSSESSION", st["poss_h"], st["poss_a"]),
-        ("TIRS TOTAUX", st["shots_h"], st["shots_a"]),
-        ("CARTONS JAUNES 🟨", st["yellow_h"], st["yellow_a"]),
-        ("CARTONS ROUGES 🟥", st["red_h"], st["red_a"]),
+        ("POSSESSION", st["poss_h"], st["poss_a"], None),
+        ("TIRS TOTAUX", st["shots_h"], st["shots_a"], None),
+        ("CARTONS JAUNES", st["yellow_h"], st["yellow_a"], (255, 210, 0)),
+        ("CARTONS ROUGES", st["red_h"], st["red_a"], (235, 45, 55)),
     ]
 
     h_stats = len(lignes_stats) * 78 + 45
-    draw.rounded_rectangle([55, y_cursor, W - 55, y_cursor + h_stats], radius=28, fill=(10, 15, 26, 215), outline=accent, width=2)
+    draw.rounded_rectangle([55, y_cursor, W - 55, y_cursor + h_stats], radius=28, fill=(10, 15, 26, 224), outline=accent, width=2)
 
-    for i, (label, vh, va) in enumerate(lignes_stats):
+    for i, (label, vh, va, card_color) in enumerate(lignes_stats):
         row_y = y_cursor + 52 + i * 78
         if i > 0:
             draw.line([(95, row_y - 39), (W - 95, row_y - 39)], fill=(255, 255, 255, 25), width=1)
 
         draw.text((130, row_y), str(vh), font=f_stat_val, fill=(255, 255, 255), anchor="mm")
         draw.text((W // 2, row_y), label, font=f_stat_title, fill=(195, 210, 230), anchor="mm")
+        if card_color:
+            draw.rounded_rectangle([W//2 + 150, row_y - 14, W//2 + 172, row_y + 14], radius=4, fill=card_color)
         draw.text((W - 130, row_y), str(va), font=f_stat_val, fill=(255, 255, 255), anchor="mm")
 
-    # 5. Signature Live Sport TV
-    draw.rounded_rectangle([240, H - 90, W - 240, H - 35], radius=18, fill=(10, 14, 24, 220), outline=(255, 255, 255, 50), width=1)
-    draw.text((W // 2, H - 62), "📺 DIRECT LIVE SPORT TV • RÉSULTATS HD", font=f_footer, fill=accent, anchor="mm")
+    # 5. Signature Live Sport TV + miniature logo.png en bas
+    draw.rounded_rectangle([210, H - 92, W - 210, H - 32], radius=20, fill=(10, 14, 24, 232), outline=(255, 255, 255, 55), width=1)
+    if os.path.exists(LOGO_PAGE_FILE):
+        try:
+            mini_logo = Image.open(LOGO_PAGE_FILE).convert("RGBA")
+            mini_logo.thumbnail((44, 44), Image.Resampling.LANCZOS)
+            img.paste(mini_logo, (232, H - 62 - mini_logo.height // 2), mini_logo)
+            draw.text((W // 2 + 22, H - 62), "DIRECT LIVE SPORT TV • RÉSULTATS HD", font=f_footer, fill=accent, anchor="mm")
+        except Exception:
+            draw.text((W // 2, H - 62), "DIRECT LIVE SPORT TV • RÉSULTATS HD", font=f_footer, fill=accent, anchor="mm")
+    else:
+        draw.text((W // 2, H - 62), "DIRECT LIVE SPORT TV • RÉSULTATS HD", font=f_footer, fill=accent, anchor="mm")
 
     output_path = "/tmp/score_final.png"
     img.save(output_path, "PNG", optimize=True)
     return output_path
-    # --- PUBLICATION PHOTO FACEBOOK ---
+
+# --- PUBLICATION PHOTO FACEBOOK ---
 def publier_photo_fb(image_path, legende):
     if not FB_PAGE_ID or not FB_PAGE_TOKEN:
         print("⚠️ Identifiants Facebook manquants.")
@@ -355,26 +422,23 @@ def main():
             if event_id in vus:
                 continue
 
-            nom_competition = (
-                ev.get("league", {}).get("name")
-                or ev.get("competitions", [{}])[0].get("league", {}).get("name")
-                or "Football"
-            )
+            comp_obj = ev.get("competitions", [{}])[0]
             league_slug = (
                 ev.get("league", {}).get("slug")
-                or ev.get("competitions", [{}])[0].get("league", {}).get("slug")
+                or comp_obj.get("league", {}).get("slug")
+                or ev.get("season", {}).get("slug")
                 or "all"
             )
 
             infos = extraire_donnees_match(event_id, league_slug, ev)
+            nom_competition = infos["competition"]
             img_path = generer_affiche_score_final(infos, nom_competition)
 
-            tag_comp = "#" + "".join(c for c in nom_competition.title() if c.isalnum())
+            tag_comp = "#" + "".join(c for c in nom_competition.upper() if c.isalnum())
             legende = (
-                f"🏁 SCORE FINAL : {infos['home_name']} {infos['home_score']} - {infos['away_score']} {infos['away_name']}\n"
-                f"🏆 {nom_competition}\n"
-                f"📊 Possession : {infos['stats']['poss_h']} - {infos['stats']['poss_a']} | Tirs : {infos['stats']['shots_h']} - {infos['stats']['shots_a']}\n"
-                f"📺 Suivez tous les résultats en direct sur #LiveSportTV {tag_comp} #Football"
+                f"🏁 FULL TIME: {infos['home_name']} {infos['home_score']} - {infos['away_score']} {infos['away_name']}\n"
+                f"🏆 {tag_comp}\n"
+                f"📺 Suivez tous les résultats en direct sur #LiveSportTV #Football #Follow"
             )
 
             if publier_photo_fb(img_path, legende):
@@ -386,4 +450,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    
+
