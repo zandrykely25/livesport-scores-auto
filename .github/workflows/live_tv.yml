@@ -59,13 +59,13 @@ jobs:
             --user-data-dir=/tmp/chrome --window-position=0,0 --window-size=1280,720 --kiosk "$URL" &
           sleep 5
 
-          ffmpeg -re -f x11grab -draw_mouse 0 -framerate 25 -video_size 1280x720 -i :99.0 \
+          ffmpeg -re -fflags +genpts -f x11grab -draw_mouse 0 -framerate 25 -video_size 1280x720 -i :99.0 \
             -stream_loop -1 -i audio_final.m4a \
             -map 0:v -map 1:a \
             -vf "fps=25,format=yuv420p" \
             -c:v libx264 -preset ultrafast -tune zerolatency -b:v 2000k -minrate 2000k -maxrate 2000k -bufsize 4000k \
             -g 50 -keyint_min 50 -sc_threshold 0 \
-            -c:a copy \
+            -c:a aac -b:a 128k -ar 44100 \
             -flvflags no_duration_filesize \
             -f flv "$RTMP_SERVER"
             
