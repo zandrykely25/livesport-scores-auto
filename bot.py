@@ -1,4 +1,5 @@
 import os
+import time
 import json
 import math
 import random
@@ -155,8 +156,7 @@ def creer_fond_thematique(W, H, nom_competition):
     img = Image.alpha_composite(base, overlay)
     img = Image.alpha_composite(img, diag_cropped)
     return img.convert("RGB"), accent
-
-# --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
+    # --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
 def extraire_donnees_match(event_id, league_slug, event_summary_data):
     p = chr(46)
     url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
@@ -265,8 +265,7 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
         "buteurs_away": buteurs_away,
         "stats": stats,
     }
-
-# --- GÉNÉRATION VISUEL HD (1080x1350) ---
+    # --- GÉNÉRATION VISUEL HD (1080x1350) ---
 def generer_affiche_score_final(infos, nom_competition):
     W, H = 1080, 1350
     img, accent = creer_fond_thematique(W, H, nom_competition)
@@ -288,7 +287,7 @@ def generer_affiche_score_final(infos, nom_competition):
     draw.rounded_rectangle([W//2 - 170, 135, W//2 + 170, 185], radius=18, fill=accent)
     draw.text((W // 2, 160), "SCORE FINAL", font=f_badge, fill=(10, 15, 25), anchor="mm")
 
-    # 2. Bloc Principal Logos + Score Central (opacité élevée pour lecture parfaite des scores)
+    # 2. Bloc Principal Logos + Score Central
     draw.rounded_rectangle([55, 210, W - 55, 570], radius=30, fill=(10, 16, 28, 220), outline=(255, 255, 255, 55), width=2)
 
     logo_h = telecharger_logo(infos["home_logo"], (175, 175))
@@ -306,7 +305,7 @@ def generer_affiche_score_final(infos, nom_competition):
     draw.text((W // 2, 345), score_txt, font=f_score, fill=(255, 255, 255), anchor="mm")
     draw.text((W // 2, 445), "TERMINÉ", font=f_badge, fill=accent, anchor="mm")
 
-    # 3. Zone Buteurs (lisibilité protégée contre l'arrière-plan)
+    # 3. Zone Buteurs
     y_cursor = 595
     if infos["buteurs_home"] or infos["buteurs_away"]:
         max_b = max(len(infos["buteurs_home"]), len(infos["buteurs_away"]), 1)
@@ -359,12 +358,11 @@ def generer_affiche_score_final(infos, nom_competition):
     output_path = "/tmp/score_final.png"
     img.save(output_path, "PNG", optimize=True)
     return output_path
-
-# --- PUBLICATION PHOTO FACEBOOK ---
+        # --- PUBLICATION PHOTO FACEBOOK (AVEC COUPE-CIRCUIT ANTI-SPAM) ---
 def publier_photo_fb(image_path, legende):
     if not FB_PAGE_ID or not FB_PAGE_TOKEN:
         print("⚠️ Identifiants Facebook manquants.")
-        return False
+        return "ERROR"
 
     p = chr(46)
     url = f"https://graph{p}facebook{p}com/v19{p}0/{FB_PAGE_ID}/photos"
@@ -378,76 +376,108 @@ def publier_photo_fb(image_path, legende):
             )
         if resp.status_code == 200:
             print(f"✅ Photo publiée avec succès : {legende.splitlines()[0]}")
-            return True
+            return "OK"
         else:
             print(f"❌ Erreur Facebook ({resp.status_code}) : {resp.text}")
-            return False
+            if "368" in resp.text or "spam" in resp.text.lower() or "limit" in resp.text.lower():
+                return "SPAM_LIMIT"
+            return "ERROR"
     except Exception as e:
         print(f"❌ Exception Facebook : {e}")
-        return False
+        return "ERROR"
 
-# --- BOUCLE PRINCIPALE ESPN (TOUTES COMPÉTITIONS SANS FILTRE) ---
+# --- BOUCLE PRINCIPALE ESPN (ZÉRO MATCH PASSÉ + INTERVALLE ANTI-SPAM) ---
 def main():
     vus = charger_memoire()
     maintenant_mada = datetime.now(TZ_MADA)
-
-    dates_check = [
-        maintenant_mada.strftime("%Y%m%d"),
-        (maintenant_mada - timedelta(days=1)).strftime("%Y%m%d")
-    ]
+    date_str = maintenant_mada.strftime("%Y%m%d")
 
     nouveaux_publies = 0
     total_termines = 0
+    ignores_passes = 0
 
-    for date_str in dates_check:
-        p = chr(46)
-        url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
-        try:
-            r = requests.get(url, timeout=15)
-            data = r.json()
-        except Exception as e:
-            print(f"⚠️ Erreur récupération ESPN ({date_str}) : {e}")
+    # Paramètres stricts anti-spam Facebook
+    MAX_POSTS_PAR_RUN = 2          # Maximum 2 photos par exécution (toutes les 5 min)
+    FENETRE_MAX_HEURES = 2.75      # 2h45 max depuis le coup d'envoi (= max ~45 min après la fin du match)
+
+    p = chr(46)
+    url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
+    try:
+        r = requests.get(url, timeout=15)
+        data = r.json()
+    except Exception as e:
+        print(f"⚠️ Erreur récupération ESPN ({date_str}) : {e}")
+        return
+
+    events = data.get("events", [])
+    for ev in events:
+        event_id = str(ev.get("id", ""))
+        status_state = ev.get("status", {}).get("type", {}).get("state", "")
+        status_completed = ev.get("status", {}).get("type", {}).get("completed", False)
+
+        # Uniquement les matchs officiellement terminés
+        if status_state != "post" and not status_completed:
             continue
 
-        events = data.get("events", [])
-        for ev in events:
-            event_id = str(ev.get("id", ""))
-            status_state = ev.get("status", {}).get("type", {}).get("state", "")
-            status_completed = ev.get("status", {}).get("type", {}).get("completed", False)
+        total_termines += 1
+        if event_id in vus:
+            continue
 
-            if status_state != "post" and not status_completed:
-                continue
+        # 1. VERROU ZÉRO MATCH PASSÉ : rejeter tout match commencé il y a plus de 2h45
+        date_match_str = ev.get("date", "")
+        if date_match_str:
+            try:
+                dt_match = datetime.fromisoformat(date_match_str.replace("Z", "+00:00")).astimezone(TZ_MADA)
+                ecart_heures = (maintenant_mada - dt_match).total_seconds() / 3600.0
+                if ecart_heures > FENETRE_MAX_HEURES or ecart_heures < 0:
+                    vus.add(event_id)
+                    sauvegarder_memoire(vus)
+                    ignores_passes += 1
+                    continue
+            except Exception:
+                pass
 
-            total_termines += 1
-            if event_id in vus:
-                continue
+        # 2. PLAFOND DE PUBLICATION PAR CYCLE
+        if nouveaux_publies >= MAX_POSTS_PAR_RUN:
+            print(f"⏸️ Plafond de {MAX_POSTS_PAR_RUN} publications atteint pour ce cycle (la suite au prochain cycle).")
+            break
 
-            comp_obj = ev.get("competitions", [{}])[0]
-            league_slug = (
-                ev.get("league", {}).get("slug")
-                or comp_obj.get("league", {}).get("slug")
-                or ev.get("season", {}).get("slug")
-                or "all"
-            )
+        # 3. INTERVALLE OBLIGATOIRE EN SECONDES ENTRE 2 PUBLICATIONS
+        if nouveaux_publies > 0:
+            pause_sec = random.randint(45, 75)
+            print(f"⏳ Pause anti-spam de {pause_sec} secondes avant la prochaine publication...")
+            time.sleep(pause_sec)
 
-            infos = extraire_donnees_match(event_id, league_slug, ev)
-            nom_competition = infos["competition"]
-            img_path = generer_affiche_score_final(infos, nom_competition)
+        comp_obj = ev.get("competitions", [{}])[0]
+        league_slug = (
+            ev.get("league", {}).get("slug")
+            or comp_obj.get("league", {}).get("slug")
+            or ev.get("season", {}).get("slug")
+            or "all"
+        )
 
-            tag_comp = "#" + "".join(c for c in nom_competition.upper() if c.isalnum())
-            legende = (
-                f"🏁 FULL TIME: {infos['home_name']} {infos['home_score']} - {infos['away_score']} {infos['away_name']}\n"
-                f"🏆 {tag_comp}\n"
-                f"📺 Suivez tous les résultats en direct sur #LiveSportTV #Football #Follow"
-            )
+        infos = extraire_donnees_match(event_id, league_slug, ev)
+        nom_competition = infos["competition"]
+        img_path = generer_affiche_score_final(infos, nom_competition)
 
-            if publier_photo_fb(img_path, legende):
-                vus.add(event_id)
-                sauvegarder_memoire(vus)
-                nouveaux_publies += 1
+        tag_comp = "#" + "".join(c for c in nom_competition.upper() if c.isalnum())
+        legende = (
+            f"🏁 FULL TIME: {infos['home_name']} {infos['home_score']} - {infos['away_score']} {infos['away_name']}\n"
+            f"🏆 {tag_comp}\n"
+            f"📺 Suivez tous les résultats en direct sur #LiveSportTV #Football #Follow"
+        )
 
-    print(f"📊 Bilan Robot 1 : {total_termines} matchs terminés analysés | {nouveaux_publies} nouveaux visuels publiés.")
+        statut_fb = publier_photo_fb(img_path, legende)
+        if statut_fb == "OK":
+            vus.add(event_id)
+            sauvegarder_memoire(vus)
+            nouveaux_publies += 1
+        elif statut_fb == "SPAM_LIMIT":
+            print("🛑 Limite anti-spam Facebook détectée : arrêt immédiat du cycle.")
+            break
+
+    print(f"📊 Bilan Robot 1 : {total_termines} matchs terminés analysés | {ignores_passes} passés ignorés | {nouveaux_publies} publiés.")
 
 if __name__ == "__main__":
     main()
-
+        
