@@ -205,7 +205,7 @@ def verifier_evenements():
             etat.setdefault("ht", False)
             etat.setdefault("reds", [])
             etat.setdefault("goals", [])
-                        etat.setdefault("seen_at", {})
+            etat.setdefault("seen_at", {})
 
             if est_mi_temps and not etat["ht"]:
                 cle_ht = "ht_time"
