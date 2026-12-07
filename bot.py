@@ -124,7 +124,7 @@ def creer_fond_thematique(W, H, nom_competition):
     return img.convert("RGB"), accent
         # --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
 def extraire_donnees_match(event_id, league_slug, event_summary_data):
-                    p = chr(46)
+    p = chr(46)
     url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
     try:
         r = requests.get(url, timeout=12)
