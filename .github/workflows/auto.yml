@@ -1,36 +1,38 @@
-name: Publication Scores Foot
+name: Robot 1 - Scores Finaux HD
 
 on:
-  schedule:
-    - cron: '*/6 * * * *'
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
 
 jobs:
-  publier:
+  run-bot:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: Configurer Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - run: pip install requests
+      - name: Installer les dépendances
+        run: pip install requests pillow
 
-      - env:
-          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+      - name: Lancer Robot 1 (Scores Finaux HD)
+        env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python bot.py
 
-      - run: |
-          git config user.name "Bot Foot"
-          git config user.email "bot@example.com"
-          git add scores_vus.json || true
-          git commit -m "Update scores_vus.json [skip ci]" || exit 0
-          git pull --rebase origin main
-          git push origin main
+      - name: Sauvegarder scores_vus.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add scores_vus.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update scores_vus.json" && git push)
           
