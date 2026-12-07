@@ -124,7 +124,8 @@ def creer_fond_thematique(W, H, nom_competition):
     return img.convert("RGB"), accent
         # --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
 def extraire_donnees_match(event_id, league_slug, event_summary_data):
-    url = f"https://espn.com{league_slug}/summary?event={event_id}"
+                    p = chr(46)
+    url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
     try:
         r = requests.get(url, timeout=12)
         data = r.json()
@@ -298,7 +299,8 @@ def publier_photo_fb(image_path, legende):
         print("⚠️ Identifiants Facebook manquants.")
         return False
 
-    url = f"https://facebook.com{FB_PAGE_ID}/photos"
+        p = chr(46)
+    url = f"https://graph{p}facebook{p}com/v19{p}0/{FB_PAGE_ID}/photos"
     try:
         with open(image_path, "rb") as img_file:
             resp = requests.post(
@@ -331,7 +333,8 @@ def main():
     total_termines = 0
 
     for date_str in dates_check:
-        url = f"https://espn.com{date_str}"
+                p = chr(46)
+        url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
         try:
             r = requests.get(url, timeout=15)
             data = r.json()
