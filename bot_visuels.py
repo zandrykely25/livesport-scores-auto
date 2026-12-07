@@ -322,6 +322,115 @@ def generer_visuel_programme(matchs_jour, date_fr, sortie="programme_hd.png"):
     img.save(sortie, "PNG", quality=95)
     return sortie
 
+def formater_heure_mada(date_iso):
+    try:
+        dt_utc = datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
+        dt_mada = dt_utc.astimezone(TZ_MADA)
+        return dt_mada.strftime("%Hh%M"), dt_mada
+    except Exception:
+        return "À venir", None
+
+def executer_robot_visuels():
+    heure_mada = maintenant_mada()
+    date_espn = heure_mada.strftime("%Y%m%d")
+    date_cle = heure_mada.strftime("%Y-%m-%d")
+    print(f"=== Robot 4 Visuels HD [{heure_mada.strftime('%Y-%m-%d %H:%M:%S')} Madagascar] ===")
+
+    memoire = json.load(open(FICHIER_MEMOIRE, "r", encoding="utf-8")) if os.path.exists(FICHIER_MEMOIRE) else {}
+    memoire.setdefault("programmes_publies", [])
+    memoire.setdefault("matchs", {})
+    changements = False
+
+    matchs_a_venir = []
+
+    for code_ligue, nom_comp_defaut, tag in LIGUES_ESPN:
+        url = f"{ESPN_BASE}/{code_ligue}/scoreboard?dates={date_espn}"
+        try:
+            r = requests.get(url, timeout=12)
+            if r.status_code != 200:
+                continue
+            data = r.json()
+        except Exception as e:
+            print(f"Erreur réseau ESPN ({code_ligue}) : {e}")
+            continue
+
+        nom_comp = (data.get("leagues") or [{}])[0].get("name") or nom_comp_defaut
+
+        for event in data.get("events", []):
+            event_id = str(event.get("id") or "")
+            mid = f"espn_{event_id}"
+            comp = (event.get("competitions") or [{}])[0]
+            status_obj = comp.get("status") or event.get("status") or {}
+            type_st = status_obj.get("type") or {}
+            state = (type_st.get("state") or "").lower()
+            detail_st = (type_st.get("shortDetail") or "").upper()
+            clock_display = status_obj.get("displayClock") or detail_st
+
+            competitors = comp.get("competitors") or []
+            home_c = next((c for c in competitors if c.get("homeAway") == "home"), {})
+            away_c = next((c for c in competitors if c.get("homeAway") == "away"), {})
+            home_team = home_c.get("team") or {}
+            away_team = away_c.get("team") or {}
+            home_id = str(home_team.get("id") or "")
+
+            dom_nom = home_team.get("displayName") or home_team.get("name") or "Équipe A"
+            ext_nom = away_team.get("displayName") or away_team.get("name") or "Équipe B"
+            logo_dom = home_team.get("logo") or ""
+            logo_ext = away_team.get("logo") or ""
+
+            if state == "pre":
+                h_str, dt_m = formater_heure_mada(event.get("date") or "")
+                matchs_a_venir.append({
+                    "comp": nom_comp,
+                    "tag": tag,
+                    "dom": dom_nom,
+                    "ext": ext_nom,
+                    "logo_dom": logo_dom,
+                    "logo_ext": logo_ext,
+                    "heure_mada": h_str,
+                    "dt": dt_m or heure_mada
+                })
+                continue
+
+            if state != "in":
+                continue
+
+            s_dom = int(home_c.get("score") or 0)
+            s_ext = int(away_c.get("score") or 0)
+            est_mi_temps = ("HT" in detail_st) or ("HALFTIME" in (type_st.get("name") or "").upper())
+            minute_match = extraire_minute(clock_display)
+            statut_img = "MI-TEMPS" if est_mi_temps else (clock_display or "DIRECT")
+
+            if mid not in memoire["matchs"]:
+                memoire["matchs"][mid] = {"lineup": False, "ht": False, "goals": [], "seen_at": {}}
+                changements = True
+            etat = memoire["matchs"][mid]
+            etat.setdefault("lineup", False)
+            etat.setdefault("ht", False)
+            etat.setdefault("goals", [])
+            etat.setdefault("seen_at", {})
+
+            if not etat["lineup"]:
+                if "kickoff_time" not in etat["seen_at"]:
+                    etat["seen_at"]["kickoff_time"] = heure_mada.isoformat()
+                    changements = True
+                if evenement_est_frais(0, minute_match, etat["seen_at"]["kickoff_time"]):
+                    compos = extraire_compositions_espn(event_id, code_ligue)
+                    if compos:
+                        img_path = generer_visuel_formations(nom_comp, dom_nom, ext_nom, logo_dom, logo_ext, compos)
+                        legende_ko = (
+                            f"⚔️ COUP D'ENVOI & COMPOSITIONS | {tag}\n"
+                            f"🏟️ {dom_nom.upper()} vs {ext_nom.upper()}\n"
+                            f"📋 {compos['home']['formation']} vs {compos['away']['formation']}\n"
+                            f"🚩Live Direct {DIESE}LiveSportTV"
+                        )
+                        if publier_photo_facebook(img_path, legende_ko):
+                            etat["lineup"] = True
+                            changements = True
+                else:
+                    etat["lineup"] = True
+                    changements = True
+
             details = comp.get("details") or []
             buts_dom_img, buts_ext_img = [], []
             nouveaux_buts = []
