@@ -299,7 +299,7 @@ def publier_photo_fb(image_path, legende):
         print("⚠️ Identifiants Facebook manquants.")
         return False
 
-        p = chr(46)
+    p = chr(46)
     url = f"https://graph{p}facebook{p}com/v19{p}0/{FB_PAGE_ID}/photos"
     try:
         with open(image_path, "rb") as img_file:
