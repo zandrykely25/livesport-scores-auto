@@ -1,12 +1,16 @@
-name: Bot Direct SportAPI
+name: Robot 2 - Coups d'Envoi Direct
 
 on:
-  schedule:
-    - cron: '*/6 * * * *'
   workflow_dispatch:
+  schedule:
+    - cron: '*/3 * * * *'
 
 permissions:
   contents: write
+
+concurrency:
+  group: robot2-coups-envoi
+  cancel-in-progress: false
 
 jobs:
   run-direct:
@@ -20,20 +24,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Installer requests
+      - name: Installer les dépendances
         run: pip install requests
 
-      - name: Lancer le bot direct
+      - name: Lancer Robot 2 (Coups d'envoi ESPN)
         env:
-          SPORTAPI_KEY: ${{ secrets.SPORTAPI_KEY }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python bot_direct.py
 
       - name: Sauvegarder direct_vus.json
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "Bot Direct"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
           git add direct_vus.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Mise à jour direct_vus" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update direct_vus.json" && git push)
           
