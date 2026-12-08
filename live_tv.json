@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T23:45:40.608198+03:00",
+  "updated_at": "2026-12-08T23:57:22.541100+03:00",
   "matches": [
     {
       "id": "espn_401915289",
       "competition": "UEFA Champions League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "AEK Athens",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
@@ -26,8 +26,8 @@
     {
       "id": "espn_401915288",
       "competition": "UEFA Champions League",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "AS Roma",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -44,8 +44,8 @@
     {
       "id": "espn_401915286",
       "competition": "UEFA Champions League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -64,8 +64,8 @@
     {
       "id": "espn_401915285",
       "competition": "UEFA Champions League",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Barcelona",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
@@ -84,8 +84,8 @@
     {
       "id": "espn_401915284",
       "competition": "UEFA Champions League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Bayern Munich",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
@@ -94,21 +94,22 @@
       "away": {
         "name": "Slavia Prague",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Hiroki Ito 5'"
       ],
       "scorersAway": [
         "David Jurásek 19'",
-        "Oskar Kubiak 40'"
+        "Oskar Kubiak 40'",
+        "David Jurásek 45'+1'"
       ]
     },
     {
       "id": "espn_401915371",
       "competition": "UEFA Champions League",
-      "status": "43'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Manchester United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -127,8 +128,8 @@
     {
       "id": "espn_401915287",
       "competition": "UEFA Champions League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Napoli",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
