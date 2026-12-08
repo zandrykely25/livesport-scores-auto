@@ -276,5 +276,79 @@
     "ht": false,
     "reds": [],
     "goals": []
+  },
+  "espn_401915289": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_2_LUKA JOVIC_25",
+      "goal_4_LUCAS TORREIRA_41"
+    ],
+    "seen_at": {
+      "goal_2_LUKA JOVIC_25": "2026-12-08T23:45:40.608198+03:00",
+      "goal_4_LUCAS TORREIRA_41": "2026-12-08T23:45:40.608198+03:00"
+    }
+  },
+  "espn_401915288": {
+    "ht": false,
+    "reds": [],
+    "goals": [],
+    "seen_at": {}
+  },
+  "espn_401915286": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_0_LEON GORETZKA_35"
+    ],
+    "seen_at": {
+      "goal_0_LEON GORETZKA_35": "2026-12-08T23:45:40.608198+03:00"
+    }
+  },
+  "espn_401915285": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_2_FERMÍN LÓPEZ_34"
+    ],
+    "seen_at": {
+      "goal_2_FERMÍN LÓPEZ_34": "2026-12-08T23:45:40.608198+03:00"
+    }
+  },
+  "espn_401915284": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_0_HIROKI ITO_5",
+      "goal_1_DAVID JURÁSEK_19",
+      "goal_2_OSKAR KUBIAK_40"
+    ],
+    "seen_at": {
+      "goal_0_HIROKI ITO_5": "2026-12-08T23:45:40.608198+03:00",
+      "goal_1_DAVID JURÁSEK_19": "2026-12-08T23:45:40.608198+03:00",
+      "goal_2_OSKAR KUBIAK_40": "2026-12-08T23:45:40.608198+03:00"
+    }
+  },
+  "espn_401915371": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_0_MASON MOUNT_33"
+    ],
+    "seen_at": {
+      "goal_0_MASON MOUNT_33": "2026-12-08T23:45:40.608198+03:00"
+    }
+  },
+  "espn_401915287": {
+    "ht": false,
+    "reds": [],
+    "goals": [
+      "goal_1_RASMUS HØJLUND_10",
+      "goal_2_NICOLO TRESOLDI_36"
+    ],
+    "seen_at": {
+      "goal_1_RASMUS HØJLUND_10": "2026-12-08T23:45:40.608198+03:00",
+      "goal_2_NICOLO TRESOLDI_36": "2026-12-08T23:45:40.608198+03:00"
+    }
   }
 }
