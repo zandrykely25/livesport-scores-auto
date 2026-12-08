@@ -7,7 +7,7 @@ import requests
 from io import BytesIO
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont
 
 # --- CONFIGURATION ---
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID")
@@ -116,7 +116,6 @@ def creer_fond_thematique(W, H, nom_competition):
         odraw.line([(60, H // 2), (W - 60, H // 2)], fill=(255, 255, 255, 20), width=3)
         odraw.ellipse([W//2 - 220, H//2 - 220, W//2 + 220, H//2 + 220], outline=(accent[0], accent[1], accent[2], 35), width=4)
 
-    # Motif diagonal répété "LIVE SPORT TV" partout en arrière-plan
     diag_layer = Image.new("RGBA", (W * 2, H * 2), (0, 0, 0, 0))
     ddraw = ImageDraw.Draw(diag_layer)
     f_repeat = get_font(34, bold=True)
@@ -133,7 +132,6 @@ def creer_fond_thematique(W, H, nom_competition):
                 anchor="mm"
             )
 
-    # Grande signature diagonale centrale "LIVE SPORT TV" bien visible
     ddraw.text((W, H), "LIVE SPORT TV", font=f_big_diag, fill=(accent[0], accent[1], accent[2], 68), anchor="mm")
 
     diag_rotated = diag_layer.rotate(32, resample=Image.Resampling.BICUBIC)
@@ -141,7 +139,6 @@ def creer_fond_thematique(W, H, nom_competition):
     crop_y = (diag_rotated.height - H) // 2
     diag_cropped = diag_rotated.crop((crop_x, crop_y, crop_x + W, crop_y + H))
 
-    # Logo de la page en filigrane doux au centre si logo.png est présent dans le dépôt
     if os.path.exists(LOGO_PAGE_FILE):
         try:
             page_logo = Image.open(LOGO_PAGE_FILE).convert("RGBA")
@@ -156,7 +153,7 @@ def creer_fond_thematique(W, H, nom_competition):
     img = Image.alpha_composite(base, overlay)
     img = Image.alpha_composite(img, diag_cropped)
     return img.convert("RGB"), accent
-    # --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
+# --- EXTRACTION STATISTIQUES & BUTEURS ESPN ---
 def extraire_donnees_match(event_id, league_slug, event_summary_data):
     p = chr(46)
     url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/{league_slug}/summary?event={event_id}"
@@ -265,7 +262,7 @@ def extraire_donnees_match(event_id, league_slug, event_summary_data):
         "buteurs_away": buteurs_away,
         "stats": stats,
     }
-    # --- GÉNÉRATION VISUEL HD (1080x1350) ---
+# --- GÉNÉRATION VISUEL HD (1080x1350) ---
 def generer_affiche_score_final(infos, nom_competition):
     W, H = 1080, 1350
     img, accent = creer_fond_thematique(W, H, nom_competition)
@@ -280,14 +277,12 @@ def generer_affiche_score_final(infos, nom_competition):
     f_stat_val = get_font(32, bold=True)
     f_footer = get_font(24, bold=True)
 
-    # 1. Bandeau Supérieur Compétition + Badge SCORE FINAL
     draw.rounded_rectangle([80, 45, W - 80, 115], radius=22, fill=(10, 14, 24, 222), outline=accent, width=2)
     draw.text((W // 2, 80), nom_competition.upper(), font=f_comp, fill=(255, 255, 255), anchor="mm")
 
     draw.rounded_rectangle([W//2 - 170, 135, W//2 + 170, 185], radius=18, fill=accent)
     draw.text((W // 2, 160), "SCORE FINAL", font=f_badge, fill=(10, 15, 25), anchor="mm")
 
-    # 2. Bloc Principal Logos + Score Central
     draw.rounded_rectangle([55, 210, W - 55, 570], radius=30, fill=(10, 16, 28, 220), outline=(255, 255, 255, 55), width=2)
 
     logo_h = telecharger_logo(infos["home_logo"], (175, 175))
@@ -305,7 +300,6 @@ def generer_affiche_score_final(infos, nom_competition):
     draw.text((W // 2, 345), score_txt, font=f_score, fill=(255, 255, 255), anchor="mm")
     draw.text((W // 2, 445), "TERMINÉ", font=f_badge, fill=accent, anchor="mm")
 
-    # 3. Zone Buteurs
     y_cursor = 595
     if infos["buteurs_home"] or infos["buteurs_away"]:
         max_b = max(len(infos["buteurs_home"]), len(infos["buteurs_away"]), 1)
@@ -319,7 +313,6 @@ def generer_affiche_score_final(infos, nom_competition):
 
         y_cursor += h_box + 25
 
-    # 4. Panneau Statistiques Complètes avec vrais cartons Jaunes/Rouges
     st = infos["stats"]
     lignes_stats = [
         ("POSSESSION", st["poss_h"], st["poss_a"], None),
@@ -342,7 +335,6 @@ def generer_affiche_score_final(infos, nom_competition):
             draw.rounded_rectangle([W//2 + 150, row_y - 14, W//2 + 172, row_y + 14], radius=4, fill=card_color)
         draw.text((W - 130, row_y), str(va), font=f_stat_val, fill=(255, 255, 255), anchor="mm")
 
-    # 5. Signature Live Sport TV + miniature logo.png en bas
     draw.rounded_rectangle([210, H - 92, W - 210, H - 32], radius=20, fill=(10, 14, 24, 232), outline=(255, 255, 255, 55), width=1)
     if os.path.exists(LOGO_PAGE_FILE):
         try:
@@ -358,7 +350,7 @@ def generer_affiche_score_final(infos, nom_competition):
     output_path = "/tmp/score_final.png"
     img.save(output_path, "PNG", optimize=True)
     return output_path
-        # --- PUBLICATION PHOTO FACEBOOK (AVEC COUPE-CIRCUIT ANTI-SPAM) ---
+# --- PUBLICATION PHOTO FACEBOOK ---
 def publier_photo_fb(image_path, legende):
     if not FB_PAGE_ID or not FB_PAGE_TOKEN:
         print("⚠️ Identifiants Facebook manquants.")
@@ -386,63 +378,77 @@ def publier_photo_fb(image_path, legende):
         print(f"❌ Exception Facebook : {e}")
         return "ERROR"
 
-# --- BOUCLE PRINCIPALE ESPN (ZÉRO MATCH PASSÉ + INTERVALLE ANTI-SPAM) ---
+# --- BOUCLE PRINCIPALE ESPN (RECHERCHE 5H + VERROU 5 MIN RETARD MAX) ---
 def main():
     vus = charger_memoire()
     maintenant_mada = datetime.now(TZ_MADA)
-    date_str = maintenant_mada.strftime("%Y%m%d")
+
+    dates_a_verifier = [
+        (maintenant_mada - timedelta(days=1)).strftime("%Y%m%d"),
+        maintenant_mada.strftime("%Y%m%d")
+    ]
 
     nouveaux_publies = 0
-    total_termines = 0
+    total_termines_5h = 0
     ignores_passes = 0
 
-    # Paramètres stricts anti-spam Facebook
-    MAX_POSTS_PAR_RUN = 2          # Maximum 2 photos par exécution (toutes les 5 min)
-    FENETRE_MAX_HEURES = 2.75      # 2h45 max depuis le coup d'envoi (= max ~45 min après la fin du match)
+    MAX_POSTS_PAR_RUN = 2
+    FENETRE_RECHERCHE_HEURES = 5.0
+    RETARD_MAX_FIN_MINUTES = 5.0
+    DUREE_MOYENNE_MATCH_MIN = 115.0
 
     p = chr(46)
-    url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={date_str}"
-    try:
-        r = requests.get(url, timeout=15)
-        data = r.json()
-    except Exception as e:
-        print(f"⚠️ Erreur récupération ESPN ({date_str}) : {e}")
-        return
+    events = []
+    seen_ids = set()
+    for d_str in dates_a_verifier:
+        url = f"https://site{p}api{p}espn{p}com/apis/site/v2/sports/soccer/all/scoreboard?dates={d_str}"
+        try:
+            r = requests.get(url, timeout=15)
+            for ev in r.json().get("events", []):
+                eid = str(ev.get("id", ""))
+                if eid and eid not in seen_ids:
+                    seen_ids.add(eid)
+                    events.append(ev)
+        except Exception as e:
+            print(f"⚠️ Erreur récupération ESPN ({d_str}) : {e}")
 
-    events = data.get("events", [])
     for ev in events:
         event_id = str(ev.get("id", ""))
         status_state = ev.get("status", {}).get("type", {}).get("state", "")
         status_completed = ev.get("status", {}).get("type", {}).get("completed", False)
 
-        # Uniquement les matchs officiellement terminés
         if status_state != "post" and not status_completed:
             continue
 
-        total_termines += 1
-        if event_id in vus:
-            continue
-
-        # 1. VERROU ZÉRO MATCH PASSÉ : rejeter tout match commencé il y a plus de 2h45
+        ecart_heures = None
         date_match_str = ev.get("date", "")
         if date_match_str:
             try:
                 dt_match = datetime.fromisoformat(date_match_str.replace("Z", "+00:00")).astimezone(TZ_MADA)
                 ecart_heures = (maintenant_mada - dt_match).total_seconds() / 3600.0
-                if ecart_heures > FENETRE_MAX_HEURES or ecart_heures < 0:
-                    vus.add(event_id)
-                    sauvegarder_memoire(vus)
-                    ignores_passes += 1
-                    continue
             except Exception:
                 pass
 
-        # 2. PLAFOND DE PUBLICATION PAR CYCLE
+        if ecart_heures is not None and (ecart_heures < 0 or ecart_heures > FENETRE_RECHERCHE_HEURES):
+            continue
+
+        total_termines_5h += 1
+
+        if event_id in vus:
+            continue
+
+        if ecart_heures is not None:
+            retard_estime_min = (ecart_heures * 60.0) - DUREE_MOYENNE_MATCH_MIN
+            if retard_estime_min > RETARD_MAX_FIN_MINUTES:
+                vus.add(event_id)
+                sauvegarder_memoire(vus)
+                ignores_passes += 1
+                continue
+
         if nouveaux_publies >= MAX_POSTS_PAR_RUN:
             print(f"⏸️ Plafond de {MAX_POSTS_PAR_RUN} publications atteint pour ce cycle (la suite au prochain cycle).")
             break
 
-        # 3. INTERVALLE OBLIGATOIRE EN SECONDES ENTRE 2 PUBLICATIONS
         if nouveaux_publies > 0:
             pause_sec = random.randint(45, 75)
             print(f"⏳ Pause anti-spam de {pause_sec} secondes avant la prochaine publication...")
@@ -467,17 +473,16 @@ def main():
             f"📺 Suivez tous les résultats en direct sur #LiveSportTV #Football #Follow"
         )
 
-        statut_fb = publier_photo_fb(img_path, legende)
-        if statut_fb == "OK":
+        res = publier_photo_fb(img_path, legende)
+        if res == "OK":
             vus.add(event_id)
             sauvegarder_memoire(vus)
             nouveaux_publies += 1
-        elif statut_fb == "SPAM_LIMIT":
-            print("🛑 Limite anti-spam Facebook détectée : arrêt immédiat du cycle.")
+        elif res == "SPAM_LIMIT":
+            print("🛑 Coupe-circuit anti-spam Facebook activé ! Arrêt immédiat.")
             break
 
-    print(f"📊 Bilan Robot 1 : {total_termines} matchs terminés analysés | {ignores_passes} passés ignorés | {nouveaux_publies} publiés.")
+    print(f"📊 Bilan Robot 1 (fenêtre 5h) : Total matchs terminés = {total_termines_5h} | {ignores_passes} passés (>5 min) ignorés | {nouveaux_publies} publiés.")
 
 if __name__ == "__main__":
     main()
-        
