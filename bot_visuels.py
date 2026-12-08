@@ -673,7 +673,7 @@ def executer_robot_visuels():
             memoire["programmes_publies"].append(date_cle)
             changements = True
 
-            print(f"📊 Bilan Robot 4 : {len(events)} analysés | {len(matchs_a_venir)} à venir | {posts_ce_cycle} publié(s).")
+    print(f"📊 Bilan Robot 4 : {len(events)} analysés | {len(matchs_a_venir)} à venir | {posts_ce_cycle} publié(s).")
 
     if len(memoire["matchs"]) > 150:
         cles = list(memoire["matchs"].keys())[-150:]
