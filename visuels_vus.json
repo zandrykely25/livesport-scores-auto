@@ -3,5 +3,73 @@
     "2026-12-07",
     "2026-12-08"
   ],
-  "matchs": {}
+  "matchs": {
+    "espn_401915289": {
+      "lineup": true,
+      "ht": false,
+      "goals": [
+        "g_2_JOVIC_25"
+      ],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00",
+        "g_2_JOVIC_25": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915288": {
+      "lineup": true,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915286": {
+      "lineup": true,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915285": {
+      "lineup": true,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915284": {
+      "lineup": true,
+      "ht": false,
+      "goals": [
+        "g_0_ITO_5",
+        "g_1_JURÁSEK_19"
+      ],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00",
+        "g_0_ITO_5": "2026-12-08T23:27:20.502971+03:00",
+        "g_1_JURÁSEK_19": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915371": {
+      "lineup": true,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00"
+      }
+    },
+    "espn_401915287": {
+      "lineup": true,
+      "ht": false,
+      "goals": [
+        "g_1_HØJLUND_10"
+      ],
+      "seen_at": {
+        "kickoff_time": "2026-12-08T23:27:20.502971+03:00",
+        "g_1_HØJLUND_10": "2026-12-08T23:27:20.502971+03:00"
+      }
+    }
+  }
 }
