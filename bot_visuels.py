@@ -673,6 +673,9 @@ def executer_robot_visuels():
             memoire["programmes_publies"].append(date_cle)
             changements = True
 
+        matchs_en_cours = sum(1 for e in events if ((e.get("competitions") or [{}])[0].get("status") or e.get("status") or {}).get("type", {}).get("state", "").lower() == "in")
+    print(f"📊 Bilan Robot 4 : {len(events)} matchs analysés | {len(matchs_a_venir)} à venir (24h) | {matchs_en_cours} en direct | {posts_ce_cycle} publié(s).")
+
     if len(memoire["matchs"]) > 150:
         cles = list(memoire["matchs"].keys())[-150:]
         memoire["matchs"] = {k: memoire["matchs"][k] for k in cles}
