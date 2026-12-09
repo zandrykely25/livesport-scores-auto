@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T00:15:46.837878+03:00",
+  "updated_at": "2026-12-10T00:18:25.442423+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -30,7 +30,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -50,19 +50,21 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "58'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Fenerbahce",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Samuel Adeniran 58'"
+      ],
       "scorersAway": [
         "Matteo Guendouzi 26'"
       ]
@@ -70,7 +72,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "57'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -91,7 +93,7 @@
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "57'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -109,7 +111,7 @@
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
@@ -129,7 +131,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
