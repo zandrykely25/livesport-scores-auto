@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T22:45:43.751825+03:00",
+  "updated_at": "2026-12-09T22:48:37.902159+03:00",
   "matches": [
     {
       "id": "espn_401882849",
       "competition": "Spanish LALIGA",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
