@@ -621,12 +621,14 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_MIXTUR_0_1"
+        "g_MIXTUR_0_1",
+        "g_MIXTUR_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-09T22:03:29.620555+03:00",
         "ht_time": "2026-12-09T22:48:28.784725+03:00",
-        "g_MIXTUR_0_1": "2026-12-09T23:09:24.603112+03:00"
+        "g_MIXTUR_0_1": "2026-12-09T23:09:24.603112+03:00",
+        "g_MIXTUR_0_2": "2026-12-09T23:31:06.877479+03:00"
       }
     },
     "espn_401899501": {
@@ -668,11 +670,15 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_HACKETT-FAIRCHILD_1_0"
+        "g_HACKETT-FAIRCHILD_1_0",
+        "g_HACKETT-FAIRCHILD_2_0",
+        "g_DRAPER_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-09T22:48:28.784725+03:00",
-        "g_HACKETT-FAIRCHILD_1_0": "2026-12-09T23:09:24.603112+03:00"
+        "g_HACKETT-FAIRCHILD_1_0": "2026-12-09T23:09:24.603112+03:00",
+        "g_HACKETT-FAIRCHILD_2_0": "2026-12-09T23:31:06.877479+03:00",
+        "g_DRAPER_2_0": "2026-12-09T23:31:06.877479+03:00"
       }
     },
     "espn_401880102": {
