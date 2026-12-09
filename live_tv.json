@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T23:36:29.294053+03:00",
+  "updated_at": "2026-12-09T23:39:25.992869+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "35'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Real Madrid",
@@ -17,7 +17,8 @@
         "score": 3
       },
       "scorersHome": [
-        "Martin Ødegaard 13'"
+        "Martin Ødegaard 13'",
+        "Viktor Gyökeres 38'"
       ],
       "scorersAway": [
         "Kylian Mbappé 2'",
@@ -28,7 +29,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "35'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -46,7 +47,7 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
@@ -66,7 +67,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -87,7 +88,7 @@
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "34'",
+      "status": "37'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -105,7 +106,7 @@
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
@@ -125,7 +126,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
