@@ -683,6 +683,38 @@
         "kickoff_time": "2026-12-09T22:48:28.784725+03:00",
         "g_SPASOV_1_0": "2026-12-09T22:51:30.560950+03:00"
       }
+    },
+    "espn_401915281": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T23:01:25.965362+03:00"
+      }
+    },
+    "espn_401915366": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T23:01:25.965362+03:00"
+      }
+    },
+    "espn_401915365": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T23:01:25.965362+03:00"
+      }
+    },
+    "espn_401883142": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T23:01:25.965362+03:00"
+      }
     }
   }
 }
