@@ -280,6 +280,30 @@
         "g_SINGH_0_1": "2026-12-09T17:45:45.784866+03:00",
         "ht_time": "2026-12-09T17:51:27.519002+03:00"
       }
+    },
+    "espn_401912686": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T19:01:15.159655+03:00"
+      }
+    },
+    "espn_401912685": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T19:01:15.159655+03:00"
+      }
+    },
+    "espn_401912684": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T19:01:15.159655+03:00"
+      }
     }
   }
 }
