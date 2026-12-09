@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T23:48:34.050726+03:00",
+  "updated_at": "2026-12-09T23:51:23.359146+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
@@ -14,7 +14,7 @@
       "away": {
         "name": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [
         "Martin Ødegaard 13'",
@@ -23,14 +23,15 @@
       "scorersAway": [
         "Kylian Mbappé 2'",
         "Yan Diomande 4'",
-        "Kylian Mbappé 19'"
+        "Kylian Mbappé 19'",
+        "Jude Bellingham 45'+3'"
       ]
     },
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Borussia Dortmund",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
@@ -108,8 +109,8 @@
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "PSV Eindhoven",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
