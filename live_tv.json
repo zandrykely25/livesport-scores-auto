@@ -1,4 +1,41 @@
 {
-  "updated_at": "2026-12-09T20:45:53.807315+03:00",
-  "matches": []
+  "updated_at": "2026-12-09T20:48:27.386248+03:00",
+  "matches": [
+    {
+      "id": "espn_401915283",
+      "competition": "UEFA Champions League",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Real Betis",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Como",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401915282",
+      "competition": "UEFA Champions League",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Slovan Bratislava",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Shakhtar Donetsk",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    }
+  ]
 }
