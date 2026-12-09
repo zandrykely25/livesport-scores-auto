@@ -282,7 +282,7 @@
       }
     },
     "espn_401912686": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -290,7 +290,7 @@
       }
     },
     "espn_401912685": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -298,11 +298,19 @@
       }
     },
     "espn_401912684": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-09T19:01:15.159655+03:00"
+      }
+    },
+    "espn_401912687": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T19:06:38.450514+03:00"
       }
     }
   }
