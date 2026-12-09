@@ -532,7 +532,7 @@
       }
     },
     "espn_401882437": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -540,7 +540,7 @@
       }
     },
     "espn_401936579": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -574,9 +574,12 @@
     "espn_401899501": {
       "lineup": false,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_POHJANPALO_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-09T22:03:29.620555+03:00"
+        "kickoff_time": "2026-12-09T22:03:29.620555+03:00",
+        "g_POHJANPALO_1_0": "2026-12-09T22:06:29.731757+03:00"
       }
     }
   }
