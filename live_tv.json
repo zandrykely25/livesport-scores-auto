@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T22:27:32.165844+03:00",
+  "updated_at": "2026-12-09T22:30:58.276418+03:00",
   "matches": [
     {
       "id": "espn_401882849",
       "competition": "Spanish LALIGA",
-      "status": "45'+7'",
+      "status": "45'+11'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401915283",
       "competition": "UEFA Champions League",
-      "status": "85'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -43,7 +43,7 @@
     {
       "id": "espn_401915282",
       "competition": "UEFA Champions League",
-      "status": "85'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Slovan Bratislava",
