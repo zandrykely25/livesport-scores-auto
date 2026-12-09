@@ -581,11 +581,15 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_POHJANPALO_1_0"
+        "g_POHJANPALO_1_0",
+        "g_VAVASSORI_1_1",
+        "g_LICINA_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-09T22:03:29.620555+03:00",
-        "g_POHJANPALO_1_0": "2026-12-09T22:06:29.731757+03:00"
+        "g_POHJANPALO_1_0": "2026-12-09T22:06:29.731757+03:00",
+        "g_VAVASSORI_1_1": "2026-12-09T22:18:26.916718+03:00",
+        "g_LICINA_1_1": "2026-12-09T22:18:26.916718+03:00"
       }
     }
   }
