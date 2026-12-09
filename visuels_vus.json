@@ -513,6 +513,30 @@
         "g_MULATTIERI_1_0": "2026-12-09T21:51:27.863098+03:00",
         "ht_time": "2026-12-09T21:51:27.863098+03:00"
       }
+    },
+    "espn_401882849": {
+      "lineup": true,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T22:01:17.391435+03:00"
+      }
+    },
+    "espn_401882437": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T22:01:17.391435+03:00"
+      }
+    },
+    "espn_401936579": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-09T22:01:17.391435+03:00"
+      }
     }
   }
 }
