@@ -621,7 +621,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-09T22:48:28.784725+03:00"
+        "kickoff_time": "2026-12-09T22:48:28.784725+03:00",
+        "g_FRAULO_1_0": "2026-12-09T23:06:26.239515+03:00"
       }
     },
     "espn_401880103": {
@@ -685,7 +686,7 @@
       }
     },
     "espn_401915281": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -693,7 +694,7 @@
       }
     },
     "espn_401915366": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -701,15 +702,16 @@
       }
     },
     "espn_401915365": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-09T23:01:25.965362+03:00"
+        "kickoff_time": "2026-12-09T23:01:25.965362+03:00",
+        "g_UEDA_0_1": "2026-12-09T23:06:26.239515+03:00"
       }
     },
     "espn_401883142": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -719,9 +721,14 @@
     "espn_401915367": {
       "lineup": false,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MBAPPÉ_0_1",
+        "g_DIOMANDE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-09T23:03:26.598377+03:00"
+        "kickoff_time": "2026-12-09T23:03:26.598377+03:00",
+        "g_MBAPPÉ_0_1": "2026-12-09T23:06:26.239515+03:00",
+        "g_DIOMANDE_0_1": "2026-12-09T23:06:26.239515+03:00"
       }
     },
     "espn_401915368": {
@@ -733,7 +740,7 @@
       }
     },
     "espn_401915370": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -749,7 +756,7 @@
       }
     },
     "espn_401880101": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
