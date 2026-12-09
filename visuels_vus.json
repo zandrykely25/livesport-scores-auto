@@ -175,11 +175,14 @@
       }
     },
     "espn_401925395": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ABURJANIA_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-09T14:33:23.631201+03:00"
+        "kickoff_time": "2026-12-09T14:33:23.631201+03:00",
+        "g_ABURJANIA_1_0": "2026-12-09T14:42:40.144121+03:00"
       }
     }
   }
