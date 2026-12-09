@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T23:39:25.992869+03:00",
+  "updated_at": "2026-12-09T23:42:24.396225+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
@@ -67,7 +67,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -88,7 +88,7 @@
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "37'",
+      "status": "40'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -106,7 +106,7 @@
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
@@ -126,7 +126,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
