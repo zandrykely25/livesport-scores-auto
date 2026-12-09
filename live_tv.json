@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:36:24.494217+03:00",
+  "updated_at": "2026-12-09T22:42:26.248937+03:00",
   "matches": [
     {
       "id": "espn_401882849",
@@ -21,24 +21,6 @@
         "Beñat Gerenabarrena 37'",
         "Oihan Sancet 45'+2'"
       ]
-    },
-    {
-      "id": "espn_401915283",
-      "competition": "UEFA Champions League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Real Betis",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Como",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "score": 0
-      },
-      "scorersHome": [],
-      "scorersAway": []
     }
   ]
 }
