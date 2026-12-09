@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T00:39:21.473897+03:00",
+  "updated_at": "2026-12-10T00:42:25.379503+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -30,7 +30,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -52,12 +52,12 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "81'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Fenerbahce",
@@ -65,7 +65,8 @@
         "score": 2
       },
       "scorersHome": [
-        "Samuel Adeniran 58'"
+        "Samuel Adeniran 58'",
+        "Christoph Lang 83'"
       ],
       "scorersAway": [
         "Matteo Guendouzi 26'",
@@ -75,7 +76,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -98,7 +99,7 @@
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -108,17 +109,19 @@
       "away": {
         "name": "FC Porto",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Florian Wirtz 60'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Pepê 80'"
+      ]
     },
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
@@ -138,7 +141,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
