@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T21:24:23.838155+03:00",
+  "updated_at": "2026-12-09T21:27:20.519694+03:00",
   "matches": [
     {
       "id": "espn_401915283",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401915282",
       "competition": "UEFA Champions League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Slovan Bratislava",
