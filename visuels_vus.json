@@ -323,7 +323,8 @@
         "g_GUIAGON_0_2",
         "g_PETKOV_0_2",
         "g_GUIAGON_0_3",
-        "g_PETKOV_0_3"
+        "g_PETKOV_0_3",
+        "g_BAHRAOUI_0_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-09T19:01:15.159655+03:00",
@@ -359,9 +360,12 @@
     "espn_401931552": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LÓPEZ_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-09T20:01:20.536541+03:00"
+        "kickoff_time": "2026-12-09T20:01:20.536541+03:00",
+        "g_LÓPEZ_1_0": "2026-12-09T20:15:49.016693+03:00"
       }
     },
     "espn_401938875": {
