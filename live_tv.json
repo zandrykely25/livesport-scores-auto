@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T00:42:25.379503+03:00",
+  "updated_at": "2026-12-10T00:51:24.256052+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "82'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -30,7 +30,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "80'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -52,7 +52,7 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "84'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
@@ -76,7 +76,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "83'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -99,7 +99,7 @@
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "83'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -109,31 +109,34 @@
       "away": {
         "name": "FC Porto",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Florian Wirtz 60'"
       ],
       "scorersAway": [
-        "Pepê 80'"
+        "Pepê 80'",
+        "Borja Sainz 89'"
       ]
     },
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "82'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Atlético Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Ricardo Pepi 85'"
+      ],
       "scorersAway": [
         "Alejandro Grimaldo (P) 20'"
       ]
@@ -141,7 +144,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "86'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
