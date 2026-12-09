@@ -3,169 +3,129 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Live Sport TV - Multiplex Direct</title>
+  <title>Live Sport TV — Multiplex Direct</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #060b16;
-      --bg-gradient: radial-gradient(circle at 50% 15%, #132c5c 0%, #060b16 80%);
-      --card-bg: rgba(13, 25, 48, 0.92);
-      --card-border: rgba(56, 189, 248, 0.3);
-      --gold-border: rgba(250, 204, 21, 0.65);
-      --neon-green: #10b981;
+      --bg-dark: #070d1f;
+      --card-bg: rgba(15, 25, 52, 0.88);
+      --neon-green: #22c55e;
       --live-red: #ef4444;
-      --text-main: #ffffff;
-      --text-muted: #94a3b8;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      background: var(--bg-dark);
-      background-image: var(--bg-gradient);
-      color: var(--text-main);
-      font-family: 'Inter', sans-serif;
-      height: 100vh;
       width: 100vw;
+      height: 100vh;
       overflow: hidden;
+      background: radial-gradient(circle at 50% 20%, #142654 0%, #070d1f 75%);
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      user-select: none;
     }
 
     header {
+      height: 62px;
+      padding: 0 28px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      padding: 14px 36px 6px 36px;
+      justify-content: space-between;
+      background: rgba(5, 10, 26, 0.85);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
       z-index: 10;
     }
 
-    .brand { display: flex; align-items: center; gap: 14px; cursor: pointer; }
+    .brand-left { display: flex; align-items: center; gap: 14px; }
 
-    .live-badge {
+    .live-pill {
+      display: flex;
+      align-items: center;
+      gap: 7px;
       background: var(--live-red);
       color: #fff;
       font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 15px;
-      letter-spacing: 1.5px;
-      padding: 6px 14px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 0 18px rgba(239, 68, 68, 0.65);
-    }
-
-    .live-dot {
-      width: 10px; height: 10px;
-      background: #fff;
-      border-radius: 50%;
-      animation: pulse 1.2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.35; transform: scale(0.8); }
-    }
-
-    .channel-title {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 26px;
       font-weight: 900;
-      text-transform: uppercase;
-      background: linear-gradient(90deg, #ffffff, #cbd5e1);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .header-info {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-
-    .clock-box {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 6px 14px;
-      border-radius: 8px;
-      color: #f8fafc;
-    }
-        main {
-      flex: 1;
-      display: grid;
-      grid-template-rows: 1.15fr 1fr;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      padding: 8px 36px 14px 36px;
-    }
-
-    /* ÉCRAN VIDÉO INTERMÈDE (QUAND 0 GRAND MATCH EN DIRECT) */
-    #intermede-screen {
-      display: none;
-      flex: 1;
-      padding: 8px 36px 14px 36px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .video-frame {
-      width: 100%;
-      height: 100%;
-      border-radius: 20px;
-      overflow: hidden;
-      border: 2px solid rgba(56, 189, 248, 0.45);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
-      background: #000;
-      position: relative;
-    }
-
-    .video-frame video {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .video-overlay-tag {
-      position: absolute;
-      bottom: 18px;
-      right: 22px;
-      background: rgba(6, 11, 22, 0.82);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      color: #38bdf8;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
       font-size: 13px;
-      padding: 7px 16px;
-      border-radius: 50px;
+      padding: 5px 12px;
+      border-radius: 6px;
       letter-spacing: 1px;
     }
 
+    .live-dot {
+      width: 8px; height: 8px;
+      background: #fff;
+      border-radius: 50%;
+      animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+
+    .brand-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 21px;
+      letter-spacing: 1px;
+    }
+
+    .header-right { display: flex; align-items: center; gap: 12px; }
+
+    .multiplex-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: #94a3b8;
+      letter-spacing: 1px;
+    }
+
+    #clock {
+      background: rgba(30, 41, 59, 0.9);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    #featured-grid {
+      flex: 1;
+      padding: 18px 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1.15fr 0.85fr;
+      gap: 18px;
+      overflow: hidden;
+    }
+
+    #featured-grid.single-mode {
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+    }
+
+    #featured-grid.two-mode {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr;
+    }
+
     .match-card {
+      position: relative;
       background: var(--card-bg);
-      border: 1px solid var(--card-border);
+      border: 1px solid rgba(56, 189, 248, 0.28);
       border-radius: 18px;
-      padding: 14px 20px;
+      padding: 16px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
-      position: relative;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
       overflow: hidden;
     }
 
     .match-card.featured-main {
-      grid-column: 1 / 3;
-      border: 1.5px solid var(--gold-border);
-      background: linear-gradient(135deg, rgba(18, 38, 76, 0.96), rgba(9, 19, 38, 0.96));
-      padding: 18px 40px;
+      grid-column: 1 / -1;
+      border-color: rgba(250, 204, 21, 0.45);
     }
 
     .match-card.featured-main::before {
@@ -208,168 +168,208 @@
     .team-box {
       flex: 1;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      text-align: center;
-      gap: 8px;
+      gap: 14px;
+      min-width: 0;
     }
 
-    .featured-main .team-box { flex-direction: row; gap: 18px; }
     .featured-main .team-box.home { justify-content: flex-end; text-align: right; }
-    .featured-main .team-box.away { justify-content: flex-start; text-align: left; }
+    .team-box.away { justify-content: flex-end; text-align: right; }
 
     .team-logo-wrap {
-      width: 64px; height: 64px;
-      background: rgba(255, 255, 255, 0.08);
+      width: 56px; height: 56px;
+      background: rgba(255, 255, 255, 0.95);
       border-radius: 50%;
+      padding: 7px;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
       flex-shrink: 0;
     }
 
-    .featured-main .team-logo-wrap { width: 92px; height: 92px; padding: 12px; }
+    .featured-main .team-logo-wrap { width: 76px; height: 76px; padding: 9px; }
     .team-logo { width: 100%; height: 100%; object-fit: contain; }
 
     .team-name {
       font-family: 'Montserrat', sans-serif;
-      font-size: 16px;
       font-weight: 800;
-      color: #f8fafc;
+      font-size: 18px;
       line-height: 1.2;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
     }
 
-    .featured-main .team-name { font-size: 28px; }
-
+    .featured-main .team-name { font-size: 26px; }
     .score-center {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 6px;
-      min-width: 110px;
+      padding: 0 14px;
+      flex-shrink: 0;
     }
 
-    .featured-main .score-center { min-width: 160px; }
-
-    .minute-badge {
-      background: var(--neon-green);
-      color: #042f2e;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 900;
+    .status-badge {
+      background: rgba(34, 197, 94, 0.2);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      font-weight: 800;
       font-size: 13px;
-      padding: 3px 11px;
-      border-radius: 6px;
+      padding: 3px 12px;
+      border-radius: 20px;
     }
 
-    .featured-main .minute-badge { font-size: 16px; padding: 4px 16px; }
-    .minute-badge.paused { background: #f59e0b; color: #1e1b4b; }
-    .minute-badge.finished { background: #475569; color: #f8fafc; }
+    .status-badge.ht {
+      background: rgba(250, 204, 21, 0.2);
+      color: #fde047;
+      border-color: rgba(250, 204, 21, 0.45);
+    }
 
     .score-digits {
       font-family: 'Montserrat', sans-serif;
-      font-size: 38px;
       font-weight: 900;
+      font-size: 38px;
       letter-spacing: 2px;
-      color: #ffffff;
-      line-height: 1;
+      background: rgba(5, 10, 26, 0.75);
+      padding: 6px 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .featured-main .score-digits { font-size: 62px; }
-        .scorers-box {
-      background: rgba(6, 11, 22, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 10px;
-      padding: 7px 14px;
-      min-height: 34px;
+    .featured-main .score-digits { font-size: 52px; padding: 8px 28px; }
+
+    .scorers-box {
       display: flex;
       justify-content: space-between;
-      gap: 14px;
-      font-size: 12px;
+      gap: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 8px;
+      font-size: 13px;
       color: #cbd5e1;
+      min-height: 28px;
     }
 
-    .featured-main .scorers-box { font-size: 15px; padding: 9px 22px; }
-    .scorers-col { flex: 1; display: flex; flex-wrap: wrap; gap: 10px; }
+    .featured-main .scorers-box { font-size: 15px; }
+    .scorers-col { display: flex; flex-wrap: wrap; gap: 8px; }
     .scorers-col.away { justify-content: flex-end; text-align: right; }
-    .scorer-item { font-weight: 600; }
+
+    #intermede-screen {
+      display: none;
+      flex: 1;
+      padding: 16px 28px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: #030712;
+      border-radius: 18px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-overlay-tag {
+      position: absolute;
+      bottom: 16px;
+      background: rgba(5, 10, 26, 0.85);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      color: #fde047;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 8px 20px;
+      border-radius: 50px;
+    }
 
     footer {
-      background: rgba(9, 17, 34, 0.96);
-      border-top: 2px solid #1e3a8a;
       height: 46px;
+      background: #040814;
+      border-top: 1px solid rgba(56, 189, 248, 0.25);
       display: flex;
       align-items: center;
       overflow: hidden;
-      z-index: 10;
     }
 
     .ticker-label {
-      background: linear-gradient(135deg, #1d4ed8, #0284c7);
+      background: #0284c7;
       color: #fff;
       font-family: 'Montserrat', sans-serif;
       font-weight: 800;
-      font-size: 13px;
-      padding: 0 20px;
+      font-size: 12px;
       height: 100%;
+      padding: 0 18px;
       display: flex;
       align-items: center;
-      z-index: 2;
-      white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .ticker-track-wrap { flex: 1; overflow: hidden; white-space: nowrap; }
+    .ticker-track-wrap { flex: 1; overflow: hidden; white-space: nowrap; padding: 0 16px; }
 
     .ticker-track {
       display: inline-block;
-      padding-left: 100%;
-      animation: tickerScroll 35s linear infinite;
-      font-family: 'Montserrat', sans-serif;
       font-size: 14px;
-      font-weight: 700;
-      color: #e2e8f0;
+      font-weight: 600;
+      animation: marquee 32s linear infinite;
     }
 
-    @keyframes tickerScroll {
-      0% { transform: translateX(0); }
+    @keyframes marquee {
+      0% { transform: translateX(40%); }
       100% { transform: translateX(-100%); }
     }
 
-    .ticker-match { display: inline-flex; align-items: center; gap: 8px; margin-right: 45px; }
-    .ticker-min { color: var(--neon-green); font-size: 13px; }
+    .ticker-match { margin: 0 14px; }
+    .ticker-min { color: #4ade80; font-weight: 700; }
 
     #admin-modal {
-      display: none; position: fixed; inset: 0;
-      background: rgba(2, 6, 15, 0.88);
-      z-index: 999; align-items: center; justify-content: center;
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
     }
+
     #admin-modal.open { display: flex; }
+
     .admin-panel {
-      background: #0f172a; border: 1px solid #38bdf8; border-radius: 16px;
-      width: 660px; max-width: 92vw; padding: 24px;
+      background: #0f172a;
+      border: 1px solid #38bdf8;
+      border-radius: 16px;
+      padding: 24px;
+      width: 540px;
+      max-width: 92vw;
     }
-    .admin-panel h2 { font-family: 'Montserrat', sans-serif; font-size: 19px; margin-bottom: 6px; color: #38bdf8; }
+
+    .admin-panel h2 { font-size: 18px; margin-bottom: 8px; }
     .admin-panel p { font-size: 13px; color: #94a3b8; margin-bottom: 16px; }
-    .slot-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
-    .slot-row label { font-size: 13px; font-weight: 700; color: #e2e8f0; }
-    .slot-row select { background: #1e293b; color: #fff; border: 1px solid #475569; padding: 10px; border-radius: 8px; font-size: 14px; }
-    .admin-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 18px; }
-    .btn { padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 14px; cursor: pointer; border: none; }
-    .btn-reset { background: #334155; color: #f8fafc; }
-    .btn-save { background: var(--neon-green); color: #042f2e; }
+    .slot-row { margin-bottom: 12px; }
+    .slot-row label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: #38bdf8; }
+    .slot-row select { width: 100%; padding: 8px; border-radius: 8px; background: #1e293b; color: #fff; border: 1px solid #334155; }
+    .admin-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+    .btn { padding: 8px 16px; border-radius: 8px; border: none; font-weight: 700; cursor: pointer; }
+    .btn-reset { background: #334155; color: #fff; }
+    .btn-save { background: #22c55e; color: #052e16; }
   </style>
 </head>
 <body>
-
   <header>
-    <div class="brand" onclick="toggleAdmin()" title="Cliquer ou appuyer sur M pour choisir les matchs">
-      <div class="live-badge"><span class="live-dot"></span> LIVE</div>
-      <div class="channel-title">Live Sport TV</div>
+    <div class="brand-left">
+      <div class="live-pill"><span class="live-dot"></span> LIVE</div>
+      <div class="brand-title">LIVE SPORT TV</div>
     </div>
-    <div class="header-info">
-      <span id="data-source-badge">MULTIPLEX DIRECT</span>
-      <div class="clock-box" id="clock">00:55</div>
+    <div class="header-right">
+      <div class="multiplex-tag">MULTIPLEX DIRECT</div>
+      <div id="clock">--:--</div>
     </div>
   </header>
 
@@ -377,7 +377,7 @@
 
   <div id="intermede-screen">
     <div class="video-frame">
-            <img id="intermede-video" src="./intermede.jpg" style="width:100%; height:100%; object-fit:contain;" alt="Intermède Live Sport TV">
+      <img id="intermede-video" src="./intermede.jpg" style="width:100%; height:100%; object-fit:contain;" alt="Intermède Live Sport TV">
       <div class="video-overlay-tag">⚽ PAUSE FOOT & FUN • RETOUR AUX SCORES DÈS LE COUP D'ENVOI</div>
     </div>
   </div>
@@ -411,132 +411,94 @@
       </div>
     </div>
   </div>
-    <script>
-    const COMPETITION_PRIORITY = [
-      "Champions League", "World Cup", "Euro", "Africa Cup", "CAN",
-      "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1",
-      "Europa League", "Conference League", "Nations League",
-      "FA Cup", "Copa del Rey", "Coupe de France"
-    ];
-
+  <script>
     let allMatches = [];
     let manualSlots = [null, null, null];
 
     function initFromUrlOrStorage() {
-      const params = new URLSearchParams(window.location.search);
-      const urlMatchs = params.get("matchs");
-      if (urlMatchs) {
-        const ids = urlMatchs.split(",").map(s => s.trim());
-        manualSlots = [ids[0] || null, ids[1] || null, ids[2] || null];
-      } else {
-        const saved = localStorage.getItem("lstv_manual_slots");
-        if (saved) {
-          try { manualSlots = JSON.parse(saved); } catch(e) {}
-        }
-      }
-    }
-
-    function getPriorityScore(compName) {
-      if (!compName) return 999;
-      const lower = compName.toLowerCase();
-      for (let i = 0; i < COMPETITION_PRIORITY.length; i++) {
-        if (lower.includes(COMPETITION_PRIORITY[i].toLowerCase())) return i;
-      }
-      return 500;
+      try {
+        const saved = JSON.parse(localStorage.getItem("lstv_manual_slots"));
+        if (Array.isArray(saved) && saved.length === 3) manualSlots = saved;
+      } catch (e) {}
     }
 
     async function fetchMatches() {
       try {
-        const response = await fetch("./live_tv.json?t=" + Date.now());
-        if (!response.ok) throw new Error("Fichier non trouvé");
-        const data = await response.json();
-        if (data && Array.isArray(data.matches) && data.matches.length > 0) {
-          allMatches = data.matches;
-        } else {
-          allMatches = [];
-        }
+        const res = await fetch(`./live_tv.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        allMatches = Array.isArray(data.matches) ? data.matches : [];
+        renderDashboard();
       } catch (err) {
-        allMatches = [];
+        console.error("Erreur lecture live_tv.json:", err);
       }
-      renderDashboard();
     }
 
-    function getFeaturedMatches() {
-      const sortedByPrestige = [...allMatches].sort((a, b) => getPriorityScore(a.competition) - getPriorityScore(b.competition));
-      const chosen = [null, null, null];
+    function renderDashboard() {
+      const grid = document.getElementById("featured-grid");
+      const intermede = document.getElementById("intermede-screen");
+      const tickerContent = document.getElementById("ticker-content");
+
+      if (!allMatches || allMatches.length === 0) {
+        grid.style.display = "none";
+        intermede.style.display = "flex";
+        tickerContent.innerHTML = `<span class="ticker-match">Aucun match en direct pour le moment • Prochains matchs très bientôt sur <strong>LIVE SPORT TV</strong></span>`;
+        return;
+      }
+
+      intermede.style.display = "none";
+      grid.style.display = "grid";
+
+      const selected = [];
       const usedIds = new Set();
 
       for (let i = 0; i < 3; i++) {
         if (manualSlots[i]) {
           const found = allMatches.find(m => String(m.id) === String(manualSlots[i]));
-          if (found) {
-            chosen[i] = found;
+          if (found && !usedIds.has(String(found.id))) {
+            selected[i] = found;
             usedIds.add(String(found.id));
           }
         }
       }
 
       for (let i = 0; i < 3; i++) {
-        if (!chosen[i]) {
-          const nextBest = sortedByPrestige.find(m => !usedIds.has(String(m.id)));
-          if (nextBest) {
-            chosen[i] = nextBest;
-            usedIds.add(String(nextBest.id));
+        if (!selected[i]) {
+          const next = allMatches.find(m => !usedIds.has(String(m.id)));
+          if (next) {
+            selected[i] = next;
+            usedIds.add(String(next.id));
           }
         }
       }
-      return chosen.filter(Boolean);
-    }
 
-    function renderDashboard() {
-      const grid = document.getElementById("featured-grid");
-      const intermede = document.getElementById("intermede-screen");
-      const video = document.getElementById("intermede-video");
-      const badge = document.getElementById("data-source-badge");
-      const tickerTitle = document.getElementById("ticker-title");
-      const tickerContent = document.getElementById("ticker-content");
+      const displayMatches = selected.filter(Boolean);
+      const featuredIds = new Set(displayMatches.map(m => String(m.id)));
 
-      if (!allMatches || allMatches.length === 0) {
-        grid.style.display = "none";
-        intermede.style.display = "flex";
-        badge.textContent = "INTERMÈDE TV • EN ATTENTE DE MATCHS";
-        tickerTitle.textContent = "LIVE SPORT TV • 24H/24";
-        tickerContent.innerHTML = `<span class="ticker-match">⚽ Aucun grand match en direct pour le moment — Retour automatique au Multiplex dès le prochain coup d'envoi (LDC, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, CAN, Coupe du Monde) • Abonnez-vous et partagez le direct ! 🔥</span>`;
-        if (video && video.paused) {
-          video.play().catch(() => {});
-        }
-        return;
-      }
+      grid.className = "";
+      if (displayMatches.length === 1) grid.classList.add("single-mode");
+      else if (displayMatches.length === 2) grid.classList.add("two-mode");
 
-      if (video && !video.paused) {
-        video.pause();
-      }
-      intermede.style.display = "none";
-      grid.style.display = "grid";
-      badge.textContent = "DIRECT API • SYNCHRONISÉ";
-      tickerTitle.textContent = "AUTRES SCORES EN DIRECT";
-
-      const featured = getFeaturedMatches();
-      const featuredIds = new Set(featured.map(m => String(m.id)));
-
-      grid.innerHTML = featured.map((match, index) => {
-        let badgeClass = "minute-badge";
-        if (match.statusType === "paused") badgeClass += " paused";
-        if (match.statusType === "finished") badgeClass += " finished";
-
+      grid.innerHTML = displayMatches.map((match, index) => {
         const cardClass = index === 0 ? "match-card featured-main" : "match-card";
-        const homeScorersHtml = (match.scorersHome || []).map(s => `<span class="scorer-item">⚽ ${s}</span>`).join("");
-        const awayScorersHtml = (match.scorersAway || []).map(s => `<span class="scorer-item">${s} ⚽</span>`).join("");
+        const isHt = String(match.status || "").toUpperCase().includes("MT") || String(match.status || "").toUpperCase().includes("HT");
+        const badgeClass = isHt ? "status-badge ht" : "status-badge";
+
+        const homeScorers = Array.isArray(match.scorersHome) ? match.scorersHome : [];
+        const awayScorers = Array.isArray(match.scorersAway) ? match.scorersAway : [];
+
+        const homeScorersHtml = homeScorers.map(s => `<span>⚽ ${s}</span>`).join("");
+        const awayScorersHtml = awayScorers.map(s => `<span>⚽ ${s}</span>`).join("");
 
         return `
           <div class="${cardClass}">
-            <div class="comp-header">${match.competition}</div>
+            <div class="comp-header">${match.competition || "DIRECT"}</div>
             <div class="teams-row">
               <div class="team-box home">
                 ${index === 0 ? `<div class="team-name">${match.home.name}</div><div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div>` : `<div class="team-logo-wrap"><img class="team-logo" src="${match.home.logo}" alt="${match.home.name}"></div><div class="team-name">${match.home.name}</div>`}
               </div>
               <div class="score-center">
-                <div class="${badgeClass}">${match.status}</div>
+                <div class="${badgeClass}">${match.status || "LIVE"}</div>
                 <div class="score-digits">${match.home.score} - ${match.away.score}</div>
               </div>
               <div class="team-box away">
@@ -551,7 +513,6 @@
           </div>
         `;
       }).join("");
-
       const remaining = allMatches.filter(m => !featuredIds.has(String(m.id)));
       const tickerList = remaining.length > 0 ? remaining : allMatches;
 
@@ -611,5 +572,4 @@
     setInterval(fetchMatches, 30000);
   </script>
 </body>
-  </html>
-  
+</html>
