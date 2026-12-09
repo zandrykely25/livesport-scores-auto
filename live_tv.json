@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T20:48:27.386248+03:00",
+  "updated_at": "2026-12-09T20:51:19.821753+03:00",
   "matches": [
     {
       "id": "espn_401915283",
       "competition": "UEFA Champions League",
-      "status": "3'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401915282",
       "competition": "UEFA Champions League",
-      "status": "3'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "Slovan Bratislava",
@@ -32,10 +32,12 @@
       "away": {
         "name": "Shakhtar Donetsk",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Alisson Santana 4'"
+      ]
     }
   ]
 }
