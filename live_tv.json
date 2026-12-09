@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T00:27:30.666540+03:00",
+  "updated_at": "2026-12-10T00:31:02.310596+03:00",
   "matches": [
     {
       "id": "espn_401915367",
       "competition": "UEFA Champions League",
-      "status": "66'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -30,7 +30,7 @@
     {
       "id": "espn_401915368",
       "competition": "UEFA Champions League",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -52,7 +52,7 @@
     {
       "id": "espn_401915281",
       "competition": "UEFA Champions League",
-      "status": "69'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "LASK Linz",
@@ -74,7 +74,7 @@
     {
       "id": "espn_401915370",
       "competition": "UEFA Champions League",
-      "status": "69'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Lens",
@@ -89,14 +89,15 @@
       "scorersHome": [
         "Florian Thauvin 20'",
         "Franjo Ivanovic 34'",
-        "Andrija Bulatovic 61'"
+        "Andrija Bulatovic 61'",
+        "Florian Thauvin 68'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401915369",
       "competition": "UEFA Champions League",
-      "status": "68'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -116,7 +117,7 @@
     {
       "id": "espn_401915366",
       "competition": "UEFA Champions League",
-      "status": "67'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "PSV Eindhoven",
@@ -136,7 +137,7 @@
     {
       "id": "espn_401915365",
       "competition": "UEFA Champions League",
-      "status": "71'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
