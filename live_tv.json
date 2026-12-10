@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T23:21:26.236728+03:00",
+  "updated_at": "2026-12-10T23:24:25.130210+03:00",
   "matches": [
     {
       "id": "espn_401915493",
       "competition": "UEFA Europa League",
-      "status": "19'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401915488",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401915491",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "23'",
       "statusType": "live",
       "home": {
         "name": "Benfica",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401915486",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Lech Poznan",
@@ -105,7 +105,7 @@
     {
       "id": "espn_401915510",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Levski Sofia",
@@ -115,17 +115,19 @@
       "away": {
         "name": "Lillestrom",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Serginho 7'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Thomas Lehne Olsen 21'"
+      ]
     },
     {
       "id": "espn_401915485",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "23'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -135,15 +137,17 @@
       "away": {
         "name": "Union St.-Gilloise",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Guilherme Smith 22'"
+      ]
     },
     {
       "id": "espn_401915489",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "RB Salzburg",
@@ -161,7 +165,7 @@
     {
       "id": "espn_401915490",
       "competition": "UEFA Europa League",
-      "status": "21'",
+      "status": "23'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -179,7 +183,7 @@
     {
       "id": "espn_401915795",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "AGF",
@@ -197,7 +201,7 @@
     {
       "id": "espn_401915732",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -217,7 +221,7 @@
     {
       "id": "espn_401915629",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Egnatia",
@@ -235,25 +239,27 @@
     {
       "id": "espn_401915794",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "FC Thun",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "KAA Gent",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Nils Reichmuth 21'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401915792",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Hajduk Split",
@@ -271,7 +277,7 @@
     {
       "id": "espn_401915793",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Heart of Midlothian",
@@ -289,7 +295,7 @@
     {
       "id": "espn_401915628",
       "competition": "UEFA Conference League",
-      "status": "19'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "Mjällby AIF",
@@ -299,15 +305,17 @@
       "away": {
         "name": "Pafos",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Anderson Silva 21'"
+      ]
     },
     {
       "id": "espn_401915630",
       "competition": "UEFA Conference League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Sint-Truidense",
