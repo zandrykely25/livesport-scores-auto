@@ -1848,6 +1848,38 @@
         "g_ONUACHU_1_0": "2026-12-10T21:21:23.980215+03:00",
         "ht_time": "2026-12-10T21:36:36.766764+03:00"
       }
+    },
+    "espn_401915486": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+      }
+    },
+    "espn_401915732": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+      }
+    },
+    "espn_401915793": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+      }
+    },
+    "espn_401880702": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+      }
     }
   }
 }
