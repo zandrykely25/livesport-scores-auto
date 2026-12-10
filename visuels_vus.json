@@ -1514,7 +1514,8 @@
         "g_TANKOVIC_1_1",
         "g_DURÁN_1_1",
         "g_TANKOVIC_2_1",
-        "g_DURÁN_2_1"
+        "g_DURÁN_2_1",
+        "g_EWANDRO_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
@@ -1608,7 +1609,9 @@
     "espn_401915733": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_RASTODER_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
         "g_RASTODER_0_1": "2026-12-10T21:21:23.980215+03:00"
@@ -1625,7 +1628,9 @@
     "espn_401915796": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ONUACHU_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
         "g_ONUACHU_1_0": "2026-12-10T21:21:23.980215+03:00"
