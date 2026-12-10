@@ -1867,7 +1867,7 @@
     },
     "espn_401915732": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_OSMAN_1_0"
       ],
@@ -1879,7 +1879,7 @@
     },
     "espn_401915793": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
@@ -1888,7 +1888,7 @@
     },
     "espn_401880702": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
@@ -1963,7 +1963,7 @@
     },
     "espn_401915510": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SERGINHO_1_0",
         "g_SERGINHO_1_1",
@@ -1979,7 +1979,7 @@
     },
     "espn_401915485": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SMITH_0_1",
         "g_SMITH_1_1",
@@ -2019,7 +2019,7 @@
     },
     "espn_401915795": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
@@ -2040,7 +2040,7 @@
     },
     "espn_401915794": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_REICHMUTH_1_0",
         "g_REICHMUTH_2_0",
@@ -2090,7 +2090,7 @@
     },
     "espn_401915630": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
