@@ -1995,7 +1995,7 @@
     },
     "espn_401915489": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VERATSCHNIG_1_0"
       ],
@@ -2007,7 +2007,7 @@
     },
     "espn_401915490": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_AGUIRRE_0_1"
       ],
@@ -2028,7 +2028,7 @@
     },
     "espn_401915629": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ADJESSA_1_0"
       ],
@@ -2063,10 +2063,11 @@
     },
     "espn_401915792": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHRISTENSEN_0_1",
-        "g_CHRISTENSEN_0_2"
+        "g_CHRISTENSEN_0_2",
+        "g_ADEL_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
@@ -2078,7 +2079,7 @@
     },
     "espn_401915628": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SILVA_0_1"
       ],
