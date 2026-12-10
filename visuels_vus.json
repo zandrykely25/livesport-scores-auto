@@ -2331,7 +2331,7 @@
     },
     "espn_401936513": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VARGAS_1_0",
         "g_VARGAS_2_0",
@@ -2364,10 +2364,14 @@
     },
     "espn_401938818": {
       "lineup": true,
-      "ht": false,
-      "goals": [],
+      "ht": true,
+      "goals": [
+        "g_CASAS_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-11T00:06:27.342324+03:00"
+        "kickoff_time": "2026-12-11T00:06:27.342324+03:00",
+        "g_CASAS_1_0": "2026-12-11T00:57:41.534514+03:00",
+        "ht_time": "2026-12-11T00:57:41.534514+03:00"
       }
     }
   }
