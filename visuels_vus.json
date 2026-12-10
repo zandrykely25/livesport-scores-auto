@@ -1981,15 +1981,20 @@
     "espn_401915629": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ADJESSA_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_ADJESSA_1_0": "2026-12-10T23:27:23.235755+03:00"
       }
     },
     "espn_401915794": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_REICHMUTH_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
         "g_REICHMUTH_1_0": "2026-12-10T23:24:27.214416+03:00"
