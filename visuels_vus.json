@@ -1415,9 +1415,12 @@
     "espn_401915487": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_VERBIC_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T20:45:50.290279+03:00"
+        "kickoff_time": "2026-12-10T20:45:50.290279+03:00",
+        "g_VERBIC_1_0": "2026-12-10T21:12:29.893120+03:00"
       }
     },
     "espn_401915511": {
@@ -1485,7 +1488,8 @@
       "ht": false,
       "goals": [
         "g_TANKOVIC_1_0",
-        "g_TANKOVIC_1_1"
+        "g_TANKOVIC_1_1",
+        "g_DURÁN_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
