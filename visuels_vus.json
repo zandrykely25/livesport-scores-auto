@@ -1528,7 +1528,9 @@
     "espn_401915735": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GODOY_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
         "g_GODOY_0_1": "2026-12-10T21:03:25.022738+03:00"
@@ -1537,16 +1539,20 @@
     "espn_401915798": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ETIM_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T20:51:25.351875+03:00"
+        "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
+        "g_ETIM_0_1": "2026-12-10T21:06:28.229709+03:00"
       }
     },
     "espn_401915734": {
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_ÉDERSON_0_0"
+        "g_ÉDERSON_0_0",
+        "g_ÉDERSON_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
