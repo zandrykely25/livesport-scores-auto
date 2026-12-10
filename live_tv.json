@@ -1,40 +1,15 @@
 {
-  "updated_at": "2026-12-11T00:57:26.121216+03:00",
+  "updated_at": "2026-12-11T01:03:22.610582+03:00",
   "matches": [
-    {
-      "id": "espn_401915488",
-      "competition": "UEFA Europa League",
-      "status": "90'+9'",
-      "statusType": "live",
-      "home": {
-        "name": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Viktoria Plzen",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Junior Kroupi 7'",
-        "Amine Adli 40'"
-      ],
-      "scorersAway": [
-        "Christophe Kabongo 17'",
-        "Filip Prebsl 46'",
-        "Tobiás Paliscák 66'"
-      ]
-    },
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "85'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Besiktas",
@@ -43,7 +18,8 @@
       },
       "scorersHome": [
         "Afonso Moreira 18'",
-        "Christian Kofane 55'"
+        "Christian Kofane 55'",
+        "Jarell Quansah 86'"
       ],
       "scorersAway": []
     }
