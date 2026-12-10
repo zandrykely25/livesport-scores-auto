@@ -2348,10 +2348,11 @@
     },
     "espn_401936533": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_DÍAZ_1_0",
-        "g_DÍAZ_2_0"
+        "g_DÍAZ_2_0",
+        "g_MADRID_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T00:03:42.645231+03:00",
