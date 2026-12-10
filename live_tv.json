@@ -1,32 +1,10 @@
 {
-  "updated_at": "2026-12-11T00:54:24.668349+03:00",
+  "updated_at": "2026-12-11T00:57:26.121216+03:00",
   "matches": [
-    {
-      "id": "espn_401915493",
-      "competition": "UEFA Europa League",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "AC Milan",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "score": 3
-      },
-      "away": {
-        "name": "Sunderland",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Gonçalo Ramos 12'",
-        "Ardon Jashari 34'",
-        "Francesco Camarda 38'"
-      ],
-      "scorersAway": []
-    },
     {
       "id": "espn_401915488",
       "competition": "UEFA Europa League",
-      "status": "90'+6'",
+      "status": "90'+9'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -51,7 +29,7 @@
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "82'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
