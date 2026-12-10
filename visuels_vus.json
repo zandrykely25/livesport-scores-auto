@@ -1343,11 +1343,14 @@
       }
     },
     "espn_401915737": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BAIARAM_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T18:31:39.278942+03:00"
+        "kickoff_time": "2026-12-10T18:31:39.278942+03:00",
+        "g_BAIARAM_0_1": "2026-12-10T18:39:38.437422+03:00"
       }
     }
   }
