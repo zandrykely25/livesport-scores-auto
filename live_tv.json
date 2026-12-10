@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:54:24.314110+03:00",
+  "updated_at": "2026-12-10T23:57:21.891347+03:00",
   "matches": [
     {
       "id": "espn_401915493",
@@ -49,7 +49,7 @@
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
