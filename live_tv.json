@@ -1,27 +1,4 @@
 {
-  "updated_at": "2026-12-10T20:18:29.186184+03:00",
-  "matches": [
-    {
-      "id": "espn_401915737",
-      "competition": "UEFA Conference League",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Kairat Almaty",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Universitatea Craiova",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-        "score": 3
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Stefan Baiaram 6'",
-        "Nikola Stevanovic 12'",
-        "Carlos Mora 78'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-10T20:21:23.056714+03:00",
+  "matches": []
 }
