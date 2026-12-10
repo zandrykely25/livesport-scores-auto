@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T22:36:26.986229+03:00",
+  "updated_at": "2026-12-10T22:39:22.341408+03:00",
   "matches": [
     {
       "id": "espn_401915500",
       "competition": "UEFA Europa League",
-      "status": "90'+3'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Ararat-Armenia",
@@ -27,35 +27,9 @@
       ]
     },
     {
-      "id": "espn_401915499",
-      "competition": "UEFA Europa League",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Hapoel Be'er",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Juventus",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "score": 5
-      },
-      "scorersHome": [
-        "João Victor 87'"
-      ],
-      "scorersAway": [
-        "Jeff Ekhator 1'",
-        "Nico González 7'",
-        "Randal Kolo Muani 32'",
-        "Jeff Ekhator 53'",
-        "Randal Kolo Muani 80'"
-      ]
-    },
-    {
       "id": "espn_401915496",
       "competition": "UEFA Europa League",
-      "status": "89'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Jagiellonia Bialystok",
@@ -77,56 +51,9 @@
       ]
     },
     {
-      "id": "espn_401915495",
-      "competition": "UEFA Europa League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Marseille",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Celta Vigo",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Igor Paixão (P) 74'"
-      ],
-      "scorersAway": [
-        "Hugo Álvarez 70'"
-      ]
-    },
-    {
-      "id": "espn_401915498",
-      "competition": "UEFA Europa League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Omonia Nicosia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Celtic",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Muamer Tankovic 11'",
-        "Ewandro 34'"
-      ],
-      "scorersAway": [
-        "Camilo Durán 23'",
-        "Yang Hyun-Jun 48'",
-        "Kasper Høgh (P) 89'"
-      ]
-    },
-    {
       "id": "espn_401915497",
       "competition": "UEFA Europa League",
-      "status": "90'+3'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -147,76 +74,9 @@
       ]
     },
     {
-      "id": "espn_401915800",
-      "competition": "UEFA Conference League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "F.C. København",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-        "score": 1
-      },
-      "away": {
-        "name": "FC Lugano",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Andreas Cornelius 10'"
-      ],
-      "scorersAway": [
-        "Dereck Moncada 5'"
-      ]
-    },
-    {
-      "id": "espn_401915736",
-      "competition": "UEFA Conference League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Getafe",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": 4
-      },
-      "away": {
-        "name": "Inter D'Escaldes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Ramón Terrats 54'",
-        "Ramón Terrats 60'",
-        "Enes Ünal 63'",
-        "Zaid Romero 71'"
-      ],
-      "scorersAway": [
-        "Faysal Choaib 22'"
-      ]
-    },
-    {
-      "id": "espn_401915799",
-      "competition": "UEFA Conference League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Iberia 1999",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Red Star Belgrade",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-        "score": 1
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Mohammad Abu Fani 60'"
-      ]
-    },
-    {
       "id": "espn_401915735",
       "competition": "UEFA Conference League",
-      "status": "90'+5'",
+      "status": "90'+8'",
       "statusType": "live",
       "home": {
         "name": "KuPS Kuopio",
@@ -232,99 +92,6 @@
       "scorersAway": [
         "Santiago Godoy 15'"
       ]
-    },
-    {
-      "id": "espn_401915798",
-      "competition": "UEFA Conference League",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Lincoln Red Imps",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-        "score": 0
-      },
-      "away": {
-        "name": "FC Midtjylland",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-        "score": 4
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Friday Etim 17'",
-        "Mileta Rajovic 60'",
-        "Rasmus Kristensen 80'",
-        "Stanley Iheanacho 89'"
-      ]
-    },
-    {
-      "id": "espn_401915734",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Riga FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Atalanta",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "score": 6
-      },
-      "scorersHome": [
-        "Raivis Andris Jurkovskis 88'"
-      ],
-      "scorersAway": [
-        "Éderson 14'",
-        "Jon Rowe 38'",
-        "Charles De Ketelaere 53'",
-        "Jon Rowe 64'",
-        "Lazar Samardzic 75'",
-        "Éderson (P) 90'+3'"
-      ]
-    },
-    {
-      "id": "espn_401915733",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "SC Freiburg",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Panathinaikos",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Matthias Ginter 49'",
-        "Igor Matanovic 53'"
-      ],
-      "scorersAway": [
-        "Elmin Rastoder 32'"
-      ]
-    },
-    {
-      "id": "espn_401915796",
-      "competition": "UEFA Conference League",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Trabzonspor",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Jablonec",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Paul Onuachu 34'"
-      ],
-      "scorersAway": []
     }
   ]
 }
