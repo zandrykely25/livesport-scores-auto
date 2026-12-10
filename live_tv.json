@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T19:31:05.902385+03:00",
+  "updated_at": "2026-12-10T19:33:23.884937+03:00",
   "matches": [
     {
       "id": "espn_401915737",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Kairat Almaty",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
