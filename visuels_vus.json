@@ -1284,9 +1284,12 @@
     "espn_401925392": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_IMANISHIMWE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T17:01:16.629166+03:00"
+        "kickoff_time": "2026-12-10T17:01:16.629166+03:00",
+        "g_IMANISHIMWE_1_0": "2026-12-10T17:12:27.744311+03:00"
       }
     }
   }
