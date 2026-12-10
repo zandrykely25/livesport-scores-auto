@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11T01:03:22.610582+03:00",
+  "updated_at": "2026-12-11T01:06:25.266060+03:00",
   "matches": [
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "Besiktas",
@@ -19,7 +19,8 @@
       "scorersHome": [
         "Afonso Moreira 18'",
         "Christian Kofane 55'",
-        "Jarell Quansah 86'"
+        "Jarell Quansah 86'",
+        "Jarell Quansah 90'+1'"
       ],
       "scorersAway": []
     }
