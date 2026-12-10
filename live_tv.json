@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T21:12:28.998171+03:00",
+  "updated_at": "2026-12-10T21:15:56.606174+03:00",
   "matches": [
     {
       "id": "espn_401915511",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Anderlecht",
@@ -14,17 +14,18 @@
       "away": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Adam Hlozek 22'"
+        "Adam Hlozek 22'",
+        "Fisnik Asllani 29'"
       ]
     },
     {
       "id": "espn_401915500",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Ararat-Armenia",
@@ -44,7 +45,7 @@
     {
       "id": "espn_401915494",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "AZ Alkmaar",
@@ -62,7 +63,7 @@
     {
       "id": "espn_401915499",
       "competition": "UEFA Europa League",
-      "status": "26'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Hapoel Be'er",
@@ -83,7 +84,7 @@
     {
       "id": "espn_401915496",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Jagiellonia Bialystok",
@@ -105,7 +106,7 @@
     {
       "id": "espn_401915495",
       "competition": "UEFA Europa League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Marseille",
@@ -123,7 +124,7 @@
     {
       "id": "espn_401915487",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "NK Celje",
@@ -143,7 +144,7 @@
     {
       "id": "espn_401915498",
       "competition": "UEFA Europa League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Omonia Nicosia",
@@ -165,7 +166,7 @@
     {
       "id": "espn_401915497",
       "competition": "UEFA Europa League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -185,7 +186,7 @@
     {
       "id": "espn_401915800",
       "competition": "UEFA Conference League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "F.C. København",
@@ -207,7 +208,7 @@
     {
       "id": "espn_401915736",
       "competition": "UEFA Conference League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -227,7 +228,7 @@
     {
       "id": "espn_401915799",
       "competition": "UEFA Conference League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Iberia 1999",
@@ -245,7 +246,7 @@
     {
       "id": "espn_401915735",
       "competition": "UEFA Conference League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "KuPS Kuopio",
@@ -265,7 +266,7 @@
     {
       "id": "espn_401915798",
       "competition": "UEFA Conference League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Lincoln Red Imps",
@@ -285,7 +286,7 @@
     {
       "id": "espn_401915734",
       "competition": "UEFA Conference League",
-      "status": "26'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Riga FC",
@@ -305,7 +306,7 @@
     {
       "id": "espn_401915733",
       "competition": "UEFA Conference League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
@@ -323,7 +324,7 @@
     {
       "id": "espn_401915797",
       "competition": "UEFA Conference League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "SK Brann",
@@ -341,7 +342,7 @@
     {
       "id": "espn_401915796",
       "competition": "UEFA Conference League",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Trabzonspor",
