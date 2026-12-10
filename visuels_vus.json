@@ -1574,7 +1574,7 @@
     },
     "espn_401915736": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHOAIB_0_1"
       ],
@@ -1586,7 +1586,7 @@
     },
     "espn_401915799": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
@@ -1607,7 +1607,7 @@
     },
     "espn_401915798": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ETIM_0_1"
       ],
@@ -1658,7 +1658,7 @@
     },
     "espn_401915796": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ONUACHU_1_0"
       ],
