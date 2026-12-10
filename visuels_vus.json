@@ -1852,7 +1852,9 @@
     "espn_401915486": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_AGNERO_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
         "g_AGNERO_1_0": "2026-12-10T23:09:24.622222+03:00"
@@ -1861,7 +1863,9 @@
     "espn_401915732": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_OSMAN_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
         "g_OSMAN_1_0": "2026-12-10T23:09:24.622222+03:00"
@@ -1916,7 +1920,9 @@
     "espn_401915510": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_SERGINHO_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
         "g_SERGINHO_1_0": "2026-12-10T23:09:24.622222+03:00"
