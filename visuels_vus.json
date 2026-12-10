@@ -1987,17 +1987,23 @@
     "espn_401915489": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_VERATSCHNIG_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_VERATSCHNIG_1_0": "2026-12-10T23:45:47.583534+03:00"
       }
     },
     "espn_401915490": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_AGUIRRE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_AGUIRRE_0_1": "2026-12-10T23:45:47.583534+03:00"
       }
     },
     "espn_401915795": {
@@ -2027,7 +2033,8 @@
         "g_REICHMUTH_2_0",
         "g_REICHMUTH_2_1",
         "g_REICHMUTH_2_2",
-        "g_CISSE_2_2"
+        "g_CISSE_2_2",
+        "g_ARAÚJO_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
