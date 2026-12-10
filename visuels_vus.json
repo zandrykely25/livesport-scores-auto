@@ -1420,7 +1420,7 @@
     },
     "espn_401915487": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VERBIC_1_0"
       ],
@@ -1494,13 +1494,14 @@
     },
     "espn_401915496": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LARSEN_0_1",
         "g_LARSEN_1_1",
         "g_SOW_1_1",
         "g_LARSEN_2_1",
-        "g_SOW_2_1"
+        "g_SOW_2_1",
+        "g_SZMYT_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
@@ -1509,12 +1510,13 @@
         "g_SOW_1_1": "2026-12-10T21:09:25.320490+03:00",
         "g_LARSEN_2_1": "2026-12-10T21:36:36.766764+03:00",
         "g_SOW_2_1": "2026-12-10T21:36:36.766764+03:00",
-        "g_SZMYT_2_1": "2026-12-10T21:36:36.766764+03:00"
+        "g_SZMYT_2_1": "2026-12-10T21:36:36.766764+03:00",
+        "ht_time": "2026-12-10T21:39:26.264219+03:00"
       }
     },
     "espn_401915495": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
@@ -1523,7 +1525,7 @@
     },
     "espn_401915498": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_TANKOVIC_1_0",
         "g_TANKOVIC_1_1",
@@ -1545,7 +1547,7 @@
     },
     "espn_401915497": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_RODRÍGUEZ_0_1"
       ],
@@ -1557,7 +1559,7 @@
     },
     "espn_401915800": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MONCADA_1_1",
         "g_CORNELIUS_1_1"
@@ -1593,7 +1595,7 @@
     },
     "espn_401915735": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GODOY_0_1"
       ],
@@ -1617,7 +1619,7 @@
     },
     "espn_401915734": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ÉDERSON_0_0",
         "g_ÉDERSON_0_1",
@@ -1635,7 +1637,7 @@
     },
     "espn_401915733": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_RASTODER_0_1"
       ],
@@ -1647,7 +1649,7 @@
     },
     "espn_401915797": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
