@@ -1854,7 +1854,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
+        "g_AGNERO_1_0": "2026-12-10T23:09:24.622222+03:00"
       }
     },
     "espn_401915732": {
@@ -1862,7 +1863,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:01:10.662498+03:00"
+        "kickoff_time": "2026-12-10T23:01:10.662498+03:00",
+        "g_OSMAN_1_0": "2026-12-10T23:09:24.622222+03:00"
       }
     },
     "espn_401915793": {
@@ -1882,7 +1884,7 @@
       }
     },
     "espn_401915493": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -1892,25 +1894,32 @@
     "espn_401915488": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_KROUPI_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_KROUPI_1_0": "2026-12-10T23:09:24.622222+03:00"
       }
     },
     "espn_401915491": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_PAVLIDIS_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_PAVLIDIS_1_0": "2026-12-10T23:09:24.622222+03:00"
       }
     },
     "espn_401915510": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-10T23:03:25.435870+03:00"
+        "kickoff_time": "2026-12-10T23:03:25.435870+03:00",
+        "g_SERGINHO_1_0": "2026-12-10T23:09:24.622222+03:00"
       }
     },
     "espn_401915485": {
@@ -1946,7 +1955,7 @@
       }
     },
     "espn_401915629": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -1970,7 +1979,7 @@
       }
     },
     "espn_401915628": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
