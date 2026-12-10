@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T00:18:24.481522+03:00",
+  "updated_at": "2026-12-11T00:21:31.324656+03:00",
   "matches": [
     {
       "id": "espn_401915493",
       "competition": "UEFA Europa League",
-      "status": "56'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401915488",
       "competition": "UEFA Europa League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -50,8 +50,8 @@
     {
       "id": "espn_401915492",
       "competition": "UEFA Europa League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
@@ -70,7 +70,7 @@
     {
       "id": "espn_401915491",
       "competition": "UEFA Europa League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Benfica",
@@ -94,7 +94,7 @@
     {
       "id": "espn_401915486",
       "competition": "UEFA Europa League",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Lech Poznan",
@@ -117,7 +117,7 @@
     {
       "id": "espn_401915510",
       "competition": "UEFA Europa League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Levski Sofia",
@@ -140,7 +140,7 @@
     {
       "id": "espn_401915485",
       "competition": "UEFA Europa League",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -162,7 +162,7 @@
     {
       "id": "espn_401915489",
       "competition": "UEFA Europa League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "RB Salzburg",
@@ -182,7 +182,7 @@
     {
       "id": "espn_401915490",
       "competition": "UEFA Europa League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -202,7 +202,7 @@
     {
       "id": "espn_401915795",
       "competition": "UEFA Conference League",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "AGF",
@@ -220,7 +220,7 @@
     {
       "id": "espn_401915732",
       "competition": "UEFA Conference League",
-      "status": "59'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -241,7 +241,7 @@
     {
       "id": "espn_401915629",
       "competition": "UEFA Conference League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Egnatia",
@@ -262,7 +262,7 @@
     {
       "id": "espn_401915794",
       "competition": "UEFA Conference League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "FC Thun",
@@ -286,7 +286,7 @@
     {
       "id": "espn_401915792",
       "competition": "UEFA Conference League",
-      "status": "57'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "Hajduk Split",
@@ -307,7 +307,7 @@
     {
       "id": "espn_401915793",
       "competition": "UEFA Conference League",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Heart of Midlothian",
@@ -325,7 +325,7 @@
     {
       "id": "espn_401915628",
       "competition": "UEFA Conference League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "Mjällby AIF",
@@ -345,7 +345,7 @@
     {
       "id": "espn_401915630",
       "competition": "UEFA Conference League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Sint-Truidense",
