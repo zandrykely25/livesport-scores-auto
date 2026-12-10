@@ -1283,7 +1283,7 @@
     },
     "espn_401925392": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_IMANISHIMWE_1_0",
         "g_STOJANOVIC_1_0",
@@ -1295,11 +1295,12 @@
         "g_IMANISHIMWE_1_0": "2026-12-10T17:12:27.744311+03:00",
         "g_STOJANOVIC_1_0": "2026-12-10T17:42:30.199743+03:00",
         "g_IMANISHIMWE_2_0": "2026-12-10T17:45:46.798093+03:00",
-        "g_STOJANOVIC_2_0": "2026-12-10T17:45:46.798093+03:00"
+        "g_STOJANOVIC_2_0": "2026-12-10T17:45:46.798093+03:00",
+        "ht_time": "2026-12-10T17:51:24.093754+03:00"
       }
     },
     "espn_401900439": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
