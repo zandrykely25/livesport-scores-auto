@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-10T23:09:23.952774+03:00",
+  "updated_at": "2026-12-10T23:15:44.531843+03:00",
   "matches": [
     {
       "id": "espn_401915493",
       "competition": "UEFA Europa League",
-      "status": "7'",
+      "status": "14'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Sunderland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Gonçalo Ramos 12'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401915488",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -42,12 +44,12 @@
     {
       "id": "espn_401915491",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Benfica",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "OFI Crete",
@@ -55,14 +57,15 @@
         "score": 0
       },
       "scorersHome": [
-        "Vangelis Pavlidis 6'"
+        "Vangelis Pavlidis 6'",
+        "Claudio Echeverri 12'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401915486",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Lech Poznan",
@@ -82,7 +85,7 @@
     {
       "id": "espn_401915510",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Levski Sofia",
@@ -102,7 +105,7 @@
     {
       "id": "espn_401915485",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -120,7 +123,7 @@
     {
       "id": "espn_401915489",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "RB Salzburg",
@@ -138,7 +141,7 @@
     {
       "id": "espn_401915490",
       "competition": "UEFA Europa League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -156,7 +159,7 @@
     {
       "id": "espn_401915795",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "AGF",
@@ -174,7 +177,7 @@
     {
       "id": "espn_401915732",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -194,7 +197,7 @@
     {
       "id": "espn_401915629",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Egnatia",
@@ -212,7 +215,7 @@
     {
       "id": "espn_401915794",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "FC Thun",
@@ -230,7 +233,7 @@
     {
       "id": "espn_401915792",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Hajduk Split",
@@ -248,7 +251,7 @@
     {
       "id": "espn_401915793",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Heart of Midlothian",
@@ -266,7 +269,7 @@
     {
       "id": "espn_401915628",
       "competition": "UEFA Conference League",
-      "status": "7'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "Mjällby AIF",
@@ -284,7 +287,7 @@
     {
       "id": "espn_401915630",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Sint-Truidense",
