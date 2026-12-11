@@ -2488,11 +2488,14 @@
       }
     },
     "espn_401913225": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LUCHTMEIJER_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-11T08:54:24.689482+03:00"
+        "kickoff_time": "2026-12-11T08:54:24.689482+03:00",
+        "g_LUCHTMEIJER_0_1": "2026-12-11T09:01:12.060831+03:00"
       }
     }
   }
