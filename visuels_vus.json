@@ -2856,7 +2856,8 @@
         "g_DRUIJF_2_1",
         "g_ZULIANI_3_1",
         "g_DORS_3_1",
-        "g_DRUIJF_3_1"
+        "g_DRUIJF_3_1",
+        "g_POKU_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:01:13.483735+03:00",
@@ -2949,12 +2950,16 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_SOUMANO_0_1"
+        "g_SOUMANO_0_1",
+        "g_SOUMANO_0_2",
+        "g_HECKE_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:03:44.463287+03:00",
         "g_SOUMANO_0_1": "2026-12-11T22:48:26.057589+03:00",
-        "ht_time": "2026-12-11T22:48:26.057589+03:00"
+        "ht_time": "2026-12-11T22:48:26.057589+03:00",
+        "g_SOUMANO_0_2": "2026-12-11T23:12:26.228289+03:00",
+        "g_HECKE_0_2": "2026-12-11T23:12:26.228289+03:00"
       }
     },
     "espn_401876069": {
@@ -2990,7 +2995,8 @@
       "ht": true,
       "goals": [
         "g_KUIJPERS_1_0",
-        "g_KUIJPERS_2_0"
+        "g_KUIJPERS_2_0",
+        "g_NSINGI_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:03:44.463287+03:00",
@@ -3069,7 +3075,8 @@
         "g_REILLY_1_2",
         "g_HENDERSON_1_3",
         "g_WATT_1_3",
-        "g_REILLY_1_3"
+        "g_REILLY_1_3",
+        "g_SMYTH_1_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:30:57.148858+03:00",
