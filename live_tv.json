@@ -1,4 +1,23 @@
 {
-  "updated_at": "2026-12-11T22:27:30.516098+03:00",
-  "matches": []
+  "updated_at": "2026-12-11T22:33:22.776809+03:00",
+  "matches": [
+    {
+      "id": "espn_401884704",
+      "competition": "German Bundesliga",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Hamburg SV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Schalke 04",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    }
+  ]
 }
