@@ -2553,7 +2553,7 @@
       }
     },
     "espn_401900857": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
