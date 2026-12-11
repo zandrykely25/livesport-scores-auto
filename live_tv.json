@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T23:27:24.734137+03:00",
+  "updated_at": "2026-12-11T23:33:23.138010+03:00",
   "matches": [
     {
       "id": "espn_401876375",
       "competition": "French Ligue 1",
-      "status": "42'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "AJ Auxerre",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882773",
       "competition": "Spanish LALIGA",
-      "status": "24'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Elche",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401874775",
       "competition": "Italian Serie A",
-      "status": "40'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Udinese",
