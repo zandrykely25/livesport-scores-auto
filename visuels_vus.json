@@ -2718,9 +2718,12 @@
     "espn_401876673": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_HBOUCH_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00",
+        "g_HBOUCH_1_0": "2026-12-11T22:09:32.253253+03:00"
       }
     },
     "espn_401876672": {
@@ -2756,7 +2759,7 @@
       }
     },
     "espn_401875485": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2772,7 +2775,7 @@
       }
     },
     "espn_401875484": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2788,7 +2791,7 @@
       }
     },
     "espn_401875482": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2796,7 +2799,7 @@
       }
     },
     "espn_401876069": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2804,7 +2807,7 @@
       }
     },
     "espn_401876070": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_HURK_1_0"
@@ -2815,7 +2818,7 @@
       }
     },
     "espn_401876071": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2823,7 +2826,7 @@
       }
     },
     "espn_401876072": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
