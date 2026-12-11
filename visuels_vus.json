@@ -2698,15 +2698,17 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_HOFFMAN_0_1"
+        "g_HOFFMAN_0_1",
+        "g_HOFFMAN_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T21:33:36.847229+03:00",
-        "g_HOFFMAN_0_1": "2026-12-11T21:42:27.082621+03:00"
+        "g_HOFFMAN_0_1": "2026-12-11T21:42:27.082621+03:00",
+        "g_HOFFMAN_0_2": "2026-12-11T22:06:29.780708+03:00"
       }
     },
     "espn_401876669": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2714,7 +2716,7 @@
       }
     },
     "espn_401876673": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2722,7 +2724,7 @@
       }
     },
     "espn_401876672": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2730,7 +2732,7 @@
       }
     },
     "espn_401876668": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2738,7 +2740,7 @@
       }
     },
     "espn_401876671": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2746,7 +2748,7 @@
       }
     },
     "espn_401875487": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2762,7 +2764,7 @@
       }
     },
     "espn_401875486": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2778,7 +2780,7 @@
       }
     },
     "espn_401875483": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2804,9 +2806,12 @@
     "espn_401876070": {
       "lineup": false,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_HURK_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-11T22:03:44.463287+03:00"
+        "kickoff_time": "2026-12-11T22:03:44.463287+03:00",
+        "g_HURK_1_0": "2026-12-11T22:06:29.780708+03:00"
       }
     },
     "espn_401876071": {
