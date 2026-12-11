@@ -2702,7 +2702,8 @@
         "g_OUDEJANS_0_4",
         "g_LINTHORST_0_4",
         "g_OUDEJANS_1_4",
-        "g_LINTHORST_1_4"
+        "g_LINTHORST_1_4",
+        "g_STOLPE_1_4"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T21:06:23.319159+03:00",
@@ -2731,7 +2732,8 @@
         "g_HOFFMAN_0_4",
         "g_LUKIC_0_4",
         "g_HOFFMAN_0_5",
-        "g_LUKIC_0_5"
+        "g_LUKIC_0_5",
+        "g_GATTERMAYER_0_5"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T21:33:36.847229+03:00",
@@ -2800,7 +2802,8 @@
         "g_GUILBERT_2_1",
         "g_RAMBAUD_2_2",
         "g_ROBINET_2_2",
-        "g_SISSOKO_2_2"
+        "g_SISSOKO_2_2",
+        "g_GUILBERT_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:01:13.483735+03:00",
@@ -2837,7 +2840,7 @@
     },
     "espn_401875487": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ZULIANI_0_1",
         "g_ZULIANI_1_1",
@@ -2859,8 +2862,10 @@
     },
     "espn_401875485": {
       "lineup": true,
-      "ht": false,
-      "goals": [],
+      "ht": true,
+      "goals": [
+        "g_MARTENS_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:03:44.463287+03:00",
         "g_MARTENS_0_0": "2026-12-11T22:45:45.230798+03:00",
@@ -2870,7 +2875,7 @@
     },
     "espn_401875486": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_QUISPEL_2_0",
         "g_LOVE_2_0",
@@ -2913,7 +2918,7 @@
     },
     "espn_401875483": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MUZUNGU_1_0",
         "g_MUZUNGU_2_0",
@@ -2929,8 +2934,10 @@
     },
     "espn_401875482": {
       "lineup": true,
-      "ht": false,
-      "goals": [],
+      "ht": true,
+      "goals": [
+        "g_SOUMANO_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:03:44.463287+03:00",
         "g_SOUMANO_0_1": "2026-12-11T22:48:26.057589+03:00",
@@ -2951,7 +2958,7 @@
     },
     "espn_401876070": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_HURK_1_0",
         "g_HURK_2_0",
@@ -2979,7 +2986,7 @@
     },
     "espn_401876072": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FERREIRA_1_0",
         "g_FERREIRA_2_0",
@@ -3019,13 +3026,19 @@
       "goals": [
         "g_ORTU_0_1",
         "g_ORTU_1_1",
-        "g_GUEDES_1_1"
+        "g_GUEDES_1_1",
+        "g_ORTU_2_1",
+        "g_GUEDES_2_1",
+        "g_FUENTE_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:30:57.148858+03:00",
         "g_ORTU_0_1": "2026-12-11T22:36:38.142229+03:00",
         "g_ORTU_1_1": "2026-12-11T22:51:23.815339+03:00",
-        "g_GUEDES_1_1": "2026-12-11T22:51:23.815339+03:00"
+        "g_GUEDES_1_1": "2026-12-11T22:51:23.815339+03:00",
+        "g_ORTU_2_1": "2026-12-11T22:54:25.182747+03:00",
+        "g_GUEDES_2_1": "2026-12-11T22:54:25.182747+03:00",
+        "g_FUENTE_2_1": "2026-12-11T22:54:25.182747+03:00"
       }
     },
     "espn_401878511": {
@@ -3040,7 +3053,7 @@
       }
     },
     "espn_401874775": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_GHEDJEMIS_0_1"
@@ -3059,7 +3072,7 @@
       }
     },
     "espn_401878924": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
