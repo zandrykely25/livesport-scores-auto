@@ -2582,9 +2582,12 @@
     "espn_401900859": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_KORTAJARENA_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-11T17:54:31.090616+03:00"
+        "kickoff_time": "2026-12-11T17:54:31.090616+03:00",
+        "g_KORTAJARENA_1_0": "2026-12-11T18:27:23.537467+03:00"
       }
     }
   }
