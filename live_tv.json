@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:36:25.219494+03:00",
+  "updated_at": "2026-12-11T23:39:32.422178+03:00",
   "matches": [
     {
       "id": "espn_401876375",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882773",
       "competition": "Spanish LALIGA",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Elche",
@@ -63,7 +63,7 @@
     {
       "id": "espn_401884704",
       "competition": "German Bundesliga",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Hamburg SV",
