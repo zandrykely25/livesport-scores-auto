@@ -2704,6 +2704,54 @@
         "kickoff_time": "2026-12-11T21:33:36.847229+03:00",
         "g_HOFFMAN_0_1": "2026-12-11T21:42:27.082621+03:00"
       }
+    },
+    "espn_401876669": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
+    },
+    "espn_401876673": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
+    },
+    "espn_401876672": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
+    },
+    "espn_401876668": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
+    },
+    "espn_401876671": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
+    },
+    "espn_401875487": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T22:01:13.483735+03:00"
+      }
     }
   }
 }
