@@ -2751,7 +2751,7 @@
     },
     "espn_401876669": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:01:13.483735+03:00",
@@ -2760,7 +2760,7 @@
     },
     "espn_401876673": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_HBOUCH_1_0",
         "g_HBOUCH_2_0",
@@ -2791,7 +2791,7 @@
     },
     "espn_401876668": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_RAMBAUD_0_1",
         "g_RAMBAUD_1_1",
@@ -2824,7 +2824,7 @@
     },
     "espn_401876671": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BIANDA_1_0",
         "g_BIANDA_2_0",
@@ -2896,7 +2896,7 @@
     },
     "espn_401875484": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WRUSCH_1_0",
         "g_WRUSCH_2_0",
@@ -2946,7 +2946,7 @@
     },
     "espn_401876069": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VEEN_0_1"
       ],
@@ -2974,7 +2974,7 @@
     },
     "espn_401876071": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KUIJPERS_1_0"
       ],
@@ -3045,11 +3045,15 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_HENDERSON_0_1"
+        "g_HENDERSON_0_1",
+        "g_HENDERSON_0_2",
+        "g_WATT_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T22:30:57.148858+03:00",
-        "g_HENDERSON_0_1": "2026-12-11T22:36:38.142229+03:00"
+        "g_HENDERSON_0_1": "2026-12-11T22:36:38.142229+03:00",
+        "g_HENDERSON_0_2": "2026-12-11T22:57:22.815165+03:00",
+        "g_WATT_0_2": "2026-12-11T22:57:22.815165+03:00"
       }
     },
     "espn_401874775": {
