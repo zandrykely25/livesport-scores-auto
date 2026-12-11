@@ -3490,7 +3490,7 @@
       }
     },
     "espn_401938064": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_TERRAZAS_1_0"
@@ -3501,11 +3501,14 @@
       }
     },
     "espn_401938065": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_RIBERTT_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T01:33:24.193683+03:00"
+        "kickoff_time": "2026-12-12T01:33:24.193683+03:00",
+        "g_RIBERTT_1_0": "2026-12-12T01:36:26.102389+03:00"
       }
     }
   }
