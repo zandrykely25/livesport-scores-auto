@@ -2491,11 +2491,15 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_LUCHTMEIJER_0_1"
+        "g_LUCHTMEIJER_0_1",
+        "g_LUCHTMEIJER_0_2",
+        "g_WEBBER_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-11T08:54:24.689482+03:00",
-        "g_LUCHTMEIJER_0_1": "2026-12-11T09:01:12.060831+03:00"
+        "g_LUCHTMEIJER_0_1": "2026-12-11T09:01:12.060831+03:00",
+        "g_LUCHTMEIJER_0_2": "2026-12-11T09:03:24.686697+03:00",
+        "g_WEBBER_0_2": "2026-12-11T09:03:24.686697+03:00"
       }
     }
   }
