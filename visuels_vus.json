@@ -2613,6 +2613,30 @@
         "kickoff_time": "2026-12-11T20:01:33.382422+03:00",
         "g_SÖYÜNCÜ_0_1": "2026-12-11T20:21:23.044671+03:00"
       }
+    },
+    "espn_401900860": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T20:31:19.987208+03:00"
+      }
+    },
+    "espn_401885024": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T20:31:19.987208+03:00"
+      }
+    },
+    "espn_401885025": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-11T20:31:19.987208+03:00"
+      }
     }
   }
 }
