@@ -3449,7 +3449,7 @@
     },
     "espn_401921357": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ORDÓÑEZ_0_1",
         "g_ORDÓÑEZ_1_1",
