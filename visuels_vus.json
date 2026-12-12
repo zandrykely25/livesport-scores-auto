@@ -3130,7 +3130,8 @@
       "goals": [
         "g_MOORE_1_0",
         "g_MOORE_2_0",
-        "g_MOORE_3_0"
+        "g_MOORE_3_0",
+        "g_MALA_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
@@ -3155,7 +3156,8 @@
         "g_MAJARÍN_0_0",
         "g_MAJARÍN_1_0",
         "g_LLOMPART_1_0",
-        "g_MAJARÍN_1_1"
+        "g_MAJARÍN_1_1",
+        "g_LLOMPART_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
@@ -3169,20 +3171,25 @@
     "espn_401884708": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_FÜHRICH_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T17:33:21.207326+03:00"
+        "kickoff_time": "2026-12-12T17:33:21.207326+03:00",
+        "g_FÜHRICH_1_0": "2026-12-12T18:09:20.355709+03:00"
       }
     },
     "espn_401878744": {
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_FERNANDEZ-PARDO_0_1"
+        "g_FERNANDEZ-PARDO_0_1",
+        "g_FERNANDEZ-PARDO_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
-        "g_FERNANDEZ-PARDO_0_1": "2026-12-12T18:03:24.401390+03:00"
+        "g_FERNANDEZ-PARDO_0_1": "2026-12-12T18:03:24.401390+03:00",
+        "g_FERNANDEZ-PARDO_0_2": "2026-12-12T18:09:20.355709+03:00"
       }
     },
     "espn_401878743": {
@@ -3301,7 +3308,7 @@
       }
     },
     "espn_401878312": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3309,7 +3316,7 @@
       }
     },
     "espn_401878923": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
