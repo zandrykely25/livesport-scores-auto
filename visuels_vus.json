@@ -3356,7 +3356,8 @@
         "g_NIANG_2_0",
         "g_CLAES_2_0",
         "g_NIANG_2_1",
-        "g_CLAES_2_1"
+        "g_CLAES_2_1",
+        "g_DRAMMEH_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T22:48:25.244998+03:00",
@@ -3377,7 +3378,7 @@
       }
     },
     "espn_401883301": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3385,7 +3386,7 @@
       }
     },
     "espn_401882775": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3393,7 +3394,7 @@
       }
     },
     "espn_401875515": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_SLITI_0_1"
