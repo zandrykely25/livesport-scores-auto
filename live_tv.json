@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:30:59.418185+03:00",
+  "updated_at": "2026-12-12T19:33:22.890917+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "69'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "73'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
