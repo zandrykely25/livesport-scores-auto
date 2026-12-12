@@ -3109,13 +3109,19 @@
       "goals": [
         "g_BAH_1_0",
         "g_BAH_2_0",
-        "g_SILVA_2_0"
+        "g_SILVA_2_0",
+        "g_BAH_3_0",
+        "g_SILVA_3_0",
+        "g_NMECHA_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
         "g_BAH_1_0": "2026-12-12T17:48:22.262504+03:00",
         "g_BAH_2_0": "2026-12-12T17:57:40.846967+03:00",
-        "g_SILVA_2_0": "2026-12-12T17:57:40.846967+03:00"
+        "g_SILVA_2_0": "2026-12-12T17:57:40.846967+03:00",
+        "g_BAH_3_0": "2026-12-12T18:06:37.893391+03:00",
+        "g_SILVA_3_0": "2026-12-12T18:06:37.893391+03:00",
+        "g_NMECHA_3_0": "2026-12-12T18:06:37.893391+03:00"
       }
     },
     "espn_401884703": {
@@ -3123,12 +3129,15 @@
       "ht": false,
       "goals": [
         "g_MOORE_1_0",
-        "g_MOORE_2_0"
+        "g_MOORE_2_0",
+        "g_MOORE_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
         "g_MOORE_1_0": "2026-12-12T17:36:28.844516+03:00",
-        "g_MOORE_2_0": "2026-12-12T18:03:24.401390+03:00"
+        "g_MOORE_2_0": "2026-12-12T18:03:24.401390+03:00",
+        "g_MOORE_3_0": "2026-12-12T18:06:37.893391+03:00",
+        "g_MALA_3_0": "2026-12-12T18:06:37.893391+03:00"
       }
     },
     "espn_401884701": {
@@ -3145,13 +3154,16 @@
       "goals": [
         "g_MAJARÍN_0_0",
         "g_MAJARÍN_1_0",
-        "g_LLOMPART_1_0"
+        "g_LLOMPART_1_0",
+        "g_MAJARÍN_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
         "g_MAJARÍN_0_0": "2026-12-12T17:36:28.844516+03:00",
         "g_MAJARÍN_1_0": "2026-12-12T17:39:26.628600+03:00",
-        "g_LLOMPART_1_0": "2026-12-12T18:03:24.401390+03:00"
+        "g_LLOMPART_1_0": "2026-12-12T18:03:24.401390+03:00",
+        "g_MAJARÍN_1_1": "2026-12-12T18:06:37.893391+03:00",
+        "g_LLOMPART_1_1": "2026-12-12T18:06:37.893391+03:00"
       }
     },
     "espn_401884708": {
@@ -3163,7 +3175,7 @@
       }
     },
     "espn_401878744": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_FERNANDEZ-PARDO_0_1"
@@ -3174,7 +3186,7 @@
       }
     },
     "espn_401878743": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3182,7 +3194,7 @@
       }
     },
     "espn_401880100": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3190,7 +3202,7 @@
       }
     },
     "espn_401880097": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3198,7 +3210,7 @@
       }
     },
     "espn_401880095": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3206,7 +3218,7 @@
       }
     },
     "espn_401880092": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3214,7 +3226,7 @@
       }
     },
     "espn_401880090": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3222,7 +3234,7 @@
       }
     },
     "espn_401880089": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3230,7 +3242,7 @@
       }
     },
     "espn_401878310": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3238,7 +3250,7 @@
       }
     },
     "espn_401896804": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3246,7 +3258,7 @@
       }
     },
     "espn_401880704": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3254,7 +3266,7 @@
       }
     },
     "espn_401880703": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3262,15 +3274,18 @@
       }
     },
     "espn_401879206": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ANTHONY_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T18:03:24.401390+03:00"
+        "kickoff_time": "2026-12-12T18:03:24.401390+03:00",
+        "g_ANTHONY_0_1": "2026-12-12T18:06:37.893391+03:00"
       }
     },
     "espn_401880098": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3278,7 +3293,7 @@
       }
     },
     "espn_401878313": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3302,7 +3317,7 @@
       }
     },
     "espn_401880706": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
