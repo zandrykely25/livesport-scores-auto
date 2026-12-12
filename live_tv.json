@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:12:23.449421+03:00",
+  "updated_at": "2026-12-12T19:15:46.425507+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "51'",
+      "status": "54'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "82'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -111,7 +111,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -136,19 +136,21 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "SV Elversberg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
         "score": 4
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Deniz Zeitler 81'"
+      ],
       "scorersAway": [
         "Lukas Petkov 43'",
         "Francis-Ikechukwu Onyeka 45'+1'",
@@ -159,7 +161,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
