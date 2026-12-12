@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T00:12:24.036767+03:00",
+  "updated_at": "2026-12-13T00:15:43.465406+03:00",
   "matches": [
     {
       "id": "espn_401876376",
       "competition": "French Ligue 1",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Angers",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401876374",
       "competition": "French Ligue 1",
-      "status": "70'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Brest",
@@ -42,12 +42,12 @@
     {
       "id": "espn_401876373",
       "competition": "French Ligue 1",
-      "status": "68'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Le Havre AC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Le Mans",
@@ -55,14 +55,15 @@
         "score": 0
       },
       "scorersHome": [
-        "Josh Maja 18'"
+        "Josh Maja 18'",
+        "Ismail Bouneb 70'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401876371",
       "competition": "French Ligue 1",
-      "status": "70'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -85,7 +86,7 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "51'",
+      "status": "54'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -105,19 +106,21 @@
     {
       "id": "espn_401874821",
       "competition": "Italian Serie A",
-      "status": "68'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Como",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Bologna",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Jacobo Ramón 70'"
+      ],
       "scorersAway": [
         "Lewis Ferguson 31'"
       ]
