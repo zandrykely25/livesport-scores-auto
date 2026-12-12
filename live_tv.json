@@ -1,31 +1,4 @@
 {
-  "updated_at": "2026-12-12T22:33:20.886137+03:00",
-  "matches": [
-    {
-      "id": "espn_401878742",
-      "competition": "English Premier League",
-      "status": "90'+10'",
-      "statusType": "live",
-      "home": {
-        "name": "Manchester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 3
-      },
-      "away": {
-        "name": "Chelsea",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Erling Haaland 52'",
-        "Iliman Ndiaye 62'",
-        "Levi Colwill (CSC) 84'"
-      ],
-      "scorersAway": [
-        "Levi Colwill 20'",
-        "Morgan Rogers 74'",
-        "Cole Palmer 78'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-12T22:39:19.987378+03:00",
+  "matches": []
 }
