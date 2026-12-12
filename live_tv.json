@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T20:45:46.539027+03:00",
+  "updated_at": "2026-12-12T20:48:23.324628+03:00",
   "matches": [
     {
       "id": "espn_401878742",
       "competition": "English Premier League",
-      "status": "15'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "69'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -43,7 +43,7 @@
     {
       "id": "espn_401882770",
       "competition": "Spanish LALIGA",
-      "status": "13'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Málaga",
@@ -61,7 +61,7 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -71,18 +71,17 @@
       "away": {
         "name": "Sassuolo",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-        "score": 2
+        "score": 1
       },
       "scorersHome": [],
       "scorersAway": [
-        "Kristian Thorstvedt 34'",
-        "Armand Laurienté 44'"
+        "Kristian Thorstvedt 34'"
       ]
     },
     {
       "id": "espn_401884705",
       "competition": "German Bundesliga",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Borussia Mönchengladbach",
