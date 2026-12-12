@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:54:24.956206+03:00",
+  "updated_at": "2026-12-12T19:03:29.465827+03:00",
   "matches": [
     {
       "id": "espn_401879206",
@@ -25,8 +25,8 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Ipswich Town",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -65,8 +65,8 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "39'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Villarreal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "64'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -95,7 +95,7 @@
       "away": {
         "name": "FC Augsburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Juma Bah (CSC) 17'",
@@ -104,18 +104,19 @@
         "Serhou Guirassy 41'"
       ],
       "scorersAway": [
-        "Anton Kade 46'"
+        "Anton Kade 46'",
+        "Fabian Rieder 69'"
       ]
     },
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "65'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "RB Leipzig",
@@ -125,7 +126,8 @@
       "scorersHome": [
         "Mikey Moore 5'",
         "Mikey Moore 32'",
-        "Said El Mala (P) 36'"
+        "Said El Mala (P) 36'",
+        "Ragnar Ache 72'"
       ],
       "scorersAway": [
         "Christoph Baumgartner 45'"
@@ -134,7 +136,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "61'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -157,12 +159,12 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "64'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "1. FC Union Berlin",
@@ -170,7 +172,8 @@
         "score": 0
       },
       "scorersHome": [
-        "Chris Führich 37'"
+        "Chris Führich 37'",
+        "Bilal El Khannouss 65'"
       ],
       "scorersAway": []
     }
