@@ -2882,13 +2882,17 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_CELINA_1_0"
+        "g_CELINA_1_0",
+        "g_CELINA_1_1",
+        "g_DIAKITE_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T17:27:22.268540+03:00",
         "g_HAMDANI_0_0": "2026-12-12T17:48:22.262504+03:00",
         "ht_time": "2026-12-12T18:15:54.900775+03:00",
-        "g_CELINA_1_0": "2026-12-12T18:57:39.141638+03:00"
+        "g_CELINA_1_0": "2026-12-12T18:57:39.141638+03:00",
+        "g_CELINA_1_1": "2026-12-12T19:21:24.653922+03:00",
+        "g_DIAKITE_1_1": "2026-12-12T19:21:24.653922+03:00"
       }
     },
     "espn_401884709": {
@@ -3268,7 +3272,8 @@
       "ht": true,
       "goals": [
         "g_KONADU_0_1",
-        "g_KONADU_1_1"
+        "g_KONADU_1_1",
+        "g_PHILIPS_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:03:24.401390+03:00",
@@ -3286,7 +3291,8 @@
         "g_PHILLIPS_2_0",
         "g_SWAN_2_0",
         "g_PHILLIPS_2_1",
-        "g_SWAN_2_1"
+        "g_SWAN_2_1",
+        "g_STOCKLEY_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:03:24.401390+03:00",
@@ -3332,7 +3338,8 @@
       "ht": false,
       "goals": [
         "g_DOMINGUEZ_0_1",
-        "g_DOMINGUEZ_1_1"
+        "g_DOMINGUEZ_1_1",
+        "g_PAULETA_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:30:58.265991+03:00",
@@ -3355,13 +3362,14 @@
     },
     "espn_401885373": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BRITO_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:33:23.454251+03:00",
-        "g_BRITO_1_0": "2026-12-12T19:09:20.294369+03:00"
+        "g_BRITO_1_0": "2026-12-12T19:09:20.294369+03:00",
+        "ht_time": "2026-12-12T19:21:24.653922+03:00"
       }
     },
     "espn_401875516": {
@@ -3407,7 +3415,7 @@
       }
     },
     "espn_401876370": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
