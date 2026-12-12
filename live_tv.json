@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T23:15:41.561348+03:00",
+  "updated_at": "2026-12-12T23:18:25.120229+03:00",
   "matches": [
     {
       "id": "espn_401876376",
       "competition": "French Ligue 1",
-      "status": "31'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Angers",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401876374",
       "competition": "French Ligue 1",
-      "status": "30'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Brest",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401876373",
       "competition": "French Ligue 1",
-      "status": "30'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Le Havre AC",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401876371",
       "competition": "French Ligue 1",
-      "status": "31'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -80,7 +80,7 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -98,7 +98,7 @@
     {
       "id": "espn_401874821",
       "competition": "Italian Serie A",
-      "status": "29'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Como",
@@ -108,10 +108,12 @@
       "away": {
         "name": "Bologna",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Lewis Ferguson 31'"
+      ]
     }
   ]
 }
