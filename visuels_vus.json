@@ -3500,7 +3500,7 @@
       }
     },
     "espn_401884709": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3508,15 +3508,18 @@
       }
     },
     "espn_401884703": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MOORE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T17:30:56.686178+03:00"
+        "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
+        "g_MOORE_1_0": "2026-12-12T17:36:28.844516+03:00"
       }
     },
     "espn_401884701": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3524,15 +3527,18 @@
       }
     },
     "espn_401882431": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MAJARÍN_0_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T17:30:56.686178+03:00"
+        "kickoff_time": "2026-12-12T17:30:56.686178+03:00",
+        "g_MAJARÍN_0_0": "2026-12-12T17:36:28.844516+03:00"
       }
     },
     "espn_401884708": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
