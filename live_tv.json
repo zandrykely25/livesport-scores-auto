@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:24:24.321219+03:00",
+  "updated_at": "2026-12-12T21:27:19.596767+03:00",
   "matches": [
     {
       "id": "espn_401878742",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
