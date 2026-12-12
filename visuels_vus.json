@@ -3266,7 +3266,7 @@
     },
     "espn_401876371": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SOTOCA_0_1"
       ],
@@ -3290,13 +3290,14 @@
     },
     "espn_401876376": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_OUAZZANI_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T22:48:25.244998+03:00",
-        "g_OUAZZANI_1_0": "2026-12-12T23:33:32.447603+03:00"
+        "g_OUAZZANI_1_0": "2026-12-12T23:33:32.447603+03:00",
+        "ht_time": "2026-12-12T23:39:21.074977+03:00"
       }
     },
     "espn_401876374": {
@@ -3310,7 +3311,7 @@
     },
     "espn_401876373": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MAJA_0_0",
         "g_MAJA_1_0"
@@ -3324,7 +3325,7 @@
     },
     "espn_401878921": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LOKESA_1_0"
       ],
@@ -3336,7 +3337,7 @@
     },
     "espn_401878920": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NIANG_2_0",
         "g_CLAES_2_0",
@@ -3373,7 +3374,8 @@
         "g_JOSEPH_0_2",
         "g_DUMORNAY_0_2",
         "g_JOSEPH_0_3",
-        "g_DUMORNAY_0_3"
+        "g_DUMORNAY_0_3",
+        "g_HEGERBERG_0_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T23:01:11.671641+03:00",
