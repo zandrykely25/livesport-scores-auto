@@ -3401,23 +3401,30 @@
       "ht": false,
       "goals": [
         "g_THERKELSEN_1_0",
-        "g_THERKELSEN_2_0"
+        "g_THERKELSEN_2_0",
+        "g_THERKELSEN_3_0",
+        "g_HARRES_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T15:01:14.022270+03:00",
         "g_THERKELSEN_1_0": "2026-12-12T15:18:25.360652+03:00",
-        "g_THERKELSEN_2_0": "2026-12-12T15:33:27.997972+03:00"
+        "g_THERKELSEN_2_0": "2026-12-12T15:33:27.997972+03:00",
+        "g_THERKELSEN_3_0": "2026-12-12T15:36:25.695616+03:00",
+        "g_HARRES_3_0": "2026-12-12T15:36:25.695616+03:00"
       }
     },
     "espn_401885023": {
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_STURM_1_0"
+        "g_STURM_1_0",
+        "g_STURM_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T15:01:14.022270+03:00",
-        "g_STURM_1_0": "2026-12-12T15:18:25.360652+03:00"
+        "g_STURM_1_0": "2026-12-12T15:18:25.360652+03:00",
+        "g_STURM_2_0": "2026-12-12T15:36:25.695616+03:00",
+        "g_HEUSSER_2_0": "2026-12-12T15:36:25.695616+03:00"
       }
     },
     "espn_401885029": {
@@ -3440,15 +3447,18 @@
       }
     },
     "espn_401880093": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CHAIR_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T15:31:10.087687+03:00"
+        "kickoff_time": "2026-12-12T15:31:10.087687+03:00",
+        "g_CHAIR_1_0": "2026-12-12T15:36:25.695616+03:00"
       }
     },
     "espn_401880091": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3456,15 +3466,16 @@
       }
     },
     "espn_401880705": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-12T15:31:10.087687+03:00"
+        "kickoff_time": "2026-12-12T15:31:10.087687+03:00",
+        "g_MARRIOTT_0_1": "2026-12-12T15:36:25.695616+03:00"
       }
     },
     "espn_401880062": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3472,7 +3483,7 @@
       }
     },
     "espn_401880094": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
