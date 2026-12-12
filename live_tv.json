@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T17:54:23.977472+03:00",
+  "updated_at": "2026-12-12T17:57:19.210354+03:00",
   "matches": [
     {
       "id": "espn_401882771",
       "competition": "Spanish LALIGA",
-      "status": "90'+4'",
+      "status": "90'+7'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -67,7 +67,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -87,7 +87,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -105,7 +105,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "23'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
