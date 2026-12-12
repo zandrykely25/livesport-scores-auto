@@ -3495,14 +3495,16 @@
       "goals": [
         "g_ANUAR_0_1",
         "g_ANUAR_1_1",
-        "g_SANCRIS_1_1"
+        "g_SANCRIS_1_1",
+        "g_ATIENZA_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T16:03:21.921228+03:00",
         "g_ANUAR_0_1": "2026-12-12T16:27:28.169775+03:00",
         "g_ANUAR_1_1": "2026-12-12T16:45:40.958839+03:00",
         "g_SANCRIS_1_1": "2026-12-12T16:45:40.958839+03:00",
-        "ht_time": "2026-12-12T16:54:24.624261+03:00"
+        "ht_time": "2026-12-12T16:54:24.624261+03:00",
+        "g_ATIENZA_1_1": "2026-12-12T17:09:33.920726+03:00"
       }
     },
     "espn_401874820": {
@@ -3514,7 +3516,7 @@
       }
     },
     "espn_401899496": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3522,7 +3524,7 @@
       }
     },
     "espn_401899495": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3530,7 +3532,7 @@
       }
     },
     "espn_401899493": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
