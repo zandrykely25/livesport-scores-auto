@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:39:26.290301+03:00",
+  "updated_at": "2026-12-12T23:45:41.890748+03:00",
   "matches": [
     {
       "id": "espn_401876376",
@@ -82,7 +82,7 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "35'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
