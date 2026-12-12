@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T20:27:21.824086+03:00",
+  "updated_at": "2026-12-12T20:31:14.009042+03:00",
   "matches": [
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "51'",
+      "status": "54'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -35,6 +35,24 @@
       "away": {
         "name": "Sassuolo",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401884705",
+      "competition": "German Bundesliga",
+      "status": "1'",
+      "statusType": "live",
+      "home": {
+        "name": "Borussia Mönchengladbach",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
         "score": 0
       },
       "scorersHome": [],
