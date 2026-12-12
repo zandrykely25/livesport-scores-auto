@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-12-12T21:42:24.328440+03:00",
+  "updated_at": "2026-12-12T21:45:50.724034+03:00",
   "matches": [
     {
       "id": "espn_401878742",
       "competition": "English Premier League",
-      "status": "50'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Erling Haaland 52'"
+      ],
       "scorersAway": [
         "Levi Colwill 20'"
       ]
@@ -24,7 +26,7 @@
     {
       "id": "espn_401882770",
       "competition": "Spanish LALIGA",
-      "status": "49'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Málaga",
@@ -46,7 +48,7 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -66,7 +68,7 @@
     {
       "id": "espn_401884705",
       "competition": "German Bundesliga",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Borussia Mönchengladbach",
