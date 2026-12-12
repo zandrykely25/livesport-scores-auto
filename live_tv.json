@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T16:45:54.161622+03:00",
+  "updated_at": "2026-12-12T16:48:23.455349+03:00",
   "matches": [
     {
       "id": "espn_401882771",
       "competition": "Spanish LALIGA",
-      "status": "44'",
+      "status": "45'+2'",
       "statusType": "live",
       "home": {
         "name": "Levante",
