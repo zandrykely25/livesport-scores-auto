@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T17:12:26.528708+03:00",
+  "updated_at": "2026-12-12T17:15:47.096074+03:00",
   "matches": [
     {
       "id": "espn_401882771",
       "competition": "Spanish LALIGA",
-      "status": "52'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401874820",
       "competition": "Italian Serie A",
-      "status": "13'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
