@@ -8,28 +8,6 @@
     "2026-12-12"
   ],
   "matchs": {
-    "espn_401915497": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_RODRÍGUEZ_0_1",
-        "g_RODRÍGUEZ_1_1",
-        "g_SZYMANSKI_1_1",
-        "g_RODRÍGUEZ_2_1",
-        "g_SZYMANSKI_2_1",
-        "g_LEPAUL_2_1"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-10T20:51:25.351875+03:00",
-        "g_RODRÍGUEZ_0_1": "2026-12-10T21:03:25.022738+03:00",
-        "ht_time": "2026-12-10T21:33:27.629731+03:00",
-        "g_RODRÍGUEZ_1_1": "2026-12-10T22:06:27.880928+03:00",
-        "g_SZYMANSKI_1_1": "2026-12-10T22:06:27.880928+03:00",
-        "g_RODRÍGUEZ_2_1": "2026-12-10T22:09:22.574461+03:00",
-        "g_SZYMANSKI_2_1": "2026-12-10T22:09:22.574461+03:00",
-        "g_LEPAUL_2_1": "2026-12-10T22:09:22.574461+03:00"
-      }
-    },
     "espn_401915800": {
       "lineup": true,
       "ht": true,
@@ -3308,9 +3286,12 @@
     "espn_401874982": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_THORSTVEDT_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T20:03:38.477934+03:00"
+        "kickoff_time": "2026-12-12T20:03:38.477934+03:00",
+        "g_THORSTVEDT_0_1": "2026-12-12T20:36:24.848063+03:00"
       }
     },
     "espn_401885640": {
@@ -3361,13 +3342,16 @@
     "espn_401878922": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ROUSSEAU_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T20:18:24.100969+03:00"
+        "kickoff_time": "2026-12-12T20:18:24.100969+03:00",
+        "g_ROUSSEAU_1_0": "2026-12-12T20:36:24.848063+03:00"
       }
     },
     "espn_401878742": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3375,7 +3359,7 @@
       }
     },
     "espn_401884705": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3383,11 +3367,19 @@
       }
     },
     "espn_401882288": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T20:33:23.225408+03:00"
+      }
+    },
+    "espn_401882770": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-12T20:36:24.848063+03:00"
       }
     }
   }
