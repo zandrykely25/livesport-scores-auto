@@ -3556,11 +3556,14 @@
       }
     },
     "espn_401885029": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_THORSTEINSSON_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T15:03:22.484611+03:00"
+        "kickoff_time": "2026-12-12T15:03:22.484611+03:00",
+        "g_THORSTEINSSON_1_0": "2026-12-12T15:09:27.932627+03:00"
       }
     }
   }
