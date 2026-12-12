@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:09:22.059994+03:00",
+  "updated_at": "2026-12-12T19:12:23.449421+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "50'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -111,7 +111,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -136,7 +136,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -159,7 +159,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
