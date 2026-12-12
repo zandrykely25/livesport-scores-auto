@@ -3392,7 +3392,7 @@
     },
     "espn_401899498": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T19:18:22.505878+03:00",
@@ -3443,7 +3443,7 @@
       }
     },
     "espn_401885640": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3453,9 +3453,12 @@
     "espn_401885691": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ECHEGINI_0_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T20:03:38.477934+03:00"
+        "kickoff_time": "2026-12-12T20:03:38.477934+03:00",
+        "g_ECHEGINI_0_0": "2026-12-12T20:09:26.353320+03:00"
       }
     }
   }
