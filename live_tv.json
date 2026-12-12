@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T00:27:26.262415+03:00",
+  "updated_at": "2026-12-13T00:31:00.857410+03:00",
   "matches": [
     {
       "id": "espn_401876376",
       "competition": "French Ligue 1",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "Angers",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401876374",
       "competition": "French Ligue 1",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Brest",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401876373",
       "competition": "French Ligue 1",
-      "status": "83'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Le Havre AC",
@@ -63,7 +63,7 @@
     {
       "id": "espn_401876371",
       "competition": "French Ligue 1",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -86,19 +86,21 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "66'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Racing Santander",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Isco 66'"
+      ],
       "scorersAway": [
         "Yassir Zabiri 30'"
       ]
@@ -106,7 +108,7 @@
     {
       "id": "espn_401874821",
       "competition": "Italian Serie A",
-      "status": "83'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Como",
