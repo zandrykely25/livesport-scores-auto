@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T21:03:24.117530+03:00",
+  "updated_at": "2026-12-12T21:06:29.483142+03:00",
   "matches": [
     {
       "id": "espn_401878742",
       "competition": "English Premier League",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401882770",
       "competition": "Spanish LALIGA",
-      "status": "31'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Málaga",
@@ -65,8 +65,8 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Lecce",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401884705",
       "competition": "German Bundesliga",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Borussia Mönchengladbach",
@@ -100,7 +100,9 @@
       "scorersHome": [
         "Florian Neuhaus 6'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Younes Ebnoutalib 36'"
+      ]
     }
   ]
 }
