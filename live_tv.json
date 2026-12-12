@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T18:45:46.336841+03:00",
+  "updated_at": "2026-12-12T18:48:30.063021+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,8 +25,8 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Ipswich Town",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "45'+1'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "31'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401874820",
       "competition": "Italian Serie A",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
@@ -103,7 +103,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -128,7 +128,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "56'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -152,7 +152,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "53'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -175,7 +175,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "56'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
