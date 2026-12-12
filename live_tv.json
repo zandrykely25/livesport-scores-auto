@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T21:39:20.584687+03:00",
+  "updated_at": "2026-12-12T21:42:24.328440+03:00",
   "matches": [
     {
       "id": "espn_401878742",
       "competition": "English Premier League",
-      "status": "46'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882770",
       "competition": "Spanish LALIGA",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Málaga",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -66,7 +66,7 @@
     {
       "id": "espn_401884705",
       "competition": "German Bundesliga",
-      "status": "49'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Borussia Mönchengladbach",
