@@ -3129,7 +3129,7 @@
     },
     "espn_401880100": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
@@ -3138,7 +3138,7 @@
     },
     "espn_401880097": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GRANT_1_0"
       ],
@@ -3150,7 +3150,7 @@
     },
     "espn_401880095": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
@@ -3159,7 +3159,7 @@
     },
     "espn_401880092": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_AYEW_2_0",
         "g_DÍAZ_2_0",
@@ -3177,7 +3177,7 @@
     },
     "espn_401880090": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
@@ -3186,7 +3186,7 @@
     },
     "espn_401880089": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
@@ -3195,7 +3195,7 @@
     },
     "espn_401878310": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_REILLY_0_1"
       ],
@@ -3207,7 +3207,7 @@
     },
     "espn_401896804": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_STROUGIS_1_0",
         "g_STROUGIS_2_0",
@@ -3232,12 +3232,13 @@
         "kickoff_time": "2026-12-12T18:01:18.252563+03:00",
         "g_SOWUNMI_0_1": "2026-12-12T18:39:24.408130+03:00",
         "g_SOWUNMI_1_1": "2026-12-12T18:51:23.549981+03:00",
-        "g_COLLINS_1_1": "2026-12-12T18:51:23.549981+03:00"
+        "g_COLLINS_1_1": "2026-12-12T18:51:23.549981+03:00",
+        "ht_time": "2026-12-12T18:54:25.325513+03:00"
       }
     },
     "espn_401880703": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LOW_1_0"
       ],
@@ -3275,7 +3276,7 @@
     },
     "espn_401878313": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FORBES_0_1"
       ],
@@ -3290,7 +3291,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-12T18:03:24.401390+03:00"
+        "kickoff_time": "2026-12-12T18:03:24.401390+03:00",
+        "ht_time": "2026-12-12T18:54:25.325513+03:00"
       }
     },
     "espn_401878923": {
@@ -3307,7 +3309,7 @@
     },
     "espn_401880706": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PHILLIPS_1_0"
       ],
@@ -3342,7 +3344,9 @@
     "espn_401882429": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DOMINGUEZ_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:30:58.265991+03:00",
         "g_DOMINGUEZ_0_1": "2026-12-12T18:48:24.461161+03:00"
@@ -3351,7 +3355,9 @@
     "espn_401896803": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ŽULEVIČ_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-12T18:30:58.265991+03:00",
         "g_ŽULEVIČ_1_0": "2026-12-12T18:48:24.461161+03:00"
