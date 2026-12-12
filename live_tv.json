@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T18:21:22.293864+03:00",
+  "updated_at": "2026-12-12T18:24:22.824648+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "20'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401874820",
       "competition": "Italian Serie A",
-      "status": "65'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
@@ -148,8 +148,8 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "45'+7'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "SC Paderborn 07",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
