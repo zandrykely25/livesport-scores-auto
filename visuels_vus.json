@@ -3323,7 +3323,8 @@
         "g_HUGHES_1_1",
         "g_MCKENNA_1_1",
         "g_HUGHES_2_1",
-        "g_MCKENNA_2_1"
+        "g_MCKENNA_2_1",
+        "g_BOYE-HLORKAH_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T15:18:25.360652+03:00",
@@ -3368,7 +3369,7 @@
     },
     "espn_401880705": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MARRIOTT_0_2",
         "g_LISBIE_0_2",
@@ -3421,10 +3422,11 @@
     },
     "espn_401900855": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-12T15:42:25.360058+03:00"
+        "kickoff_time": "2026-12-12T15:42:25.360058+03:00",
+        "ht_time": "2026-12-12T16:27:28.169775+03:00"
       }
     },
     "espn_401888226": {
@@ -3472,9 +3474,12 @@
     "espn_401883089": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ANUAR_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T16:03:21.921228+03:00"
+        "kickoff_time": "2026-12-12T16:03:21.921228+03:00",
+        "g_ANUAR_0_1": "2026-12-12T16:27:28.169775+03:00"
       }
     }
   }
