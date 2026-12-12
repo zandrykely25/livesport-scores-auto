@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:03:29.465827+03:00",
+  "updated_at": "2026-12-12T19:06:25.866038+03:00",
   "matches": [
     {
       "id": "espn_401879206",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "46'",
+      "status": "48'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,8 +47,8 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -111,7 +111,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -136,7 +136,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "70'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -159,7 +159,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
@@ -169,13 +169,15 @@
       "away": {
         "name": "1. FC Union Berlin",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Chris Führich 37'",
         "Bilal El Khannouss 65'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Tom Rothe 75'"
+      ]
     }
   ]
 }
