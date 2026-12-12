@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T18:24:22.824648+03:00",
+  "updated_at": "2026-12-12T18:27:21.270486+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "9'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401874820",
       "competition": "Italian Serie A",
-      "status": "69'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
