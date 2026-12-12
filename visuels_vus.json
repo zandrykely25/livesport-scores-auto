@@ -3592,11 +3592,14 @@
       }
     },
     "espn_401888221": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_HAJRADINOVIC_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-12T13:33:23.141855+03:00"
+        "kickoff_time": "2026-12-12T13:33:23.141855+03:00",
+        "g_HAJRADINOVIC_0_1": "2026-12-12T13:39:22.293344+03:00"
       }
     }
   }
