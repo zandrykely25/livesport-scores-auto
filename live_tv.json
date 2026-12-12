@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:21:20.326241+03:00",
+  "updated_at": "2026-12-12T19:24:24.115033+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "63'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "49'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
@@ -103,7 +103,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "90'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -127,34 +127,9 @@
       ]
     },
     {
-      "id": "espn_401884703",
-      "competition": "German Bundesliga",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "FC Cologne",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "score": 4
-      },
-      "away": {
-        "name": "RB Leipzig",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Mikey Moore 5'",
-        "Mikey Moore 32'",
-        "Said El Mala (P) 36'",
-        "Ragnar Ache 72'"
-      ],
-      "scorersAway": [
-        "Christoph Baumgartner 45'"
-      ]
-    },
-    {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -179,7 +154,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "90'+1'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
