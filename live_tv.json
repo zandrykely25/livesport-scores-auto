@@ -1,29 +1,31 @@
 {
-  "updated_at": "2026-12-12T23:30:59.067361+03:00",
+  "updated_at": "2026-12-12T23:33:20.582870+03:00",
   "matches": [
     {
       "id": "espn_401876376",
       "competition": "French Ligue 1",
-      "status": "45'+1'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Angers",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Strasbourg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Amine El Ouazzani 45'+1'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401876374",
       "competition": "French Ligue 1",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Brest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
@@ -40,8 +42,8 @@
     {
       "id": "espn_401876373",
       "competition": "French Ligue 1",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Le Havre AC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
@@ -60,8 +62,8 @@
     {
       "id": "espn_401876371",
       "competition": "French Ligue 1",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Nice",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
@@ -80,7 +82,7 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "27'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -98,8 +100,8 @@
     {
       "id": "espn_401874821",
       "competition": "Italian Serie A",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Como",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
