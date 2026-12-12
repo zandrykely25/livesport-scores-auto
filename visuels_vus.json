@@ -3338,7 +3338,7 @@
     },
     "espn_401880093": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHAIR_1_0",
         "g_CHAIR_2_0",
@@ -3356,7 +3356,7 @@
     },
     "espn_401880091": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GALBRAITH_1_0"
       ],
@@ -3439,7 +3439,8 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_PEDRO_0_0"
+        "g_PEDRO_0_0",
+        "g_PEDRO_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-12T16:01:09.043048+03:00",
