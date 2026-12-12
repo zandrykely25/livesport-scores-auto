@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:06:25.456592+03:00",
+  "updated_at": "2026-12-12T20:09:20.909060+03:00",
   "matches": [
     {
       "id": "espn_401876370",
@@ -23,30 +23,9 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401882767",
-      "competition": "Spanish LALIGA",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Villarreal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Rayo Vallecano",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Nicolas Pépé 18'",
-        "Pape Gueye 90'+1'"
-      ],
-      "scorersAway": []
-    },
-    {
       "id": "espn_401874982",
       "competition": "Italian Serie A",
-      "status": "6'",
+      "status": "8'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
