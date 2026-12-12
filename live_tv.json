@@ -1,27 +1,4 @@
 {
-  "updated_at": "2026-12-13T00:54:27.874251+03:00",
-  "matches": [
-    {
-      "id": "espn_401882775",
-      "competition": "Spanish LALIGA",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Real Betis",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Racing Santander",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Isco 66'"
-      ],
-      "scorersAway": [
-        "Yassir Zabiri 30'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-13T01:01:15.056111+03:00",
+  "matches": []
 }
