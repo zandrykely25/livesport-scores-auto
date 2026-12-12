@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T00:31:00.857410+03:00",
+  "updated_at": "2026-12-13T00:33:30.559979+03:00",
   "matches": [
     {
       "id": "espn_401876376",
       "competition": "French Ligue 1",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Angers",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401876374",
       "competition": "French Ligue 1",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Brest",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401876373",
       "competition": "French Ligue 1",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Le Havre AC",
@@ -63,7 +63,7 @@
     {
       "id": "espn_401876371",
       "competition": "French Ligue 1",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -86,7 +86,7 @@
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "70'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
@@ -108,7 +108,7 @@
     {
       "id": "espn_401874821",
       "competition": "Italian Serie A",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Como",
