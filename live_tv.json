@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T17:21:24.702806+03:00",
+  "updated_at": "2026-12-12T17:27:21.649079+03:00",
   "matches": [
     {
       "id": "espn_401882771",
       "competition": "Spanish LALIGA",
-      "status": "61'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -14,7 +14,7 @@
       "away": {
         "name": "Alavés",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Petar Ratkov 5'",
@@ -22,13 +22,14 @@
         "Petar Ratkov 51'"
       ],
       "scorersAway": [
-        "Toni Martínez 56'"
+        "Toni Martínez 56'",
+        "Toni Martínez (P) 64'"
       ]
     },
     {
       "id": "espn_401874820",
       "competition": "Italian Serie A",
-      "status": "21'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
