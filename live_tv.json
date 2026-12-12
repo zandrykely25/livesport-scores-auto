@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T16:48:23.455349+03:00",
+  "updated_at": "2026-12-12T16:51:19.577740+03:00",
   "matches": [
     {
       "id": "espn_401882771",
       "competition": "Spanish LALIGA",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Levante",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
