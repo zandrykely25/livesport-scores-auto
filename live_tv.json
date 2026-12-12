@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:18:23.186730+03:00",
+  "updated_at": "2026-12-12T19:21:20.326241+03:00",
   "matches": [
     {
       "id": "espn_401879206",
       "competition": "English Premier League",
-      "status": "57'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878744",
       "competition": "English Premier League",
-      "status": "61'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878743",
       "competition": "English Premier League",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401876370",
       "competition": "French Ligue 1",
-      "status": "3'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "Paris Saint-Germain",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401882767",
       "competition": "Spanish LALIGA",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Villarreal",
@@ -103,7 +103,7 @@
     {
       "id": "espn_401884709",
       "competition": "German Bundesliga",
-      "status": "88'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Borussia Dortmund",
@@ -129,7 +129,7 @@
     {
       "id": "espn_401884703",
       "competition": "German Bundesliga",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "FC Cologne",
@@ -154,7 +154,7 @@
     {
       "id": "espn_401884701",
       "competition": "German Bundesliga",
-      "status": "85'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "SC Paderborn 07",
@@ -179,7 +179,7 @@
     {
       "id": "espn_401884708",
       "competition": "German Bundesliga",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "VfB Stuttgart",
