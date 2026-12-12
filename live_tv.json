@@ -1,28 +1,10 @@
 {
-  "updated_at": "2026-12-13T00:42:24.344615+03:00",
+  "updated_at": "2026-12-13T00:51:26.411562+03:00",
   "matches": [
-    {
-      "id": "espn_401876374",
-      "competition": "French Ligue 1",
-      "status": "90'+10'",
-      "statusType": "live",
-      "home": {
-        "name": "Brest",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Troyes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": 0
-      },
-      "scorersHome": [],
-      "scorersAway": []
-    },
     {
       "id": "espn_401882775",
       "competition": "Spanish LALIGA",
-      "status": "81'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Real Betis",
