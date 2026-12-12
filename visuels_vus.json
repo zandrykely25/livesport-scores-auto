@@ -3238,7 +3238,9 @@
     "espn_401899498": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_JOHNSEN_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-12T19:18:22.505878+03:00",
         "ht_time": "2026-12-12T20:06:44.106598+03:00",
@@ -3259,7 +3261,7 @@
     },
     "espn_401885598": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHABOD_1_0",
         "g_CHABOD_1_1",
@@ -3331,7 +3333,7 @@
     },
     "espn_401885691": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ECHEGINI_0_0",
         "g_ECHEGINI_0_1"
