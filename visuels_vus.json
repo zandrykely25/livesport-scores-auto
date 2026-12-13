@@ -2647,14 +2647,19 @@
       "goals": [
         "g_BERTACCINI_1_0",
         "g_BERTACCINI_2_0",
-        "g_CVETKOVIC_2_0"
+        "g_CVETKOVIC_2_0",
+        "g_BERTACCINI_3_0",
+        "g_CVETKOVIC_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T15:33:19.082664+03:00",
         "ht_time": "2026-12-13T16:18:22.727010+03:00",
         "g_BERTACCINI_1_0": "2026-12-13T16:51:24.520492+03:00",
         "g_BERTACCINI_2_0": "2026-12-13T17:01:24.478450+03:00",
-        "g_CVETKOVIC_2_0": "2026-12-13T17:01:24.478450+03:00"
+        "g_CVETKOVIC_2_0": "2026-12-13T17:01:24.478450+03:00",
+        "g_BERTACCINI_3_0": "2026-12-13T17:06:30.316272+03:00",
+        "g_CVETKOVIC_3_0": "2026-12-13T17:06:30.316272+03:00",
+        "g_MAAMAR_3_0": "2026-12-13T17:06:30.316272+03:00"
       }
     },
     "espn_401885022": {
@@ -2686,7 +2691,10 @@
         "g_ZIVZIVADZE_2_2",
         "g_KLAIBER_2_2",
         "g_HOFMANN_2_2",
-        "g_VOGT_2_2"
+        "g_VOGT_2_2",
+        "g_ZIVZIVADZE_3_2",
+        "g_KLAIBER_3_2",
+        "g_HOFMANN_3_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T15:33:19.082664+03:00",
@@ -2700,7 +2708,11 @@
         "g_ZIVZIVADZE_2_2": "2026-12-13T17:03:31.102621+03:00",
         "g_KLAIBER_2_2": "2026-12-13T17:03:31.102621+03:00",
         "g_HOFMANN_2_2": "2026-12-13T17:03:31.102621+03:00",
-        "g_VOGT_2_2": "2026-12-13T17:03:31.102621+03:00"
+        "g_VOGT_2_2": "2026-12-13T17:03:31.102621+03:00",
+        "g_ZIVZIVADZE_3_2": "2026-12-13T17:06:30.316272+03:00",
+        "g_KLAIBER_3_2": "2026-12-13T17:06:30.316272+03:00",
+        "g_HOFMANN_3_2": "2026-12-13T17:06:30.316272+03:00",
+        "g_VOGT_3_2": "2026-12-13T17:06:30.316272+03:00"
       }
     },
     "espn_401885021": {
@@ -2913,7 +2925,7 @@
       }
     },
     "espn_401878746": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2921,7 +2933,7 @@
       }
     },
     "espn_401878745": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2929,15 +2941,18 @@
       }
     },
     "espn_401878741": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ISIDOR_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-13T17:01:24.478450+03:00"
+        "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
+        "g_ISIDOR_1_0": "2026-12-13T17:06:30.316272+03:00"
       }
     },
     "espn_401874766": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2945,7 +2960,7 @@
       }
     },
     "espn_401876372": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2953,15 +2968,18 @@
       }
     },
     "espn_401880096": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_KVISTGAARDEN_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-13T17:01:24.478450+03:00"
+        "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
+        "g_KVISTGAARDEN_0_1": "2026-12-13T17:06:30.316272+03:00"
       }
     },
     "espn_401934682": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2969,7 +2987,7 @@
       }
     },
     "espn_401934673": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3001,7 +3019,7 @@
       }
     },
     "espn_401934666": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3009,7 +3027,7 @@
       }
     },
     "espn_401934680": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3049,7 +3067,7 @@
       }
     },
     "espn_401899490": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
