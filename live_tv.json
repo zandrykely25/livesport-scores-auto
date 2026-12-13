@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T18:31:00.200412+03:00",
+  "updated_at": "2026-12-13T18:33:22.979440+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "74'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "AFC Bournemouth",
@@ -19,7 +19,8 @@
       "scorersHome": [
         "Kai Havertz (P) 9'",
         "Martin Ødegaard (P) 52'",
-        "Bruno Guimarães 56'"
+        "Bruno Guimarães 56'",
+        "Martin Ødegaard 75'"
       ],
       "scorersAway": [
         "James Hill 32'"
@@ -28,7 +29,7 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -38,18 +39,20 @@
       "away": {
         "name": "Everton",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Pascal Gross 21'",
         "Charalambos Kostoulas 61'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Tyler Dibling 72'"
+      ]
     },
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "71'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -73,7 +76,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -91,7 +94,7 @@
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "14'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -109,7 +112,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "73'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
