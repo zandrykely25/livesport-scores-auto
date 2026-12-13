@@ -3326,12 +3326,14 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_BENITO_0_0"
+        "g_BENITO_0_0",
+        "g_BENITO_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T14:01:12.690793+03:00",
         "ht_time": "2026-12-13T14:48:33.863677+03:00",
-        "g_BENITO_0_0": "2026-12-13T15:33:19.082664+03:00"
+        "g_BENITO_0_0": "2026-12-13T15:33:19.082664+03:00",
+        "g_BENITO_0_1": "2026-12-13T15:36:21.440205+03:00"
       }
     },
     "espn_401882430": {
@@ -3435,16 +3437,18 @@
       }
     },
     "espn_401885022": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_REESE_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-13T15:33:19.082664+03:00",
         "g_REESE_0_1": "2026-12-13T15:33:19.082664+03:00"
       }
     },
     "espn_401885028": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3460,7 +3464,7 @@
       }
     },
     "espn_401937008": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
