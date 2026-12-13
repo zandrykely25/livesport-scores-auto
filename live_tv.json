@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T15:21:22.289782+03:00",
+  "updated_at": "2026-12-13T15:24:23.717413+03:00",
   "matches": [
     {
       "id": "espn_401875007",
       "competition": "Italian Serie A",
-      "status": "45'+4'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Lazio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
