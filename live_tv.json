@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T19:54:22.183433+03:00",
+  "updated_at": "2026-12-13T19:57:21.258344+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401876369",
       "competition": "French Ligue 1",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "78'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -67,7 +67,7 @@
     {
       "id": "espn_401884707",
       "competition": "German Bundesliga",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "TSG Hoffenheim",
