@@ -2998,7 +2998,11 @@
         "g_BARELLA_1_1",
         "g_ADAMS_1_2",
         "g_BARELLA_1_2",
-        "g_MANDRAGORA_1_2"
+        "g_MANDRAGORA_1_2",
+        "g_ADAMS_2_2",
+        "g_BARELLA_2_2",
+        "g_MANDRAGORA_2_2",
+        "g_MARTÍNEZ_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
@@ -3008,7 +3012,11 @@
         "g_ADAMS_1_2": "2026-12-13T17:31:03.146370+03:00",
         "g_BARELLA_1_2": "2026-12-13T17:31:03.146370+03:00",
         "g_MANDRAGORA_1_2": "2026-12-13T17:31:03.146370+03:00",
-        "ht_time": "2026-12-13T17:48:31.578361+03:00"
+        "ht_time": "2026-12-13T17:48:31.578361+03:00",
+        "g_ADAMS_2_2": "2026-12-13T18:09:20.225059+03:00",
+        "g_BARELLA_2_2": "2026-12-13T18:09:20.225059+03:00",
+        "g_MANDRAGORA_2_2": "2026-12-13T18:09:20.225059+03:00",
+        "g_MARTÍNEZ_2_2": "2026-12-13T18:09:20.225059+03:00"
       }
     },
     "espn_401876372": {
@@ -3262,7 +3270,7 @@
       }
     },
     "espn_401878311": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3270,7 +3278,7 @@
       }
     },
     "espn_401878918": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3278,15 +3286,18 @@
       }
     },
     "espn_401934681": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GREENSLADE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-13T18:06:23.129790+03:00"
+        "kickoff_time": "2026-12-13T18:06:23.129790+03:00",
+        "g_GREENSLADE_0_1": "2026-12-13T18:09:20.225059+03:00"
       }
     },
     "espn_401920022": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
