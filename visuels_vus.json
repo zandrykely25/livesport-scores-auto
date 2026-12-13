@@ -3314,7 +3314,8 @@
         "g_VONIC_2_1",
         "g_CHIPYOKA_2_2",
         "g_KOUTSIAS_2_2",
-        "g_VONIC_2_2"
+        "g_VONIC_2_2",
+        "g_ROFINO_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:30:56.760389+03:00",
@@ -3356,7 +3357,7 @@
     },
     "espn_401888223": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SALAH_0_1",
         "g_SALAH_1_1",
@@ -3402,7 +3403,7 @@
     },
     "espn_401843507": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
@@ -3500,10 +3501,14 @@
     "espn_401899499": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CHEDDIRA_1_1",
+        "g_BELARDINELLI_1_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:18:26.219011+03:00",
-        "g_CHEDDIRA_1_1": "2026-12-13T19:51:29.763377+03:00"
+        "g_CHEDDIRA_1_1": "2026-12-13T19:51:29.763377+03:00",
+        "g_BELARDINELLI_1_1": "2026-12-13T19:54:23.643047+03:00"
       }
     },
     "espn_401884707": {
