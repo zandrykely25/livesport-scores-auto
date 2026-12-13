@@ -3763,7 +3763,7 @@
     },
     "espn_401883087": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ARNUN_1_0",
         "g_ARNUN_2_0"
