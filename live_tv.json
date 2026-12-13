@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:48:23.745477+03:00",
+  "updated_at": "2026-12-13T17:51:20.186185+03:00",
   "matches": [
     {
       "id": "espn_401878746",
@@ -26,8 +26,8 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
@@ -46,8 +46,8 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Sunderland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
@@ -68,8 +68,8 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Lorient",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
@@ -86,7 +86,7 @@
     {
       "id": "espn_401882776",
       "competition": "Spanish LALIGA",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Atlético Madrid",
@@ -133,7 +133,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "18'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
