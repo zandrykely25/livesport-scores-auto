@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T17:06:33.051798+03:00",
+  "updated_at": "2026-12-13T17:09:19.385205+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "7'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -78,8 +78,8 @@
     {
       "id": "espn_401882776",
       "competition": "Spanish LALIGA",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Atlético Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
@@ -102,7 +102,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "7'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
@@ -112,10 +112,12 @@
       "away": {
         "name": "Torino",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Ché Adams 8'"
+      ]
     }
   ]
 }
