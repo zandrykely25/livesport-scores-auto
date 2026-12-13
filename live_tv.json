@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T23:21:22.047891+03:00",
+  "updated_at": "2026-12-13T23:24:26.429307+03:00",
   "matches": [
     {
       "id": "espn_401879207",
       "competition": "English Premier League",
-      "status": "64'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401876368",
       "competition": "French Ligue 1",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401882769",
       "competition": "Spanish LALIGA",
-      "status": "19'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "Real Madrid",
@@ -66,7 +66,7 @@
     {
       "id": "espn_401875028",
       "competition": "Italian Serie A",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Napoli",
@@ -84,7 +84,7 @@
     {
       "id": "espn_401884702",
       "competition": "German Bundesliga",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Werder Bremen",
