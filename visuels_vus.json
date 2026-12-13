@@ -3003,7 +3003,10 @@
         "g_GUERTI_1_1",
         "g_DIAKITÉ_1_1",
         "g_GUERTI_1_2",
-        "g_DIAKITÉ_1_2"
+        "g_DIAKITÉ_1_2",
+        "g_GUERTI_1_3",
+        "g_DIAKITÉ_1_3",
+        "g_KITEISHVILI_1_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T16:33:20.901714+03:00",
@@ -3011,7 +3014,10 @@
         "g_DIAKITÉ_1_1": "2026-12-13T16:39:22.029648+03:00",
         "ht_time": "2026-12-13T17:18:24.927511+03:00",
         "g_GUERTI_1_2": "2026-12-13T17:45:43.835144+03:00",
-        "g_DIAKITÉ_1_2": "2026-12-13T17:45:43.835144+03:00"
+        "g_DIAKITÉ_1_2": "2026-12-13T17:45:43.835144+03:00",
+        "g_GUERTI_1_3": "2026-12-13T17:57:21.953002+03:00",
+        "g_DIAKITÉ_1_3": "2026-12-13T17:57:21.953002+03:00",
+        "g_KITEISHVILI_1_3": "2026-12-13T17:57:21.953002+03:00"
       }
     },
     "espn_401881731": {
@@ -3026,7 +3032,8 @@
         "g_CHASE_1_2",
         "g_KONATÉ_2_2",
         "g_SULZNER_2_2",
-        "g_CHASE_2_2"
+        "g_CHASE_2_2",
+        "g_ZABRANSKY_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T16:33:20.901714+03:00",
@@ -3153,7 +3160,7 @@
     },
     "espn_401934682": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PRITCHARD_0_2",
         "g_GOODWIN_0_2"
@@ -3184,7 +3191,7 @@
     },
     "espn_401934700": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:03:31.102621+03:00",
@@ -3193,7 +3200,7 @@
     },
     "espn_401934674": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VENDITTO_0_1"
       ],
@@ -3205,7 +3212,7 @@
     },
     "espn_401934699": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JONES_0_1",
         "g_JONES_0_3",
@@ -3223,7 +3230,7 @@
     },
     "espn_401934666": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MCGOVERN_0_2",
         "g_MCGOVERN_0_3",
@@ -3252,10 +3259,11 @@
     },
     "espn_401934680": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MAXWELL_1_0",
-        "g_MAXWELL_2_0"
+        "g_MAXWELL_2_0",
+        "g_HOLMES_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:03:31.102621+03:00",
@@ -3267,7 +3275,7 @@
     },
     "espn_401934696": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MANDERS_2_0",
         "g_PROVAN_2_0"
@@ -3282,7 +3290,7 @@
     },
     "espn_401934667": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WEST_0_2",
         "g_SPILLMAN_0_2",
@@ -3303,7 +3311,7 @@
     },
     "espn_401899497": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BONAZZOLI_1_0"
       ],
