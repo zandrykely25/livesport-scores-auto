@@ -1,35 +1,10 @@
 {
-  "updated_at": "2026-12-13T18:51:20.340526+03:00",
+  "updated_at": "2026-12-13T18:54:23.866334+03:00",
   "matches": [
-    {
-      "id": "espn_401878746",
-      "competition": "English Premier League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Arsenal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 4
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Kai Havertz (P) 9'",
-        "Martin Ødegaard (P) 52'",
-        "Bruno Guimarães 56'",
-        "Martin Ødegaard 75'"
-      ],
-      "scorersAway": [
-        "James Hill 32'"
-      ]
-    },
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -52,7 +27,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -76,7 +51,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -97,7 +72,7 @@
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "34'",
+      "status": "37'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -115,35 +90,9 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401874766",
-      "competition": "Italian Serie A",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Internazionale",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "score": 3
-      },
-      "away": {
-        "name": "Torino",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Nicolò Barella 14'",
-        "Lautaro Martínez 50'",
-        "Lautaro Martínez 89'"
-      ],
-      "scorersAway": [
-        "Ché Adams 8'",
-        "Rolando Mandragora 29'",
-        "Giovanni Simeone 60'"
-      ]
-    },
-    {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
