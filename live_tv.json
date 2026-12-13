@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T18:57:21.922958+03:00",
+  "updated_at": "2026-12-13T19:01:11.628957+03:00",
   "matches": [
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "40'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "68'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
