@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T19:42:24.472547+03:00",
+  "updated_at": "2026-12-13T19:45:41.607133+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -14,15 +14,17 @@
       "away": {
         "name": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Nicolas Jackson 13'"
+      ]
     },
     {
       "id": "espn_401876369",
       "competition": "French Ligue 1",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -32,17 +34,19 @@
       "away": {
         "name": "AS Monaco",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Eliezer Mayenda 25'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Folarin Balogun 29'"
+      ]
     },
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "67'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -62,7 +66,7 @@
     {
       "id": "espn_401884707",
       "competition": "German Bundesliga",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "TSG Hoffenheim",
