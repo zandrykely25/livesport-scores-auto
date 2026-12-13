@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:09:20.076057+03:00",
+  "updated_at": "2026-12-13T19:12:26.759445+03:00",
   "matches": [
     {
       "id": "espn_401882774",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "80'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
