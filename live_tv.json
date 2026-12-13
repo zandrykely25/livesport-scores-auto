@@ -1,29 +1,4 @@
 {
-  "updated_at": "2026-12-14T00:51:20.748020+03:00",
-  "matches": [
-    {
-      "id": "espn_401882769",
-      "competition": "Spanish LALIGA",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Real Madrid",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 5
-      },
-      "away": {
-        "name": "Osasuna",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Kylian Mbappé (P) 23'",
-        "Bernardo Silva 51'",
-        "Arda Güler 69'",
-        "Vinícius Júnior 77'",
-        "Carlos Espí 87'"
-      ],
-      "scorersAway": []
-    }
-  ]
+  "updated_at": "2026-12-14T00:54:29.258217+03:00",
+  "matches": []
 }
