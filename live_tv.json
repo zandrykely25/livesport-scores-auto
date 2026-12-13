@@ -1,31 +1,6 @@
 {
-  "updated_at": "2026-12-13T21:24:24.484899+03:00",
+  "updated_at": "2026-12-13T21:27:29.681541+03:00",
   "matches": [
-    {
-      "id": "espn_401879208",
-      "competition": "English Premier League",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Coventry City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Aston Villa",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "score": 6
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Nicolas Jackson 13'",
-        "Johan Manzambi 18'",
-        "Nicolas Jackson 49'",
-        "Alysson 78'",
-        "Alysson 80'",
-        "Nicolas Jackson 89'"
-      ]
-    },
     {
       "id": "espn_401882768",
       "competition": "Spanish LALIGA",
@@ -49,7 +24,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "68'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Parma",
