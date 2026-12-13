@@ -3222,7 +3222,10 @@
         "g_KÖNIGSDÖRFFER_1_1",
         "g_MATANOVIC_1_1",
         "g_KÖNIGSDÖRFFER_1_2",
-        "g_MATANOVIC_1_2"
+        "g_MATANOVIC_1_2",
+        "g_KÖNIGSDÖRFFER_1_3",
+        "g_MATANOVIC_1_3",
+        "g_BESTE_1_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:31:03.146370+03:00",
@@ -3231,7 +3234,10 @@
         "g_MATANOVIC_1_1": "2026-12-13T17:39:22.171190+03:00",
         "g_KÖNIGSDÖRFFER_1_2": "2026-12-13T18:06:23.129790+03:00",
         "g_MATANOVIC_1_2": "2026-12-13T18:06:23.129790+03:00",
-        "ht_time": "2026-12-13T18:18:24.550096+03:00"
+        "ht_time": "2026-12-13T18:18:24.550096+03:00",
+        "g_KÖNIGSDÖRFFER_1_3": "2026-12-13T19:09:19.783169+03:00",
+        "g_MATANOVIC_1_3": "2026-12-13T19:09:19.783169+03:00",
+        "g_BESTE_1_3": "2026-12-13T19:09:19.783169+03:00"
       }
     },
     "espn_401882433": {
@@ -3382,7 +3388,7 @@
       }
     },
     "espn_401888223": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3398,16 +3404,21 @@
       }
     },
     "espn_401937033": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LANDI_1_1",
+        "g_TUNKARA_1_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
-        "g_LANDI_0_1": "2026-12-13T19:06:25.383222+03:00"
+        "g_LANDI_0_1": "2026-12-13T19:06:25.383222+03:00",
+        "g_LANDI_1_1": "2026-12-13T19:09:19.783169+03:00",
+        "g_TUNKARA_1_1": "2026-12-13T19:09:19.783169+03:00"
       }
     },
     "espn_401843507": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3415,7 +3426,7 @@
       }
     },
     "espn_401843509": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3423,7 +3434,7 @@
       }
     },
     "espn_401843513": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3432,7 +3443,7 @@
       }
     },
     "espn_401843514": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3448,10 +3459,11 @@
       }
     },
     "espn_401843512": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
-        "g_KROGELIEN_0_0"
+        "g_KROGELIEN_0_0",
+        "g_KROGELIEN_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
