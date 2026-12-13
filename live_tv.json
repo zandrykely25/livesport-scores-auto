@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T23:24:26.429307+03:00",
+  "updated_at": "2026-12-13T23:27:20.955329+03:00",
   "matches": [
     {
       "id": "espn_401879207",
       "competition": "English Premier League",
-      "status": "68'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401876368",
       "competition": "French Ligue 1",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -48,25 +48,27 @@
     {
       "id": "espn_401882769",
       "competition": "Spanish LALIGA",
-      "status": "22'",
+      "status": "25'",
       "statusType": "live",
       "home": {
         "name": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Osasuna",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Kylian Mbappé (P) 23'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401875028",
       "competition": "Italian Serie A",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Napoli",
@@ -80,28 +82,6 @@
       },
       "scorersHome": [],
       "scorersAway": []
-    },
-    {
-      "id": "espn_401884702",
-      "competition": "German Bundesliga",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Werder Bremen",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Bayer Leverkusen",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "score": 3
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Christian Kofane 26'",
-        "Afonso Moreira 51'",
-        "Malik Tillman 88'"
-      ]
     }
   ]
 }
