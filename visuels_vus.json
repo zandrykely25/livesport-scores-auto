@@ -2649,7 +2649,8 @@
         "g_BERTACCINI_2_0",
         "g_CVETKOVIC_2_0",
         "g_BERTACCINI_3_0",
-        "g_CVETKOVIC_3_0"
+        "g_CVETKOVIC_3_0",
+        "g_MAAMAR_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T15:33:19.082664+03:00",
@@ -2694,7 +2695,8 @@
         "g_VOGT_2_2",
         "g_ZIVZIVADZE_3_2",
         "g_KLAIBER_3_2",
-        "g_HOFMANN_3_2"
+        "g_HOFMANN_3_2",
+        "g_VOGT_3_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T15:33:19.082664+03:00",
@@ -2712,7 +2714,8 @@
         "g_ZIVZIVADZE_3_2": "2026-12-13T17:06:30.316272+03:00",
         "g_KLAIBER_3_2": "2026-12-13T17:06:30.316272+03:00",
         "g_HOFMANN_3_2": "2026-12-13T17:06:30.316272+03:00",
-        "g_VOGT_3_2": "2026-12-13T17:06:30.316272+03:00"
+        "g_VOGT_3_2": "2026-12-13T17:06:30.316272+03:00",
+        "g_RASMUSSEN_3_2": "2026-12-13T17:09:19.136520+03:00"
       }
     },
     "espn_401885021": {
@@ -2742,14 +2745,20 @@
       "goals": [
         "g_RENWICK_0_1",
         "g_RENWICK_0_2",
-        "g_MUNYANDUKI_0_2"
+        "g_MUNYANDUKI_0_2",
+        "g_RENWICK_1_2",
+        "g_MUNYANDUKI_1_2",
+        "g_GREENWOOD_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T16:01:08.475576+03:00",
         "g_RENWICK_0_1": "2026-12-13T16:06:23.375552+03:00",
         "g_RENWICK_0_2": "2026-12-13T16:15:44.555806+03:00",
         "g_MUNYANDUKI_0_2": "2026-12-13T16:15:44.555806+03:00",
-        "ht_time": "2026-12-13T16:48:22.597650+03:00"
+        "ht_time": "2026-12-13T16:48:22.597650+03:00",
+        "g_RENWICK_1_2": "2026-12-13T17:09:19.136520+03:00",
+        "g_MUNYANDUKI_1_2": "2026-12-13T17:09:19.136520+03:00",
+        "g_GREENWOOD_1_2": "2026-12-13T17:09:19.136520+03:00"
       }
     },
     "espn_401934698": {
@@ -2758,7 +2767,8 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T16:01:08.475576+03:00",
-        "ht_time": "2026-12-13T16:48:22.597650+03:00"
+        "ht_time": "2026-12-13T16:48:22.597650+03:00",
+        "g_BARRATT_1_0": "2026-12-13T17:09:19.136520+03:00"
       }
     },
     "espn_401934672": {
@@ -2954,9 +2964,12 @@
     "espn_401874766": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ADAMS_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-13T17:01:24.478450+03:00"
+        "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
+        "g_ADAMS_0_1": "2026-12-13T17:09:19.136520+03:00"
       }
     },
     "espn_401876372": {
@@ -2995,7 +3008,7 @@
       }
     },
     "espn_401934700": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3003,7 +3016,7 @@
       }
     },
     "espn_401934674": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3011,7 +3024,7 @@
       }
     },
     "espn_401934699": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3035,7 +3048,7 @@
       }
     },
     "espn_401934696": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3043,7 +3056,7 @@
       }
     },
     "espn_401934667": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3051,7 +3064,7 @@
       }
     },
     "espn_401899497": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3059,7 +3072,7 @@
       }
     },
     "espn_401899491": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
