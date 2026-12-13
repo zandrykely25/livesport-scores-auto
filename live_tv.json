@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T21:48:25.014747+03:00",
+  "updated_at": "2026-12-13T21:51:24.062944+03:00",
   "matches": [
     {
       "id": "espn_401882768",
       "competition": "Spanish LALIGA",
-      "status": "54'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Parma",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401884702",
       "competition": "German Bundesliga",
-      "status": "17'",
+      "status": "20'",
       "statusType": "live",
       "home": {
         "name": "Werder Bremen",
