@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:06:33.420585+03:00",
+  "updated_at": "2026-12-13T19:09:20.076057+03:00",
   "matches": [
     {
       "id": "espn_401882774",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "78'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -34,14 +34,15 @@
       "away": {
         "name": "SC Freiburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Ransford-Yeboah Königsdörffer 1'"
       ],
       "scorersAway": [
         "Igor Matanovic 8'",
-        "Igor Matanovic 35'"
+        "Igor Matanovic 35'",
+        "Niklas Beste 79'"
       ]
     }
   ]
