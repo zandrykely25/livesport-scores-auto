@@ -3621,7 +3621,7 @@
     },
     "espn_401883092": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PERCAN_1_0",
         "g_JUANJO_1_0",
@@ -3639,7 +3639,7 @@
     },
     "espn_401896709": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GARCÍA_0_1",
         "g_GARCÍA_1_1",
