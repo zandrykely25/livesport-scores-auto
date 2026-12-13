@@ -2873,7 +2873,8 @@
       "goals": [
         "g_ADEMILUYI_1_0",
         "g_ADEMILUYI_2_0",
-        "g_ADEMILUYI_2_1"
+        "g_ADEMILUYI_2_1",
+        "g_EDWARDS_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T16:33:20.901714+03:00",
@@ -3088,7 +3089,8 @@
         "g_HACKETT-FAIRCHILD_2_1",
         "g_KVISTGAARDEN_2_2",
         "g_DRAPER_2_2",
-        "g_HACKETT-FAIRCHILD_2_2"
+        "g_HACKETT-FAIRCHILD_2_2",
+        "g_MUSABA_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
@@ -3116,7 +3118,8 @@
         "g_NYSTROM_0_3",
         "g_PRITCHARD_0_4",
         "g_GOODWIN_0_4",
-        "g_NYSTROM_0_4"
+        "g_NYSTROM_0_4",
+        "g_LEHMANN_0_4"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:01:24.478450+03:00",
@@ -3275,14 +3278,18 @@
       "ht": true,
       "goals": [
         "g_MANDERS_2_0",
-        "g_PROVAN_2_0"
+        "g_PROVAN_2_0",
+        "g_MANDERS_3_0",
+        "g_PROVAN_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:03:31.102621+03:00",
         "g_MANDERS_1_0": "2026-12-13T17:33:23.910394+03:00",
         "g_MANDERS_2_0": "2026-12-13T17:36:26.397324+03:00",
         "g_PROVAN_2_0": "2026-12-13T17:36:26.397324+03:00",
-        "ht_time": "2026-12-13T17:54:23.315672+03:00"
+        "ht_time": "2026-12-13T17:54:23.315672+03:00",
+        "g_MANDERS_3_0": "2026-12-13T18:27:22.345615+03:00",
+        "g_PROVAN_3_0": "2026-12-13T18:27:22.345615+03:00"
       }
     },
     "espn_401934667": {
@@ -3320,14 +3327,20 @@
       "ht": true,
       "goals": [
         "g_BONAZZOLI_1_0",
-        "g_BONAZZOLI_1_1"
+        "g_BONAZZOLI_1_1",
+        "g_BONAZZOLI_1_2",
+        "g_ABIUSO_1_2",
+        "g_PARLANTI_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T17:03:31.102621+03:00",
         "g_BONAZZOLI_1_0": "2026-12-13T17:27:18.964230+03:00",
         "ht_time": "2026-12-13T17:51:22.271359+03:00",
         "g_BONAZZOLI_1_1": "2026-12-13T18:24:24.737666+03:00",
-        "g_ABIUSO_1_1": "2026-12-13T18:24:24.737666+03:00"
+        "g_ABIUSO_1_1": "2026-12-13T18:24:24.737666+03:00",
+        "g_BONAZZOLI_1_2": "2026-12-13T18:27:22.345615+03:00",
+        "g_ABIUSO_1_2": "2026-12-13T18:27:22.345615+03:00",
+        "g_PARLANTI_1_2": "2026-12-13T18:27:22.345615+03:00"
       }
     },
     "espn_401899491": {
@@ -3383,7 +3396,8 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_PEREA_1_1"
+        "g_PEREA_1_1",
+        "g_FORTOUNIS_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:01:08.911994+03:00",
@@ -3395,7 +3409,9 @@
     "espn_401878311": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_KERJOTA_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:03:22.063831+03:00",
         "g_KERJOTA_1_0": "2026-12-13T18:21:22.803514+03:00"
