@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T21:12:25.543301+03:00",
+  "updated_at": "2026-12-13T21:15:44.661098+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "80'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -14,46 +14,21 @@
       "away": {
         "name": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [],
       "scorersAway": [
         "Nicolas Jackson 13'",
         "Johan Manzambi 18'",
         "Nicolas Jackson 49'",
-        "Alysson 78'"
-      ]
-    },
-    {
-      "id": "espn_401876369",
-      "competition": "French Ligue 1",
-      "status": "90'+6'",
-      "statusType": "live",
-      "home": {
-        "name": "Stade Rennais",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "score": 4
-      },
-      "away": {
-        "name": "AS Monaco",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Eliezer Mayenda 25'",
-        "Esteban Lepaul 45'+3'",
-        "Arnaud Nordin 73'",
-        "Boulaye Dia 78'"
-      ],
-      "scorersAway": [
-        "Folarin Balogun 29'",
-        "Folarin Balogun 67'"
+        "Alysson 78'",
+        "Alysson 80'"
       ]
     },
     {
       "id": "espn_401882768",
       "competition": "Spanish LALIGA",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -73,7 +48,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "56'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Parma",
@@ -93,12 +68,12 @@
     {
       "id": "espn_401884707",
       "competition": "German Bundesliga",
-      "status": "84'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Bayern Munich",
@@ -107,7 +82,8 @@
       },
       "scorersHome": [
         "Adam Hlozek (P) 19'",
-        "Adam Hlozek 65'"
+        "Adam Hlozek 65'",
+        "Fisnik Asllani 85'"
       ],
       "scorersAway": [
         "Nathaniel Brown 29'"
