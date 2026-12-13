@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T18:12:24.708027+03:00",
+  "updated_at": "2026-12-13T18:15:45.124246+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "AFC Bournemouth",
@@ -18,7 +18,8 @@
       },
       "scorersHome": [
         "Kai Havertz (P) 9'",
-        "Martin Ødegaard (P) 52'"
+        "Martin Ødegaard (P) 52'",
+        "Bruno Guimarães 56'"
       ],
       "scorersAway": [
         "James Hill 32'"
@@ -27,7 +28,7 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -47,7 +48,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -57,19 +58,20 @@
       "away": {
         "name": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Wilson Isidor 4'"
       ],
       "scorersAway": [
-        "Dan Ndoye 45'+2'"
+        "Dan Ndoye 45'+2'",
+        "Liam Delap 52'"
       ]
     },
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "54'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -87,7 +89,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
@@ -111,7 +113,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
