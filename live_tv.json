@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:27:21.406689+03:00",
+  "updated_at": "2026-12-13T20:33:21.989749+03:00",
   "matches": [
     {
       "id": "espn_401879208",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401876369",
       "competition": "French Ligue 1",
-      "status": "51'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "27'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Parma",
