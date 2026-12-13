@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:33:22.923724+03:00",
+  "updated_at": "2026-12-13T21:36:25.097254+03:00",
   "matches": [
     {
       "id": "espn_401882768",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Parma",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401884702",
       "competition": "German Bundesliga",
-      "status": "2'",
+      "status": "5'",
       "statusType": "live",
       "home": {
         "name": "Werder Bremen",
