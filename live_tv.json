@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T22:03:22.315725+03:00",
+  "updated_at": "2026-12-13T22:06:26.044013+03:00",
   "matches": [
     {
       "id": "espn_401879207",
       "competition": "English Premier League",
-      "status": "3'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882768",
       "competition": "Spanish LALIGA",
-      "status": "69'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -43,7 +43,7 @@
     {
       "id": "espn_401884702",
       "competition": "German Bundesliga",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Werder Bremen",
