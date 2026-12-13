@@ -3591,7 +3591,7 @@
       }
     },
     "espn_401888222": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_BAKU_1_0"
