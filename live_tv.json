@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T18:21:22.655495+03:00",
+  "updated_at": "2026-12-13T18:24:23.214515+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -28,12 +28,12 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Everton",
@@ -41,19 +41,20 @@
         "score": 0
       },
       "scorersHome": [
-        "Pascal Gross 21'"
+        "Pascal Gross 21'",
+        "Charalambos Kostoulas 61'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Nottingham Forest",
@@ -72,7 +73,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -90,7 +91,7 @@
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "4'",
+      "status": "7'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -108,7 +109,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
