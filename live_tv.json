@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:48:29.074698+03:00",
+  "updated_at": "2026-12-13T22:51:21.762104+03:00",
   "matches": [
     {
       "id": "espn_401879207",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401876368",
       "competition": "French Ligue 1",
-      "status": "2'",
+      "status": "5'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401875028",
       "competition": "Italian Serie A",
-      "status": "2'",
+      "status": "5'",
       "statusType": "live",
       "home": {
         "name": "Napoli",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401884702",
       "competition": "German Bundesliga",
-      "status": "57'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Werder Bremen",
