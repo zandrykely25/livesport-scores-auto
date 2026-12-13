@@ -3481,7 +3481,7 @@
     },
     "espn_401882433": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BARADAD_1_0"
       ],
@@ -3493,7 +3493,7 @@
     },
     "espn_401896712": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PEREA_1_1",
         "g_FORTOUNIS_1_1"
@@ -3508,7 +3508,7 @@
     },
     "espn_401878311": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KERJOTA_1_0",
         "g_KERJOTA_2_0",
@@ -3524,7 +3524,7 @@
     },
     "espn_401878918": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VANAKEN_1_0",
         "g_VANAKEN_2_0",
@@ -3540,13 +3540,14 @@
     },
     "espn_401934681": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GREENSLADE_0_1",
         "g_GREENSLADE_1_1",
         "g_CRACKLE_1_1",
         "g_GREENSLADE_1_2",
-        "g_CRACKLE_1_2"
+        "g_CRACKLE_1_2",
+        "g_SHEPHERD_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:06:23.129790+03:00",
