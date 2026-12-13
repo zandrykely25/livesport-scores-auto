@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-13T17:09:19.385205+03:00",
+  "updated_at": "2026-12-13T17:12:31.884505+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "AFC Bournemouth",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Kai Havertz (P) 9'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -40,7 +42,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -60,7 +62,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -78,7 +80,7 @@
     {
       "id": "espn_401882776",
       "competition": "Spanish LALIGA",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Atlético Madrid",
@@ -102,7 +104,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "9'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
