@@ -3637,9 +3637,12 @@
     "espn_401878917": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DELORGE-KNIEPER_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-13T21:18:24.309165+03:00"
+        "kickoff_time": "2026-12-13T21:18:24.309165+03:00",
+        "g_DELORGE-KNIEPER_0_1": "2026-12-13T21:45:48.116208+03:00"
       }
     },
     "espn_401884702": {
