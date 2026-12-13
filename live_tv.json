@@ -1,38 +1,15 @@
 {
-  "updated_at": "2026-12-14T00:36:24.981783+03:00",
+  "updated_at": "2026-12-14T00:39:23.981875+03:00",
   "matches": [
-    {
-      "id": "espn_401876368",
-      "competition": "French Ligue 1",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Lyon",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Marseille",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Zachary Athekame 27'"
-      ],
-      "scorersAway": [
-        "Amine Gouiri 18'",
-        "Amine Gouiri (P) 35'"
-      ]
-    },
     {
       "id": "espn_401882769",
       "competition": "Spanish LALIGA",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "Osasuna",
@@ -42,31 +19,10 @@
       "scorersHome": [
         "Kylian Mbappé (P) 23'",
         "Bernardo Silva 51'",
-        "Arda Güler 69'"
+        "Arda Güler 69'",
+        "Vinícius Júnior 77'"
       ],
       "scorersAway": []
-    },
-    {
-      "id": "espn_401875028",
-      "competition": "Italian Serie A",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Napoli",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-        "score": 1
-      },
-      "away": {
-        "name": "AC Milan",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Scott McTominay 52'"
-      ],
-      "scorersAway": [
-        "Christian Pulisic 46'"
-      ]
     }
   ]
 }
