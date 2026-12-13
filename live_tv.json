@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T20:21:22.657838+03:00",
+  "updated_at": "2026-12-13T20:24:23.267621+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "45'+6'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
@@ -25,8 +25,8 @@
     {
       "id": "espn_401876369",
       "competition": "French Ligue 1",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "Stade Rennais",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Parma",
