@@ -3272,7 +3272,8 @@
         "g_VANAKEN_2_0",
         "g_FORBS_2_0",
         "g_VANAKEN_2_1",
-        "g_FORBS_2_1"
+        "g_FORBS_2_1",
+        "g_BASSETTE_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:03:22.063831+03:00",
@@ -3357,7 +3358,8 @@
         "g_CHIPYOKA_1_1",
         "g_KOUTSIAS_1_1",
         "g_CHIPYOKA_2_1",
-        "g_KOUTSIAS_2_1"
+        "g_KOUTSIAS_2_1",
+        "g_VONIC_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:30:56.760389+03:00",
@@ -3365,12 +3367,13 @@
         "g_KOUTSIAS_1_1": "2026-12-13T18:42:23.632375+03:00",
         "g_CHIPYOKA_2_1": "2026-12-13T19:18:26.219011+03:00",
         "g_KOUTSIAS_2_1": "2026-12-13T19:18:26.219011+03:00",
-        "g_VONIC_2_1": "2026-12-13T19:18:26.219011+03:00"
+        "g_VONIC_2_1": "2026-12-13T19:18:26.219011+03:00",
+        "ht_time": "2026-12-13T19:21:24.040170+03:00"
       }
     },
     "espn_401885374": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JENSEN_0_1"
       ],
@@ -3490,7 +3493,7 @@
       }
     },
     "espn_401876369": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
