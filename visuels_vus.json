@@ -3233,7 +3233,11 @@
         "g_SHEPHERD_1_3",
         "g_GREENSLADE_1_4",
         "g_CRACKLE_1_4",
-        "g_SHEPHERD_1_4"
+        "g_SHEPHERD_1_4",
+        "g_GREENSLADE_1_5",
+        "g_CRACKLE_1_5",
+        "g_SHEPHERD_1_5",
+        "g_CAMWELL_1_5"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T18:06:23.129790+03:00",
@@ -3249,7 +3253,11 @@
         "g_SHEPHERD_1_3": "2026-12-13T19:18:26.219011+03:00",
         "g_GREENSLADE_1_4": "2026-12-13T19:33:22.320106+03:00",
         "g_CRACKLE_1_4": "2026-12-13T19:33:22.320106+03:00",
-        "g_SHEPHERD_1_4": "2026-12-13T19:33:22.320106+03:00"
+        "g_SHEPHERD_1_4": "2026-12-13T19:33:22.320106+03:00",
+        "g_GREENSLADE_1_5": "2026-12-13T19:57:24.195543+03:00",
+        "g_CRACKLE_1_5": "2026-12-13T19:57:24.195543+03:00",
+        "g_SHEPHERD_1_5": "2026-12-13T19:57:24.195543+03:00",
+        "g_CAMWELL_1_5": "2026-12-13T19:57:24.195543+03:00"
       }
     },
     "espn_401920022": {
@@ -3373,7 +3381,7 @@
     },
     "espn_401881730": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
@@ -3382,7 +3390,7 @@
     },
     "espn_401937033": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LANDI_1_1",
         "g_TUNKARA_1_1",
@@ -3412,7 +3420,7 @@
     },
     "espn_401843509": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KONE-DOHERTY_0_0",
         "g_KONE-DOHERTY_0_1"
@@ -3426,7 +3434,7 @@
     },
     "espn_401843513": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHRISTENSEN_0_1"
       ],
@@ -3438,7 +3446,7 @@
     },
     "espn_401843514": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
@@ -3447,7 +3455,7 @@
     },
     "espn_401843511": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHIAKHA_1_0",
         "g_CHIAKHA_2_0",
@@ -3467,7 +3475,7 @@
     },
     "espn_401843512": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KROGELIEN_0_0",
         "g_KROGELIEN_1_0",
