@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T00:03:22.466778+03:00",
+  "updated_at": "2026-12-14T00:06:24.572873+03:00",
   "matches": [
     {
       "id": "espn_401876368",
       "competition": "French Ligue 1",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401875028",
       "competition": "Italian Serie A",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Napoli",
