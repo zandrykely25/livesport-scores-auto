@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T21:15:44.661098+03:00",
+  "updated_at": "2026-12-13T21:18:25.103899+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "84'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -28,7 +28,7 @@
     {
       "id": "espn_401882768",
       "competition": "Spanish LALIGA",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Real Sociedad",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "59'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "Parma",
@@ -68,7 +68,7 @@
     {
       "id": "espn_401884707",
       "competition": "German Bundesliga",
-      "status": "87'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "TSG Hoffenheim",
