@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:54:25.509388+03:00",
+  "updated_at": "2026-12-13T17:57:20.344066+03:00",
   "matches": [
     {
       "id": "espn_401878746",
@@ -84,30 +84,6 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401882776",
-      "competition": "Spanish LALIGA",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Atlético Madrid",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Valencia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Copete (CSC) 18'",
-        "Alejandro Grimaldo 34'"
-      ],
-      "scorersAway": [
-        "Umar Sadiq 29'",
-        "Arnaut Danjuma 44'"
-      ]
-    },
-    {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
       "status": "MI-TEMPS",
@@ -133,7 +109,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
