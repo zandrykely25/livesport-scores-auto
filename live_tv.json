@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T17:01:15.232211+03:00",
+  "updated_at": "2026-12-13T17:03:24.052894+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -58,7 +58,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -100,7 +100,7 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
