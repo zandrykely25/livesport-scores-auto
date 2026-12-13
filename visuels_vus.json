@@ -3394,7 +3394,8 @@
         "g_WESSEH_1_1",
         "g_SPITEN-NYSÆTER_1_1",
         "g_KONE-DOHERTY_1_2",
-        "g_WESSEH_1_2"
+        "g_WESSEH_1_2",
+        "g_SPITEN-NYSÆTER_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
@@ -3417,7 +3418,8 @@
         "g_CHRISTENSEN_0_2",
         "g_ELVIUS_0_2",
         "g_CHRISTENSEN_0_3",
-        "g_ELVIUS_0_3"
+        "g_ELVIUS_0_3",
+        "g_TUFEKCIC_0_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:03:22.682108+03:00",
@@ -3528,13 +3530,19 @@
       "ht": true,
       "goals": [
         "g_CHEDDIRA_1_1",
-        "g_BELARDINELLI_1_1"
+        "g_BELARDINELLI_1_1",
+        "g_CHEDDIRA_1_2",
+        "g_BELARDINELLI_1_2",
+        "g_DISTEFANO_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T19:18:26.219011+03:00",
         "g_CHEDDIRA_1_1": "2026-12-13T19:51:29.763377+03:00",
         "g_BELARDINELLI_1_1": "2026-12-13T19:54:23.643047+03:00",
-        "ht_time": "2026-12-13T20:06:40.049807+03:00"
+        "ht_time": "2026-12-13T20:06:40.049807+03:00",
+        "g_CHEDDIRA_1_2": "2026-12-13T20:27:24.458828+03:00",
+        "g_BELARDINELLI_1_2": "2026-12-13T20:27:24.458828+03:00",
+        "g_DISTEFANO_1_2": "2026-12-13T20:27:24.458828+03:00"
       }
     },
     "espn_401884707": {
