@@ -3501,7 +3501,7 @@
       }
     },
     "espn_401875007": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_NOSLIN_1_0"
