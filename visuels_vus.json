@@ -3676,7 +3676,8 @@
         "g_DELORGE-KNIEPER_2_1",
         "g_OMGBA_2_1",
         "g_DELORGE-KNIEPER_2_2",
-        "g_OMGBA_2_2"
+        "g_OMGBA_2_2",
+        "g_BAZDAR_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-13T21:18:24.309165+03:00",
@@ -3752,7 +3753,7 @@
       }
     },
     "espn_401876368": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
