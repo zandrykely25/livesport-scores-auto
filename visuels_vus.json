@@ -3462,7 +3462,7 @@
     },
     "espn_401882432": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-13T14:01:12.690793+03:00",
