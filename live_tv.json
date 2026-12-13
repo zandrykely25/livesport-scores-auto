@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T22:27:22.053539+03:00",
+  "updated_at": "2026-12-13T22:31:05.685783+03:00",
   "matches": [
     {
       "id": "espn_401879207",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -17,27 +17,6 @@
         "score": 0
       },
       "scorersHome": [],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401882768",
-      "competition": "Spanish LALIGA",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Real Sociedad",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Getafe",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Carlos Soler 36'",
-        "Mikel Oyarzabal (P) 63'"
-      ],
       "scorersAway": []
     },
     {
