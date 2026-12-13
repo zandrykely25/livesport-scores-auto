@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:27:29.681541+03:00",
+  "updated_at": "2026-12-13T21:30:57.677868+03:00",
   "matches": [
     {
       "id": "espn_401882768",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "71'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Parma",
