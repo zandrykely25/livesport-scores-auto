@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T19:18:24.589329+03:00",
+  "updated_at": "2026-12-13T19:21:23.087499+03:00",
   "matches": [
     {
       "id": "espn_401876369",
       "competition": "French Ligue 1",
-      "status": "3'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "Stade Rennais",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
