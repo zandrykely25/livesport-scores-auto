@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T18:45:44.613939+03:00",
+  "updated_at": "2026-12-13T18:48:24.016879+03:00",
   "matches": [
     {
       "id": "espn_401878746",
       "competition": "English Premier League",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401878745",
       "competition": "English Premier League",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -52,7 +52,7 @@
     {
       "id": "espn_401878741",
       "competition": "English Premier League",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -76,7 +76,7 @@
     {
       "id": "espn_401876372",
       "competition": "French Ligue 1",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Lorient",
@@ -96,7 +96,7 @@
     {
       "id": "espn_401882774",
       "competition": "Spanish LALIGA",
-      "status": "29'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -116,12 +116,12 @@
     {
       "id": "espn_401874766",
       "competition": "Italian Serie A",
-      "status": "88'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Internazionale",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Torino",
@@ -130,7 +130,8 @@
       },
       "scorersHome": [
         "Nicolò Barella 14'",
-        "Lautaro Martínez 50'"
+        "Lautaro Martínez 50'",
+        "Lautaro Martínez 89'"
       ],
       "scorersAway": [
         "Ché Adams 8'",
@@ -141,7 +142,7 @@
     {
       "id": "espn_401884706",
       "competition": "German Bundesliga",
-      "status": "57'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
