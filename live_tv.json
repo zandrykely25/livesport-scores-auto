@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T20:09:21.696115+03:00",
+  "updated_at": "2026-12-13T20:12:25.489152+03:00",
   "matches": [
     {
       "id": "espn_401879208",
       "competition": "English Premier League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -46,31 +46,9 @@
       ]
     },
     {
-      "id": "espn_401882774",
-      "competition": "Spanish LALIGA",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Deportivo",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Athletic Club",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Bil Nsongo 19'"
-      ],
-      "scorersAway": [
-        "Diego Villares (CSC) 85'"
-      ]
-    },
-    {
       "id": "espn_401874761",
       "competition": "Italian Serie A",
-      "status": "9'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "Parma",
@@ -88,7 +66,7 @@
     {
       "id": "espn_401884707",
       "competition": "German Bundesliga",
-      "status": "40'",
+      "status": "43'",
       "statusType": "live",
       "home": {
         "name": "TSG Hoffenheim",
