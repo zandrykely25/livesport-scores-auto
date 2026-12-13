@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T00:24:30.813205+03:00",
+  "updated_at": "2026-12-14T00:27:27.481080+03:00",
   "matches": [
     {
       "id": "espn_401876368",
       "competition": "French Ligue 1",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401882769",
       "competition": "Spanish LALIGA",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Real Madrid",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401875028",
       "competition": "Italian Serie A",
-      "status": "81'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Napoli",
