@@ -10,15 +10,6 @@
     "2026-12-14"
   ],
   "matchs": {
-    "espn_401878312": {
-      "lineup": true,
-      "ht": true,
-      "goals": [],
-      "seen_at": {
-        "kickoff_time": "2026-12-12T18:03:24.401390+03:00",
-        "ht_time": "2026-12-12T18:54:25.325513+03:00"
-      }
-    },
     "espn_401878923": {
       "lineup": true,
       "ht": true,
@@ -3831,6 +3822,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-14T22:01:09.079848+03:00"
+      }
+    },
+    "espn_401876062": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-14T22:03:25.622378+03:00"
       }
     }
   }
