@@ -3727,12 +3727,16 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_NIEMEIJER_1_0"
+        "g_NIEMEIJER_1_0",
+        "g_NIEMEIJER_2_0",
+        "g_VEERMAN_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-14T22:03:25.622378+03:00",
         "g_NIEMEIJER_1_0": "2026-12-14T22:12:31.712059+03:00",
-        "ht_time": "2026-12-14T22:48:24.296023+03:00"
+        "ht_time": "2026-12-14T22:48:24.296023+03:00",
+        "g_NIEMEIJER_2_0": "2026-12-14T23:09:23.105216+03:00",
+        "g_VEERMAN_2_0": "2026-12-14T23:09:23.105216+03:00"
       }
     },
     "espn_401882289": {
@@ -3775,7 +3779,7 @@
       }
     },
     "espn_401882772": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
