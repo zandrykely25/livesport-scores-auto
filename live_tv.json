@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T00:33:23.314426+03:00",
+  "updated_at": "2026-12-15T00:36:27.293579+03:00",
   "matches": [
     {
       "id": "espn_401879205",
       "competition": "English Premier League",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Hull City",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401882772",
       "competition": "Spanish LALIGA",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Espanyol",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401874783",
       "competition": "Italian Serie A",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Juventus",
