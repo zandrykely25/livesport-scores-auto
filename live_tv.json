@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T21:15:51.072453+03:00",
+  "updated_at": "2026-12-14T21:18:25.269203+03:00",
   "matches": [
     {
       "id": "espn_401875032",
       "competition": "Italian Serie A",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Atalanta",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
