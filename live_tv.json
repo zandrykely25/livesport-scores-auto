@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:54:24.251020+03:00",
+  "updated_at": "2026-12-14T23:57:22.207334+03:00",
   "matches": [
     {
       "id": "espn_401879205",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401874783",
       "competition": "Italian Serie A",
-      "status": "51'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Juventus",
