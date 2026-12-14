@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-14T23:09:22.022908+03:00",
+  "updated_at": "2026-12-14T23:12:28.864426+03:00",
   "matches": [
     {
       "id": "espn_401879205",
       "competition": "English Premier League",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Hull City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Tottenham Hotspur",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Antonín Kinsky (CSC) 10'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401882772",
       "competition": "Spanish LALIGA",
-      "status": "7'",
+      "status": "10'",
       "statusType": "live",
       "home": {
         "name": "Espanyol",
@@ -40,7 +42,7 @@
     {
       "id": "espn_401874783",
       "competition": "Italian Serie A",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Juventus",
