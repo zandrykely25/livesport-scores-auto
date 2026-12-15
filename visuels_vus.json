@@ -3592,7 +3592,7 @@
       }
     },
     "espn_401938072": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3600,7 +3600,7 @@
       }
     },
     "espn_401912258": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3608,15 +3608,18 @@
       }
     },
     "espn_401932185": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_O'REILLY_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-15T23:03:26.193956+03:00"
+        "kickoff_time": "2026-12-15T23:03:26.193956+03:00",
+        "g_O'REILLY_1_0": "2026-12-15T23:06:25.938591+03:00"
       }
     },
     "espn_401938087": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3624,7 +3627,7 @@
       }
     },
     "espn_401938080": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
