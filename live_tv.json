@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:51:21.987759+03:00",
+  "updated_at": "2026-12-16T00:54:33.088647+03:00",
   "matches": [
     {
       "id": "espn_401938087",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "FC Cartagena",
@@ -43,28 +43,6 @@
       ],
       "scorersAway": [
         "Manu Bueno 42'"
-      ]
-    },
-    {
-      "id": "espn_401938080",
-      "competition": "Spanish Copa del Rey",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Real Zaragoza",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Barcelona",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "score": 3
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Gabriel Jesus 7'",
-        "Karim Adeyemi 12'",
-        "Gabriel Jesus 42'"
       ]
     }
   ]
