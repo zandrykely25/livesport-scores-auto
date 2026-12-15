@@ -3856,11 +3856,14 @@
       }
     },
     "espn_401900851": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_QUIÑONES_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-15T17:54:23.095628+03:00"
+        "kickoff_time": "2026-12-15T17:54:23.095628+03:00",
+        "g_QUIÑONES_0_1": "2026-12-15T17:57:22.990137+03:00"
       }
     }
   }
