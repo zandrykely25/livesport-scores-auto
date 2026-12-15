@@ -1,29 +1,4 @@
 {
-  "updated_at": "2026-12-16T02:09:33.506807+03:00",
-  "matches": [
-    {
-      "id": "espn_401938072",
-      "competition": "Spanish Copa del Rey",
-      "status": "120'",
-      "statusType": "live",
-      "home": {
-        "name": "FC Cartagena",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Sevilla",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Ibán 85'"
-      ],
-      "scorersAway": [
-        "Manu Bueno 42'",
-        "Giorgi Kochorashvili (P) 120'",
-        "Lucas Stassin (P) 120'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-16T02:15:54.623444+03:00",
+  "matches": []
 }
