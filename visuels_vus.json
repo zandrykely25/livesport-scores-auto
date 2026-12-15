@@ -3858,9 +3858,12 @@
     "espn_401930670": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LALROMAWIA_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-15T16:01:12.239379+03:00"
+        "kickoff_time": "2026-12-15T16:01:12.239379+03:00",
+        "g_LALROMAWIA_0_1": "2026-12-15T16:33:20.032239+03:00"
       }
     }
   }
