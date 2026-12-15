@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T22:27:21.564542+03:00",
+  "updated_at": "2026-12-15T22:33:32.269938+03:00",
   "matches": [
     {
       "id": "espn_401938086",
       "competition": "Spanish Copa del Rey",
-      "status": "70'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "CE Europa",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401938071",
       "competition": "Spanish Copa del Rey",
-      "status": "69'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Zamora CF",
@@ -32,11 +32,12 @@
       "away": {
         "name": "Real Betis",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Álvaro Fidalgo 33'"
+        "Álvaro Fidalgo 33'",
+        "Aitor Ruibal 69'"
       ]
     }
   ]
