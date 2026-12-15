@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T00:24:26.127370+03:00",
+  "updated_at": "2026-12-16T00:27:22.424384+03:00",
   "matches": [
     {
       "id": "espn_401938087",
       "competition": "Spanish Copa del Rey",
-      "status": "68'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Antequera CF",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "FC Cartagena",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401938080",
       "competition": "Spanish Copa del Rey",
-      "status": "66'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Real Zaragoza",
