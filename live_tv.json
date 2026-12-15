@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T01:30:59.900187+03:00",
+  "updated_at": "2026-12-16T01:33:24.740575+03:00",
   "matches": [
     {
       "id": "espn_401938087",
       "competition": "Spanish Copa del Rey",
-      "status": "120'+1'",
+      "status": "120'",
       "statusType": "live",
       "home": {
         "name": "Antequera CF",
@@ -17,7 +17,8 @@
         "score": 1
       },
       "scorersHome": [
-        "Adrià Gené 61'"
+        "Adrià Gené 61'",
+        "Iván Pérez (P) 120'"
       ],
       "scorersAway": [
         "Gerard Moreno 20'"
@@ -26,7 +27,7 @@
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "117'",
+      "status": "120'",
       "statusType": "live",
       "home": {
         "name": "FC Cartagena",
