@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:48:25.035487+03:00",
+  "updated_at": "2026-12-15T23:51:25.534640+03:00",
   "matches": [
     {
       "id": "espn_401938087",
@@ -24,8 +24,8 @@
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "FC Cartagena",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
@@ -44,8 +44,8 @@
     {
       "id": "espn_401938080",
       "competition": "Spanish Copa del Rey",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Real Zaragoza",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
