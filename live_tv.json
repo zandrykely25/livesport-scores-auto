@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:33:24.740575+03:00",
+  "updated_at": "2026-12-16T01:36:27.523540+03:00",
   "matches": [
     {
       "id": "espn_401938087",
@@ -18,16 +18,20 @@
       },
       "scorersHome": [
         "Adrià Gené 61'",
-        "Iván Pérez (P) 120'"
+        "Iván Pérez (P) 120'",
+        "Alberto Quintana (P) 120'",
+        "Carlos Mangada (P) 120'"
       ],
       "scorersAway": [
-        "Gerard Moreno 20'"
+        "Gerard Moreno 20'",
+        "Gerard Moreno (P) 120'",
+        "Georges Mikautadze (P) 120'"
       ]
     },
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "120'",
+      "status": "120'+1'",
       "statusType": "live",
       "home": {
         "name": "FC Cartagena",
