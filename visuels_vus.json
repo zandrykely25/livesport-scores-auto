@@ -3664,7 +3664,7 @@
     },
     "espn_401938080": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JESUS_0_1",
         "g_JESUS_0_2",
