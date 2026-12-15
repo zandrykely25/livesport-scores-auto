@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T23:57:29.343820+03:00",
+  "updated_at": "2026-12-16T00:03:24.840709+03:00",
   "matches": [
     {
       "id": "espn_401938087",
       "competition": "Spanish Copa del Rey",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Antequera CF",
         "logo": "",
