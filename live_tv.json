@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T22:36:24.777844+03:00",
+  "updated_at": "2026-12-15T22:39:23.826691+03:00",
   "matches": [
     {
       "id": "espn_401938086",
       "competition": "Spanish Copa del Rey",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "CE Europa",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401938071",
       "competition": "Spanish Copa del Rey",
-      "status": "78'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Zamora CF",
