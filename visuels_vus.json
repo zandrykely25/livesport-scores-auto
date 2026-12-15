@@ -3585,7 +3585,7 @@
     },
     "espn_401881345": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CONNOLLY_1_0",
         "g_CONNOLLY_2_0",
@@ -3601,7 +3601,7 @@
     },
     "espn_401878520": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-15T22:48:42.422521+03:00",
@@ -3611,9 +3611,12 @@
     "espn_401938072": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BUENO_0_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-15T23:01:06.982573+03:00"
+        "kickoff_time": "2026-12-15T23:01:06.982573+03:00",
+        "g_BUENO_0_0": "2026-12-15T23:42:31.398721+03:00"
       }
     },
     "espn_401912258": {
