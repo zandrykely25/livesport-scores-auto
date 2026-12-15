@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T01:39:21.101883+03:00",
+  "updated_at": "2026-12-16T01:48:23.439059+03:00",
   "matches": [
     {
       "id": "espn_401938072",
       "competition": "Spanish Copa del Rey",
-      "status": "120'+1'",
+      "status": "120'",
       "statusType": "live",
       "home": {
         "name": "FC Cartagena",
@@ -20,7 +20,9 @@
         "Ibán 85'"
       ],
       "scorersAway": [
-        "Manu Bueno 42'"
+        "Manu Bueno 42'",
+        "Giorgi Kochorashvili (P) 120'",
+        "Lucas Stassin (P) 120'"
       ]
     }
   ]
