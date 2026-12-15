@@ -3546,7 +3546,7 @@
     },
     "espn_401880825": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_TOURÉ_1_1",
         "g_SANDERS_1_1"
@@ -3560,7 +3560,7 @@
     },
     "espn_401880836": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-15T22:48:42.422521+03:00",
@@ -3569,7 +3569,7 @@
     },
     "espn_401880818": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GRANT_0_1",
         "g_GRANT_0_2",
