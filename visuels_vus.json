@@ -3025,7 +3025,8 @@
         "g_JORAMO_0_2",
         "g_TVEDTEN_0_2",
         "g_JORAMO_0_3",
-        "g_TVEDTEN_0_3"
+        "g_TVEDTEN_0_3",
+        "g_RAYNER_0_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
@@ -3107,7 +3108,9 @@
     "espn_401923299": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_MASON_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:06:24.304212+03:00",
         "ht_time": "2026-12-16T22:51:27.436588+03:00",
@@ -3137,7 +3140,8 @@
         "g_TENNEBØ_0_6",
         "g_SIREN_0_6",
         "g_ZELEM_0_6",
-        "g_SALMON_0_6"
+        "g_SALMON_0_6",
+        "g_PIUBEL_0_6"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:06:24.304212+03:00",
@@ -3170,7 +3174,8 @@
       "ht": true,
       "goals": [
         "g_DAAL_0_1",
-        "g_DAAL_1_1"
+        "g_DAAL_1_1",
+        "g_DIJKSTRA_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:06:24.304212+03:00",
@@ -3366,9 +3371,12 @@
     "espn_401938069": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GARCÍA_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-16T23:03:22.753377+03:00"
+        "kickoff_time": "2026-12-16T23:03:22.753377+03:00",
+        "g_GARCÍA_1_0": "2026-12-16T23:36:43.361724+03:00"
       }
     },
     "espn_401932557": {
