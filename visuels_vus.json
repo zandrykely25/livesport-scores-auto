@@ -3634,15 +3634,18 @@
       }
     },
     "espn_401938088": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_VARO_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-16T21:03:25.446069+03:00"
+        "kickoff_time": "2026-12-16T21:03:25.446069+03:00",
+        "g_VARO_1_0": "2026-12-16T21:09:39.087159+03:00"
       }
     },
     "espn_401938085": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3650,7 +3653,7 @@
       }
     },
     "espn_401938082": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
