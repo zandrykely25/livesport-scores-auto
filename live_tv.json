@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T23:09:35.380132+03:00",
+  "updated_at": "2026-12-16T23:12:26.984690+03:00",
   "matches": [
     {
       "id": "espn_401938081",
       "competition": "Spanish Copa del Rey",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Arosa",
@@ -14,15 +14,17 @@
       "away": {
         "name": "Atlético Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Cristian Romero 11'"
+      ]
     },
     {
       "id": "espn_401938084",
       "competition": "Spanish Copa del Rey",
-      "status": "7'",
+      "status": "10'",
       "statusType": "live",
       "home": {
         "name": "Mirandés",
@@ -40,7 +42,7 @@
     {
       "id": "espn_401938067",
       "competition": "Spanish Copa del Rey",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Rayo Majadahonda",
@@ -58,7 +60,7 @@
     {
       "id": "espn_401938069",
       "competition": "Spanish Copa del Rey",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Sant Andreu",
