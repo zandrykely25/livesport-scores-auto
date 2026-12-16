@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T23:27:28.042783+03:00",
+  "updated_at": "2026-12-16T23:31:17.370135+03:00",
   "matches": [
     {
       "id": "espn_401938081",
       "competition": "Spanish Copa del Rey",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Arosa",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401938084",
       "competition": "Spanish Copa del Rey",
-      "status": "25'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Mirandés",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401938067",
       "competition": "Spanish Copa del Rey",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Rayo Majadahonda",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401938069",
       "competition": "Spanish Copa del Rey",
-      "status": "26'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Sant Andreu",
