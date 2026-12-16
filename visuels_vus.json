@@ -3429,9 +3429,12 @@
     "espn_401923277": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_SCARR_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-16T22:01:15.371032+03:00"
+        "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
+        "g_SCARR_1_0": "2026-12-16T22:36:32.344095+03:00"
       }
     },
     "espn_401882466": {
@@ -3493,7 +3496,7 @@
       }
     },
     "espn_401932163": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
