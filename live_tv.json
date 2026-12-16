@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T22:48:27.865332+03:00",
+  "updated_at": "2026-12-16T22:51:28.837995+03:00",
   "matches": [
     {
       "id": "espn_401938088",
       "competition": "Spanish Copa del Rey",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Castellón",
@@ -28,7 +28,7 @@
     {
       "id": "espn_401938085",
       "competition": "Spanish Copa del Rey",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Girona",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401938082",
       "competition": "Spanish Copa del Rey",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Reus FC Reddis",
