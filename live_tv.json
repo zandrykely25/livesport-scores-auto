@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T21:33:32.694791+03:00",
+  "updated_at": "2026-12-16T21:36:24.682512+03:00",
   "matches": [
     {
       "id": "espn_401938088",
       "competition": "Spanish Copa del Rey",
-      "status": "31'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Castellón",
@@ -14,17 +14,19 @@
       "away": {
         "name": "Albacete",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Varo 5'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Ilias Kostis (CSC) 32'"
+      ]
     },
     {
       "id": "espn_401938085",
       "competition": "Spanish Copa del Rey",
-      "status": "31'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Girona",
@@ -44,19 +46,21 @@
     {
       "id": "espn_401938082",
       "competition": "Spanish Copa del Rey",
-      "status": "30'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Reus FC Reddis",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Real Sociedad",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Pol Fernández 31'"
+      ],
       "scorersAway": []
     }
   ]
