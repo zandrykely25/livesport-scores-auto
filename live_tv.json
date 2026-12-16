@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-16T21:03:22.805933+03:00",
+  "updated_at": "2026-12-16T21:09:24.212857+03:00",
   "matches": [
     {
       "id": "espn_401938088",
       "competition": "Spanish Copa del Rey",
-      "status": "1'",
+      "status": "7'",
       "statusType": "live",
       "home": {
         "name": "Castellón",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Albacete",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Varo 5'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401938085",
       "competition": "Spanish Copa del Rey",
-      "status": "1'",
+      "status": "7'",
       "statusType": "live",
       "home": {
         "name": "Girona",
@@ -32,6 +34,24 @@
       "away": {
         "name": "Alavés",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401938082",
+      "competition": "Spanish Copa del Rey",
+      "status": "6'",
+      "statusType": "live",
+      "home": {
+        "name": "Reus FC Reddis",
+        "logo": "",
+        "score": 0
+      },
+      "away": {
+        "name": "Real Sociedad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "score": 0
       },
       "scorersHome": [],
