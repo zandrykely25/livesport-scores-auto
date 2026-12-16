@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T22:12:25.531682+03:00",
+  "updated_at": "2026-12-16T22:15:45.733494+03:00",
   "matches": [
     {
       "id": "espn_401938088",
       "competition": "Spanish Copa del Rey",
-      "status": "52'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Castellón",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401938085",
       "competition": "Spanish Copa del Rey",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Girona",
@@ -37,18 +37,19 @@
       "away": {
         "name": "Alavés",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Miguel Rodríguez 6'",
-        "Carles Aleñá 45'+2'"
+        "Carles Aleñá 45'+2'",
+        "Carles Aleñá 54'"
       ]
     },
     {
       "id": "espn_401938082",
       "competition": "Spanish Copa del Rey",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Reus FC Reddis",
