@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T00:31:02.291895+03:00",
+  "updated_at": "2026-12-17T00:33:41.447525+03:00",
   "matches": [
     {
       "id": "espn_401938081",
       "competition": "Spanish Copa del Rey",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Arosa",
@@ -14,19 +14,20 @@
       "away": {
         "name": "Atlético Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [],
       "scorersAway": [
         "Cristian Romero 11'",
         "Arnau Ortiz 56'",
-        "Arnau Ortiz 60'"
+        "Arnau Ortiz 60'",
+        "Arnau Ortiz 74'"
       ]
     },
     {
       "id": "espn_401938084",
       "competition": "Spanish Copa del Rey",
-      "status": "71'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Mirandés",
@@ -36,17 +37,19 @@
       "away": {
         "name": "Deportivo",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Raúl Martínez Moreno 67'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Adama Traoré 73'"
+      ]
     },
     {
       "id": "espn_401938067",
       "competition": "Spanish Copa del Rey",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Rayo Majadahonda",
@@ -69,7 +72,7 @@
     {
       "id": "espn_401938069",
       "competition": "Spanish Copa del Rey",
-      "status": "71'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Sant Andreu",
