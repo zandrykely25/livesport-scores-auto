@@ -3383,7 +3383,7 @@
     },
     "espn_401923376": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BARTRIP_1_0",
         "g_BARTRIP_2_0",
@@ -3399,7 +3399,7 @@
     },
     "espn_401923384": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GUNNING-WILLIAMS_0_1",
         "g_GUNNING-WILLIAMS_0_2",
@@ -3415,7 +3415,7 @@
     },
     "espn_401923283": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
@@ -3424,7 +3424,7 @@
     },
     "espn_401923382": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
@@ -3433,7 +3433,7 @@
     },
     "espn_401923302": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JORAMO_0_1"
       ],
@@ -3445,7 +3445,7 @@
     },
     "espn_401923277": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SCARR_1_0"
       ],
@@ -3457,7 +3457,7 @@
     },
     "espn_401882466": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
@@ -3491,7 +3491,7 @@
     },
     "espn_401923299": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:06:24.304212+03:00",
@@ -3500,7 +3500,7 @@
     },
     "espn_401923388": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WAREING_0_1",
         "g_WAREING_0_2",
