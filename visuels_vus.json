@@ -3210,7 +3210,9 @@
         "g_DAAL_1_1",
         "g_DIJKSTRA_1_1",
         "g_DAAL_1_2",
-        "g_DIJKSTRA_1_2"
+        "g_DIJKSTRA_1_2",
+        "g_DAAL_1_3",
+        "g_DIJKSTRA_1_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-16T22:06:24.304212+03:00",
@@ -3220,7 +3222,10 @@
         "g_DIJKSTRA_1_1": "2026-12-16T23:30:58.082069+03:00",
         "g_DAAL_1_2": "2026-12-16T23:48:27.549648+03:00",
         "g_DIJKSTRA_1_2": "2026-12-16T23:48:27.549648+03:00",
-        "g_WIT_1_2": "2026-12-16T23:48:27.549648+03:00"
+        "g_WIT_1_2": "2026-12-16T23:48:27.549648+03:00",
+        "g_DAAL_1_3": "2026-12-16T23:54:36.581054+03:00",
+        "g_DIJKSTRA_1_3": "2026-12-16T23:54:36.581054+03:00",
+        "g_WIT_1_3": "2026-12-16T23:54:36.581054+03:00"
       }
     },
     "espn_401932163": {
@@ -3253,7 +3258,7 @@
     },
     "espn_401938081": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ROMERO_0_1"
       ],
@@ -3337,7 +3342,7 @@
     },
     "espn_401916969": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SHAW_1_0"
       ],
@@ -3349,7 +3354,7 @@
     },
     "espn_401916967": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_YOHANNES_1_0"
       ],
@@ -3361,7 +3366,7 @@
     },
     "espn_401916968": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_THOMPSON_0_1",
         "g_THOMPSON_0_2",
@@ -3405,7 +3410,7 @@
     },
     "espn_401916965": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T23:03:22.753377+03:00",
@@ -3423,7 +3428,7 @@
     },
     "espn_401938067": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T23:03:22.753377+03:00",
@@ -3444,7 +3449,7 @@
     },
     "espn_401932557": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T23:03:22.753377+03:00",
@@ -3452,11 +3457,12 @@
       }
     },
     "espn_401931839": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-16T23:51:23.729271+03:00"
+        "kickoff_time": "2026-12-16T23:51:23.729271+03:00",
+        "g_IOANNIDIS_1_0": "2026-12-16T23:54:36.581054+03:00"
       }
     }
   }
