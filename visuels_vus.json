@@ -3677,7 +3677,7 @@
     },
     "espn_401938085": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_RODRÍGUEZ_0_1",
         "g_RODRÍGUEZ_0_2",
@@ -3693,7 +3693,7 @@
     },
     "espn_401938082": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FERNÁNDEZ_1_0"
       ],
