@@ -3577,16 +3577,20 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_TAHA_0_1"
+        "g_TAHA_0_1",
+        "g_TAHA_1_1",
+        "g_MARTÍNEZ_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-16T17:45:56.783760+03:00",
         "g_TAHA_0_1": "2026-12-16T18:31:02.854994+03:00",
-        "ht_time": "2026-12-16T18:39:24.571926+03:00"
+        "ht_time": "2026-12-16T18:39:24.571926+03:00",
+        "g_TAHA_1_1": "2026-12-16T19:06:45.457568+03:00",
+        "g_MARTÍNEZ_1_1": "2026-12-16T19:06:45.457568+03:00"
       }
     },
     "espn_401931554": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3594,7 +3598,7 @@
       }
     },
     "espn_401900852": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3602,7 +3606,7 @@
       }
     },
     "espn_401901985": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
