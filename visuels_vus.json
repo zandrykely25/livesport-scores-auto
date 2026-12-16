@@ -12,18 +12,6 @@
     "2026-12-16"
   ],
   "matchs": {
-    "espn_401876376": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_OUAZZANI_1_0"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-12T22:48:25.244998+03:00",
-        "g_OUAZZANI_1_0": "2026-12-12T23:33:32.447603+03:00",
-        "ht_time": "2026-12-12T23:39:21.074977+03:00"
-      }
-    },
     "espn_401876374": {
       "lineup": true,
       "ht": true,
@@ -3683,11 +3671,19 @@
       }
     },
     "espn_401925386": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-16T17:03:24.664381+03:00"
+      }
+    },
+    "espn_401931836": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-16T17:06:30.794505+03:00"
       }
     }
   }
