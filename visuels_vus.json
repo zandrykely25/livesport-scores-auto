@@ -3394,9 +3394,12 @@
     "espn_401923384": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GUNNING-WILLIAMS_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-16T22:01:15.371032+03:00"
+        "kickoff_time": "2026-12-16T22:01:15.371032+03:00",
+        "g_GUNNING-WILLIAMS_0_1": "2026-12-16T22:39:22.918996+03:00"
       }
     },
     "espn_401923283": {
