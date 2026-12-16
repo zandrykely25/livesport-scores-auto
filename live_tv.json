@@ -1,34 +1,10 @@
 {
-  "updated_at": "2026-12-17T00:45:49.936911+03:00",
+  "updated_at": "2026-12-17T00:54:24.611582+03:00",
   "matches": [
-    {
-      "id": "espn_401938081",
-      "competition": "Spanish Copa del Rey",
-      "status": "89'",
-      "statusType": "live",
-      "home": {
-        "name": "Arosa",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Atlético Madrid",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 5
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Cristian Romero 11'",
-        "Arnau Ortiz 56'",
-        "Arnau Ortiz 60'",
-        "Arnau Ortiz 74'",
-        "Arnau Ortiz 80'"
-      ]
-    },
     {
       "id": "espn_401938084",
       "competition": "Spanish Copa del Rey",
-      "status": "86'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Mirandés",
@@ -38,42 +14,20 @@
       "away": {
         "name": "Deportivo",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Raúl Martínez Moreno 67'"
       ],
       "scorersAway": [
-        "Adama Traoré 73'"
-      ]
-    },
-    {
-      "id": "espn_401938067",
-      "competition": "Spanish Copa del Rey",
-      "status": "89'",
-      "statusType": "live",
-      "home": {
-        "name": "Rayo Majadahonda",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Osasuna",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Jorge Herrando (CSC) 52'",
-        "Rubén Quintanilla 58'"
-      ],
-      "scorersAway": [
-        "Raúl García 67'"
+        "Adama Traoré 73'",
+        "Bil Nsongo 90'+1'"
       ]
     },
     {
       "id": "espn_401938069",
       "competition": "Spanish Copa del Rey",
-      "status": "85'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Sant Andreu",
@@ -83,13 +37,14 @@
       "away": {
         "name": "Valencia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Alexis García 31'"
       ],
       "scorersAway": [
-        "Hugo Duro 58'"
+        "Hugo Duro 58'",
+        "Hugo Duro (P) 90'+1'"
       ]
     }
   ]
