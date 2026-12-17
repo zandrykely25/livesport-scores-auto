@@ -3109,7 +3109,11 @@
         "g_DUÑABEITIA_1_1",
         "g_PASCUAL_2_1",
         "g_DUÑABEITIA_2_1",
-        "g_CORDERO_2_1"
+        "g_CORDERO_2_1",
+        "g_PASCUAL_2_2",
+        "g_DUÑABEITIA_2_2",
+        "g_CORDERO_2_2",
+        "g_GELABERT_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-17T21:01:25.762886+03:00",
@@ -3119,7 +3123,11 @@
         "g_DUÑABEITIA_1_1": "2026-12-17T22:45:48.172153+03:00",
         "g_PASCUAL_2_1": "2026-12-17T23:01:08.033449+03:00",
         "g_DUÑABEITIA_2_1": "2026-12-17T23:01:08.033449+03:00",
-        "g_CORDERO_2_1": "2026-12-17T23:01:08.033449+03:00"
+        "g_CORDERO_2_1": "2026-12-17T23:01:08.033449+03:00",
+        "g_PASCUAL_2_2": "2026-12-17T23:06:28.842095+03:00",
+        "g_DUÑABEITIA_2_2": "2026-12-17T23:06:28.842095+03:00",
+        "g_CORDERO_2_2": "2026-12-17T23:06:28.842095+03:00",
+        "g_GELABERT_2_2": "2026-12-17T23:06:28.842095+03:00"
       }
     },
     "espn_401938073": {
@@ -3148,7 +3156,7 @@
       }
     },
     "espn_401915614": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3156,7 +3164,7 @@
       }
     },
     "espn_401915617": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3164,7 +3172,7 @@
       }
     },
     "espn_401932186": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3172,7 +3180,7 @@
       }
     },
     "espn_401881214": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3188,7 +3196,7 @@
       }
     },
     "espn_401915627": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3244,7 +3252,7 @@
       }
     },
     "espn_401915624": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3260,7 +3268,7 @@
       }
     },
     "espn_401915621": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3268,7 +3276,7 @@
       }
     },
     "espn_401915618": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3284,7 +3292,7 @@
       }
     },
     "espn_401915616": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3300,7 +3308,7 @@
       }
     },
     "espn_401915613": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
