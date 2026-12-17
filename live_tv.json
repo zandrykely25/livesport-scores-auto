@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T23:09:29.207925+03:00",
+  "updated_at": "2026-12-17T23:12:25.445110+03:00",
   "matches": [
     {
       "id": "espn_401915731",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Ajax Amsterdam",
@@ -22,43 +22,47 @@
     {
       "id": "espn_401915627",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "AS Monaco",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Lincoln Red Imps",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Edan Diop 10'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401915626",
       "competition": "UEFA Conference League",
-      "status": "8'",
+      "status": "10'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Mjällby AIF",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Gianluca Scamacca 7'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401915623",
       "competition": "UEFA Conference League",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Borac Banja Luka",
@@ -78,7 +82,7 @@
     {
       "id": "espn_401915614",
       "competition": "UEFA Conference League",
-      "status": "10'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Braga",
@@ -90,13 +94,15 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Pau Víctor 9'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401915615",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "CSKA Sofia",
@@ -114,7 +120,7 @@
     {
       "id": "espn_401915625",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "FC Lugano",
@@ -132,7 +138,7 @@
     {
       "id": "espn_401915730",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "FC Midtjylland",
@@ -150,7 +156,7 @@
     {
       "id": "espn_401915729",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "FC Nordsjælland",
@@ -168,7 +174,7 @@
     {
       "id": "espn_401915624",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "FC Twente",
@@ -186,7 +192,7 @@
     {
       "id": "espn_401915619",
       "competition": "UEFA Conference League",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Inter D'Escaldes",
@@ -204,7 +210,7 @@
     {
       "id": "espn_401915621",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Jablonec",
@@ -222,7 +228,7 @@
     {
       "id": "espn_401915618",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "KAA Gent",
@@ -240,7 +246,7 @@
     {
       "id": "espn_401915620",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Kauno Zalgiris",
@@ -258,7 +264,7 @@
     {
       "id": "espn_401915617",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Pafos",
@@ -278,7 +284,7 @@
     {
       "id": "espn_401915616",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Panathinaikos",
@@ -296,7 +302,7 @@
     {
       "id": "espn_401915622",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Red Star Belgrade",
@@ -314,7 +320,7 @@
     {
       "id": "espn_401915613",
       "competition": "UEFA Conference League",
-      "status": "9'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Universitatea Craiova",
@@ -332,7 +338,7 @@
     {
       "id": "espn_401938068",
       "competition": "Spanish Copa del Rey",
-      "status": "101'",
+      "status": "104'",
       "statusType": "live",
       "home": {
         "name": "Cádiz",
@@ -342,7 +348,7 @@
       "away": {
         "name": "Sporting Gijón",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "García Pascual 10'",
@@ -350,13 +356,14 @@
       ],
       "scorersAway": [
         "Aimar Duñabeitia 84'",
-        "César Gelabert 97'"
+        "César Gelabert 97'",
+        "Antonio Casas 103'"
       ]
     },
     {
       "id": "espn_401938073",
       "competition": "Spanish Copa del Rey",
-      "status": "97'",
+      "status": "100'",
       "statusType": "live",
       "home": {
         "name": "FC Andorra",
@@ -378,7 +385,7 @@
     {
       "id": "espn_401938070",
       "competition": "Spanish Copa del Rey",
-      "status": "7'",
+      "status": "10'",
       "statusType": "live",
       "home": {
         "name": "Granada",
@@ -388,15 +395,17 @@
       "away": {
         "name": "Athletic Club",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Beñat Gerenabarrena 8'"
+      ]
     },
     {
       "id": "espn_401938083",
       "competition": "Spanish Copa del Rey",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Real Ávila",
