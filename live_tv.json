@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-17T21:09:20.759624+03:00",
+  "updated_at": "2026-12-17T21:12:27.877787+03:00",
   "matches": [
     {
       "id": "espn_401938068",
       "competition": "Spanish Copa del Rey",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Cádiz",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Sporting Gijón",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "García Pascual 10'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401938073",
       "competition": "Spanish Copa del Rey",
-      "status": "5'",
+      "status": "8'",
       "statusType": "live",
       "home": {
         "name": "FC Andorra",
