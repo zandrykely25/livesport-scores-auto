@@ -3688,7 +3688,9 @@
     "espn_401900850": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_MILINKOVIC-SAVIC_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-17T19:03:26.695417+03:00",
         "ht_time": "2026-12-17T19:51:21.293322+03:00",
