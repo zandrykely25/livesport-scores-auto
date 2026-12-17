@@ -3777,7 +3777,9 @@
     "espn_401942479": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_CHIRINOS_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-17T05:06:41.902068+03:00",
         "ht_time": "2026-12-17T05:54:28.778963+03:00",
