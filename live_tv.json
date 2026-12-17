@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T21:06:24.457543+03:00",
+  "updated_at": "2026-12-17T21:09:20.759624+03:00",
   "matches": [
     {
       "id": "espn_401938068",
       "competition": "Spanish Copa del Rey",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Cádiz",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401938073",
       "competition": "Spanish Copa del Rey",
-      "status": "2'",
+      "status": "5'",
       "statusType": "live",
       "home": {
         "name": "FC Andorra",
