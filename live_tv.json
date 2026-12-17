@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:54:34.362433+03:00",
+  "updated_at": "2026-12-17T23:57:26.397437+03:00",
   "matches": [
     {
       "id": "espn_401915731",
@@ -270,8 +270,8 @@
     {
       "id": "espn_401915620",
       "competition": "UEFA Conference League",
-      "status": "45'+8'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Kauno Zalgiris",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
