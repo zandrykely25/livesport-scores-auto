@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T23:15:52.408691+03:00",
+  "updated_at": "2026-12-17T23:18:31.025337+03:00",
   "matches": [
     {
       "id": "espn_401915731",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Ajax Amsterdam",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401915627",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "AS Monaco",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401915626",
       "competition": "UEFA Conference League",
-      "status": "14'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -62,7 +62,7 @@
     {
       "id": "espn_401915623",
       "competition": "UEFA Conference League",
-      "status": "14'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Borac Banja Luka",
@@ -82,7 +82,7 @@
     {
       "id": "espn_401915614",
       "competition": "UEFA Conference League",
-      "status": "16'",
+      "status": "19'",
       "statusType": "live",
       "home": {
         "name": "Braga",
@@ -102,7 +102,7 @@
     {
       "id": "espn_401915615",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "CSKA Sofia",
@@ -120,7 +120,7 @@
     {
       "id": "espn_401915625",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "FC Lugano",
@@ -138,7 +138,7 @@
     {
       "id": "espn_401915730",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "FC Midtjylland",
@@ -156,7 +156,7 @@
     {
       "id": "espn_401915729",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "FC Nordsjælland",
@@ -174,7 +174,7 @@
     {
       "id": "espn_401915624",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "FC Twente",
@@ -194,7 +194,7 @@
     {
       "id": "espn_401915619",
       "competition": "UEFA Conference League",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Inter D'Escaldes",
@@ -212,7 +212,7 @@
     {
       "id": "espn_401915621",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Jablonec",
@@ -230,7 +230,7 @@
     {
       "id": "espn_401915618",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "KAA Gent",
@@ -250,7 +250,7 @@
     {
       "id": "espn_401915620",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Kauno Zalgiris",
@@ -268,7 +268,7 @@
     {
       "id": "espn_401915617",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Pafos",
@@ -288,7 +288,7 @@
     {
       "id": "espn_401915616",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Panathinaikos",
@@ -306,7 +306,7 @@
     {
       "id": "espn_401915622",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Red Star Belgrade",
@@ -324,7 +324,7 @@
     {
       "id": "espn_401915613",
       "competition": "UEFA Conference League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Universitatea Craiova",
@@ -342,8 +342,8 @@
     {
       "id": "espn_401938068",
       "competition": "Spanish Copa del Rey",
-      "status": "105'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Cádiz",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
@@ -368,7 +368,7 @@
     {
       "id": "espn_401938073",
       "competition": "Spanish Copa del Rey",
-      "status": "104'",
+      "status": "105'+1'",
       "statusType": "live",
       "home": {
         "name": "FC Andorra",
@@ -390,7 +390,7 @@
     {
       "id": "espn_401938070",
       "competition": "Spanish Copa del Rey",
-      "status": "14'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Granada",
@@ -410,7 +410,7 @@
     {
       "id": "espn_401938083",
       "competition": "Spanish Copa del Rey",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Real Ávila",
