@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T00:06:26.617709+03:00",
+  "updated_at": "2026-12-18T00:09:25.765826+03:00",
   "matches": [
     {
       "id": "espn_401915731",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Ajax Amsterdam",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401915627",
       "competition": "UEFA Conference League",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "AS Monaco",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401915626",
       "competition": "UEFA Conference League",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -70,7 +70,7 @@
     {
       "id": "espn_401915623",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Borac Banja Luka",
@@ -80,17 +80,18 @@
       "away": {
         "name": "Riga FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Orlando Galo 5'"
+        "Orlando Galo 5'",
+        "Muhammed Badamosi (P) 49'"
       ]
     },
     {
       "id": "espn_401915614",
       "competition": "UEFA Conference League",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Braga",
@@ -114,7 +115,7 @@
     {
       "id": "espn_401915615",
       "competition": "UEFA Conference League",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "CSKA Sofia",
@@ -134,8 +135,8 @@
     {
       "id": "espn_401915625",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "FC Lugano",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
@@ -155,8 +156,8 @@
     {
       "id": "espn_401915730",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "49'",
+      "statusType": "live",
       "home": {
         "name": "FC Midtjylland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
@@ -173,7 +174,7 @@
     {
       "id": "espn_401915729",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "FC Nordsjælland",
@@ -194,7 +195,7 @@
     {
       "id": "espn_401915624",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "FC Twente",
@@ -214,7 +215,7 @@
     {
       "id": "espn_401915619",
       "competition": "UEFA Conference League",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Inter D'Escaldes",
@@ -232,8 +233,8 @@
     {
       "id": "espn_401915621",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Jablonec",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
@@ -250,8 +251,8 @@
     {
       "id": "espn_401915618",
       "competition": "UEFA Conference League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "KAA Gent",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
@@ -291,7 +292,7 @@
     {
       "id": "espn_401915617",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Pafos",
@@ -311,7 +312,7 @@
     {
       "id": "espn_401915616",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Panathinaikos",
@@ -331,7 +332,7 @@
     {
       "id": "espn_401915622",
       "competition": "UEFA Conference League",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Red Star Belgrade",
@@ -351,7 +352,7 @@
     {
       "id": "espn_401915613",
       "competition": "UEFA Conference League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Universitatea Craiova",
@@ -371,8 +372,8 @@
     {
       "id": "espn_401938070",
       "competition": "Spanish Copa del Rey",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Granada",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
@@ -393,7 +394,7 @@
     {
       "id": "espn_401938083",
       "competition": "Spanish Copa del Rey",
-      "status": "48'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Real Ávila",
