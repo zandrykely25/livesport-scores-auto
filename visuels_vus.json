@@ -3172,7 +3172,7 @@
     },
     "espn_401915614": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VÍCTOR_1_0",
         "g_VÍCTOR_2_1",
@@ -3210,7 +3210,7 @@
     },
     "espn_401932186": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_TARKOWSKI_0_1"
       ],
@@ -3286,13 +3286,14 @@
     },
     "espn_401915626": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SCAMACCA_1_0",
         "g_SCAMACCA_2_0",
         "g_SAMARDZIC_2_0",
         "g_SCAMACCA_3_0",
-        "g_SAMARDZIC_3_0"
+        "g_SAMARDZIC_3_0",
+        "g_ÉDERSON_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-17T23:03:25.556348+03:00",
@@ -3307,7 +3308,7 @@
     },
     "espn_401915623": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GALO_0_1"
       ],
@@ -3319,7 +3320,7 @@
     },
     "espn_401915615": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ALMEIDA_0_0",
         "g_ALMEIDA_1_0"
@@ -3333,7 +3334,7 @@
     },
     "espn_401915625": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PAPADOPOULOS_1_0",
         "g_PAPADOPOULOS_2_0",
@@ -3358,7 +3359,7 @@
     },
     "espn_401915729": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ADEL_1_0",
         "g_ADEL_2_0"
@@ -3372,7 +3373,7 @@
     },
     "espn_401915624": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KUROWSKI_1_0"
       ],
@@ -3397,7 +3398,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-17T23:03:25.556348+03:00"
+        "kickoff_time": "2026-12-17T23:03:25.556348+03:00",
+        "ht_time": "2026-12-17T23:54:28.600493+03:00"
       }
     },
     "espn_401915618": {
@@ -3411,7 +3413,8 @@
         "kickoff_time": "2026-12-17T23:03:25.556348+03:00",
         "g_SONKO_1_0": "2026-12-17T23:15:41.714619+03:00",
         "g_SONKO_1_1": "2026-12-17T23:39:25.131009+03:00",
-        "g_KNUDSEN_1_1": "2026-12-17T23:39:25.131009+03:00"
+        "g_KNUDSEN_1_1": "2026-12-17T23:39:25.131009+03:00",
+        "ht_time": "2026-12-17T23:54:28.600493+03:00"
       }
     },
     "espn_401915620": {
@@ -3422,12 +3425,13 @@
       ],
       "seen_at": {
         "kickoff_time": "2026-12-17T23:03:25.556348+03:00",
-        "g_GINTER_0_1": "2026-12-17T23:45:44.819572+03:00"
+        "g_GINTER_0_1": "2026-12-17T23:45:44.819572+03:00",
+        "g_GINTER_0_2": "2026-12-17T23:54:28.600493+03:00"
       }
     },
     "espn_401915616": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KOSTOULAS_0_1"
       ],
@@ -3439,7 +3443,7 @@
     },
     "espn_401915622": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JABOL-FOLCARELLI_0_1"
       ],
@@ -3484,7 +3488,7 @@
     },
     "espn_401938083": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_DUMFRIES_0_1"
       ],
