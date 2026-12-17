@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T00:24:26.133986+03:00",
+  "updated_at": "2026-12-18T00:33:22.300151+03:00",
   "matches": [
     {
       "id": "espn_401915731",
       "competition": "UEFA Conference League",
-      "status": "62'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Ajax Amsterdam",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401915627",
       "competition": "UEFA Conference League",
-      "status": "66'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "AS Monaco",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401915626",
       "competition": "UEFA Conference League",
-      "status": "63'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -70,7 +70,7 @@
     {
       "id": "espn_401915623",
       "competition": "UEFA Conference League",
-      "status": "65'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Borac Banja Luka",
@@ -80,25 +80,26 @@
       "away": {
         "name": "Riga FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [],
       "scorersAway": [
         "Orlando Galo 5'",
         "Muhammed Badamosi (P) 49'",
         "Caio Martins 53'",
-        "Samuel Pedro 60'"
+        "Samuel Pedro 60'",
+        "Meissa Diop 71'"
       ]
     },
     {
       "id": "espn_401915614",
       "competition": "UEFA Conference League",
-      "status": "66'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Braga",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "Egnatia",
@@ -108,7 +109,8 @@
       "scorersHome": [
         "Pau Víctor 9'",
         "Diogo Travassos 32'",
-        "Gabriel Silva 54'"
+        "Gabriel Silva 54'",
+        "Ricardo Horta 68'"
       ],
       "scorersAway": [
         "Daniel Claude Junior Adjessa 35'",
@@ -118,7 +120,7 @@
     {
       "id": "espn_401915615",
       "competition": "UEFA Conference League",
-      "status": "64'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "CSKA Sofia",
@@ -140,7 +142,7 @@
     {
       "id": "espn_401915625",
       "competition": "UEFA Conference League",
-      "status": "63'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "FC Lugano",
@@ -161,7 +163,7 @@
     {
       "id": "espn_401915730",
       "competition": "UEFA Conference League",
-      "status": "64'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "FC Midtjylland",
@@ -179,12 +181,12 @@
     {
       "id": "espn_401915729",
       "competition": "UEFA Conference League",
-      "status": "66'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "FC Nordsjælland",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "KuPS Kuopio",
@@ -194,14 +196,15 @@
       "scorersHome": [
         "Ibrahim Adel 37'",
         "Ibrahim Adel 44'",
-        "Prince Amoako 55'"
+        "Prince Amoako 55'",
+        "Hjalte Boe Rasmussen 72'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401915624",
       "competition": "UEFA Conference League",
-      "status": "65'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "FC Twente",
@@ -221,7 +224,7 @@
     {
       "id": "espn_401915619",
       "competition": "UEFA Conference League",
-      "status": "64'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Inter D'Escaldes",
@@ -239,7 +242,7 @@
     {
       "id": "espn_401915621",
       "competition": "UEFA Conference League",
-      "status": "62'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Jablonec",
@@ -257,7 +260,7 @@
     {
       "id": "espn_401915618",
       "competition": "UEFA Conference League",
-      "status": "61'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "KAA Gent",
@@ -278,7 +281,7 @@
     {
       "id": "espn_401915620",
       "competition": "UEFA Conference League",
-      "status": "60'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Kauno Zalgiris",
@@ -299,7 +302,7 @@
     {
       "id": "espn_401915617",
       "competition": "UEFA Conference League",
-      "status": "65'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Pafos",
@@ -319,7 +322,7 @@
     {
       "id": "espn_401915616",
       "competition": "UEFA Conference League",
-      "status": "64'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Panathinaikos",
@@ -341,7 +344,7 @@
     {
       "id": "espn_401915622",
       "competition": "UEFA Conference League",
-      "status": "65'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Red Star Belgrade",
@@ -363,7 +366,7 @@
     {
       "id": "espn_401915613",
       "competition": "UEFA Conference League",
-      "status": "65'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Universitatea Craiova",
@@ -373,18 +376,19 @@
       "away": {
         "name": "F.C. København",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Thapelo Maseko 26'",
-        "Robert 50'"
+        "Robert 50'",
+        "Mohamed Elyounoussi 71'"
       ]
     },
     {
       "id": "espn_401938070",
       "competition": "Spanish Copa del Rey",
-      "status": "61'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Granada",
@@ -408,7 +412,7 @@
     {
       "id": "espn_401938083",
       "competition": "Spanish Copa del Rey",
-      "status": "67'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Real Ávila",
@@ -418,12 +422,13 @@
       "away": {
         "name": "Real Madrid",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Denzel Dumfries 5'",
-        "Carlos Espí 63'"
+        "Carlos Espí 63'",
+        "Vinícius Júnior 74'"
       ]
     }
   ]
