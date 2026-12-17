@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:48:26.180449+03:00",
+  "updated_at": "2026-12-17T21:51:20.966952+03:00",
   "matches": [
     {
       "id": "espn_401938068",
@@ -24,8 +24,8 @@
     {
       "id": "espn_401938073",
       "competition": "Spanish Copa del Rey",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "FC Andorra",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
