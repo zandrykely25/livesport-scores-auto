@@ -1,138 +1,10 @@
 {
-  "updated_at": "2026-12-18T00:54:31.419913+03:00",
+  "updated_at": "2026-12-18T00:57:21.014893+03:00",
   "matches": [
-    {
-      "id": "espn_401915731",
-      "competition": "UEFA Conference League",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Ajax Amsterdam",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Getafe",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Aaron Bouwman 21'"
-      ],
-      "scorersAway": [
-        "Alberto Risco 83'",
-        "Zaid Romero 87'"
-      ]
-    },
-    {
-      "id": "espn_401915626",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Atalanta",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-        "score": 4
-      },
-      "away": {
-        "name": "Mjällby AIF",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Gianluca Scamacca 7'",
-        "Lazar Samardzic 24'",
-        "Éderson (P) 43'",
-        "Gianluca Scamacca 87'"
-      ],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401915615",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "CSKA Sofia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-        "score": 4
-      },
-      "away": {
-        "name": "FC Thun",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Dinis Almeida 29'",
-        "Ioannis Pittas 54'",
-        "Tamimou Ouorou 62'",
-        "Joël Zwarts 86'"
-      ],
-      "scorersAway": [
-        "Dorian Derbaci 76'"
-      ]
-    },
-    {
-      "id": "espn_401915625",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "FC Lugano",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Sint-Truidense",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Antonios Papadopoulos 23'",
-        "Leo Brian Kokubo (CSC) 28'"
-      ],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401915730",
-      "competition": "UEFA Conference League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "FC Midtjylland",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Hajduk Split",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
-        "score": 0
-      },
-      "scorersHome": [],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401915619",
-      "competition": "UEFA Conference League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Inter D'Escaldes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-        "score": 0
-      },
-      "away": {
-        "name": "AGF",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
-        "score": 0
-      },
-      "scorersHome": [],
-      "scorersAway": []
-    },
     {
       "id": "espn_401915621",
       "competition": "UEFA Conference League",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Jablonec",
@@ -152,7 +24,7 @@
     {
       "id": "espn_401915618",
       "competition": "UEFA Conference League",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "KAA Gent",
@@ -173,7 +45,7 @@
     {
       "id": "espn_401915620",
       "competition": "UEFA Conference League",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Kauno Zalgiris",
@@ -189,28 +61,6 @@
       "scorersAway": [
         "Matthias Ginter 43'",
         "Vincenzo Grifo 45'+5'"
-      ]
-    },
-    {
-      "id": "espn_401915616",
-      "competition": "UEFA Conference League",
-      "status": "90'+5'",
-      "statusType": "live",
-      "home": {
-        "name": "Panathinaikos",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Brighton & Hove Albion",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Facundo Pellistri 62'"
-      ],
-      "scorersAway": [
-        "Charalambos Kostoulas 32'"
       ]
     }
   ]
