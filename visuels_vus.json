@@ -3472,7 +3472,7 @@
       }
     },
     "espn_401878503": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3480,7 +3480,7 @@
       }
     },
     "espn_401884700": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3488,11 +3488,14 @@
       }
     },
     "espn_401936917": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BARRIOS_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T22:34:06.828046+03:00"
+        "kickoff_time": "2026-12-18T22:34:06.828046+03:00",
+        "g_BARRIOS_0_1": "2026-12-18T22:36:58.197303+03:00"
       }
     },
     "espn_401899484": {
