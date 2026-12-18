@@ -3314,7 +3314,8 @@
         "g_BENNOUR_1_0",
         "g_BENHAMZA_1_0",
         "g_BENHAMZA_1_1",
-        "g_GERBEAUD_1_1"
+        "g_GERBEAUD_1_1",
+        "g_PIRES_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T20:06:29.079671+03:00",
@@ -3322,7 +3323,8 @@
         "g_BENHAMZA_1_0": "2026-12-18T20:09:37.456953+03:00",
         "ht_time": "2026-12-18T20:51:52.455130+03:00",
         "g_BENHAMZA_1_1": "2026-12-18T21:18:27.571408+03:00",
-        "g_GERBEAUD_1_1": "2026-12-18T21:18:27.571408+03:00"
+        "g_GERBEAUD_1_1": "2026-12-18T21:18:27.571408+03:00",
+        "g_PIRES_1_1": "2026-12-18T22:09:28.006245+03:00"
       }
     },
     "espn_401875016": {
@@ -3395,7 +3397,9 @@
     "espn_401936728": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_PINEDO_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:01:26.393177+03:00",
         "g_PINEDO_0_1": "2026-12-18T22:03:46.742653+03:00"
@@ -3426,7 +3430,7 @@
       }
     },
     "espn_401875503": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3434,16 +3438,18 @@
       }
     },
     "espn_401875480": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_N'DJOLI_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
         "g_N'DJOLI_0_1": "2026-12-18T22:06:28.808799+03:00"
       }
     },
     "espn_401876073": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3451,7 +3457,7 @@
       }
     },
     "espn_401875478": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3459,7 +3465,7 @@
       }
     },
     "espn_401876078": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3467,7 +3473,7 @@
       }
     },
     "espn_401876076": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3476,17 +3482,20 @@
       }
     },
     "espn_401932154": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-18T22:03:46.742653+03:00"
+        "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
+        "g_FARAJ_1_0": "2026-12-18T22:09:28.006245+03:00"
       }
     },
     "espn_401876074": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DUMONT_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:06:28.808799+03:00",
         "g_DUMONT_1_0": "2026-12-18T22:06:28.808799+03:00"
