@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T23:12:30.489786+03:00",
+  "updated_at": "2026-12-18T23:15:49.590811+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "25'",
+      "status": "29'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "25'",
+      "status": "28'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -63,7 +63,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Oberlauterbach",
@@ -93,18 +93,19 @@
       "away": {
         "name": "Strasbourg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Sebastian Nanasi (P) 19'",
-        "Martial Godo 23'"
+        "Martial Godo 23'",
+        "Jacobo Ortega Conde 29'"
       ]
     },
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -114,17 +115,18 @@
       "away": {
         "name": "Lorient",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Isak Jensen 22'"
+        "Isak Jensen 22'",
+        "Mamadou Koné 30'"
       ]
     },
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "28'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -144,7 +146,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
