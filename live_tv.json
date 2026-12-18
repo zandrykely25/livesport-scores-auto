@@ -1,10 +1,28 @@
 {
-  "updated_at": "2026-12-18T22:45:51.527371+03:00",
+  "updated_at": "2026-12-18T22:48:29.039351+03:00",
   "matches": [
+    {
+      "id": "espn_401874996",
+      "competition": "Italian Serie A",
+      "status": "2'",
+      "statusType": "live",
+      "home": {
+        "name": "Lecce",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -22,9 +40,65 @@
       "scorersAway": []
     },
     {
+      "id": "espn_401937571",
+      "competition": "Coupe de France",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Clermont Foot",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+        "score": 1
+      },
+      "away": {
+        "name": "Red Star FC 93",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
+        "score": 0
+      },
+      "scorersHome": [
+        "Rominigue Kouamé 2'"
+      ],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401937581",
+      "competition": "Coupe de France",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Oberlauterbach",
+        "logo": "",
+        "score": 0
+      },
+      "away": {
+        "name": "Strasbourg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401937579",
+      "competition": "Coupe de France",
+      "status": "3'",
+      "statusType": "live",
+      "home": {
+        "name": "Stade Bordelais",
+        "logo": "",
+        "score": 0
+      },
+      "away": {
+        "name": "Lorient",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "1'",
+      "status": "3'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
