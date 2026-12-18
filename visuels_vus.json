@@ -3535,7 +3535,7 @@
       }
     },
     "espn_401885015": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3543,7 +3543,7 @@
       }
     },
     "espn_401885012": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
