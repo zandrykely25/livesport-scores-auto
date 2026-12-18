@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T20:06:29.329730+03:00",
+  "updated_at": "2026-12-18T20:09:27.841183+03:00",
   "matches": [
     {
       "id": "espn_401937565",
       "competition": "Coupe de France",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401937562",
       "competition": "Coupe de France",
-      "status": "2'",
+      "status": "5'",
       "statusType": "live",
       "home": {
         "name": "Nimes",
@@ -35,14 +35,14 @@
         "score": 0
       },
       "scorersHome": [
-        "Najib Bennour 1'"
+        "Charif Benhamza 1'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937597",
       "competition": "Coupe de France",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Stade de Reims",
