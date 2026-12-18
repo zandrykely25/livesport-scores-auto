@@ -3405,17 +3405,23 @@
     "espn_401875478": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ESSAKKATI_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T22:03:46.742653+03:00"
+        "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
+        "g_ESSAKKATI_1_0": "2026-12-18T22:39:43.245137+03:00"
       }
     },
     "espn_401876078": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BOON_0_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T22:03:46.742653+03:00"
+        "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
+        "g_BOON_0_0": "2026-12-18T22:39:43.245137+03:00"
       }
     },
     "espn_401876076": {
@@ -3499,7 +3505,7 @@
       }
     },
     "espn_401899484": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_BERTI_0_1"
