@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T22:03:48.486576+03:00",
+  "updated_at": "2026-12-18T22:06:34.047851+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -67,11 +67,15 @@
         "Ange Tia 57'",
         "Papus Naser Ouattara 77'",
         "Theo Leoni (P) 93'",
-        "Sambou Soumano (P) 95'"
+        "Sambou Soumano (P) 95'",
+        "Jean Mambuku (P) 97'",
+        "John Finn (P) 98'"
       ],
       "scorersAway": [
         "Malik Tchokounte 5'",
-        "Issiaka Kazamoko 71'"
+        "Issiaka Kazamoko 71'",
+        "Zakary Lamgahez (P) 96'",
+        "Joël Viana (P) 98'"
       ]
     }
   ]
