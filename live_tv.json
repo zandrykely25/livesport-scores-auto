@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T21:57:29.751227+03:00",
+  "updated_at": "2026-12-18T22:01:21.725216+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "68'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401937562",
       "competition": "Coupe de France",
-      "status": "90'+6'",
+      "status": "97'",
       "statusType": "live",
       "home": {
         "name": "Nimes",
