@@ -3561,15 +3561,18 @@
       }
     },
     "espn_401888363": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ORBAN_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T20:03:59.273342+03:00"
+        "kickoff_time": "2026-12-18T20:03:59.273342+03:00",
+        "g_ORBAN_1_0": "2026-12-18T20:09:37.456953+03:00"
       }
     },
     "espn_401888219": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3580,11 +3583,13 @@
       "lineup": false,
       "ht": false,
       "goals": [
-        "g_BENNOUR_1_0"
+        "g_BENNOUR_1_0",
+        "g_BENHAMZA_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T20:06:29.079671+03:00",
-        "g_BENNOUR_1_0": "2026-12-18T20:06:29.079671+03:00"
+        "g_BENNOUR_1_0": "2026-12-18T20:06:29.079671+03:00",
+        "g_BENHAMZA_1_0": "2026-12-18T20:09:37.456953+03:00"
       }
     }
   }
