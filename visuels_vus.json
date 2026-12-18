@@ -3128,7 +3128,7 @@
     },
     "espn_401875479": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SCHUPPEN_0_1",
         "g_SCHUPPEN_0_2"
@@ -3142,7 +3142,7 @@
     },
     "espn_401876075": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SOUMANO_1_0"
       ],
@@ -3158,7 +3158,8 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:01:26.393177+03:00",
-        "g_BOUZOK_1_0": "2026-12-18T22:51:28.925589+03:00"
+        "g_BOUZOK_1_0": "2026-12-18T22:51:28.925589+03:00",
+        "ht_time": "2026-12-18T22:54:27.548882+03:00"
       }
     },
     "espn_401875503": {
@@ -3189,7 +3190,7 @@
     },
     "espn_401876073": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NIEMEIJER_1_0"
       ],
@@ -3201,7 +3202,7 @@
     },
     "espn_401875478": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ESSAKKATI_1_0"
       ],
@@ -3213,7 +3214,7 @@
     },
     "espn_401876078": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BOON_0_0",
         "g_BOON_0_1"
@@ -3227,7 +3228,7 @@
     },
     "espn_401876076": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LEEUWEN_1_0",
         "g_LEEUWEN_2_0",
@@ -3337,7 +3338,7 @@
       }
     },
     "espn_401874996": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3345,7 +3346,7 @@
       }
     },
     "espn_401937571": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_KOUAMÉ_1_0"
@@ -3380,7 +3381,7 @@
       }
     },
     "espn_401878914": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3396,7 +3397,7 @@
       }
     },
     "espn_401889146": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3404,7 +3405,7 @@
       }
     },
     "espn_401937569": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
