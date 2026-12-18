@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-12-18T22:09:28.642268+03:00",
+  "updated_at": "2026-12-18T22:12:30.472374+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Lazio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
         "score": 6
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Antonio Raimondo (P) 82'"
+      ],
       "scorersAway": [
         "Fisayo Dele-Bashiru 29'",
         "Gustav Isaksen 44'",
@@ -43,11 +45,15 @@
       },
       "scorersHome": [
         "Charif Benhamza 1'",
-        "Vincent Pires (P) 94'"
+        "Vincent Pires (P) 94'",
+        "Karim Tlili (P) 95'",
+        "Charif Benhamza (P) 97'"
       ],
       "scorersAway": [
         "Raphael Gerbeaud 56'",
-        "Raphael Gerbeaud (P) 93'"
+        "Raphael Gerbeaud (P) 93'",
+        "Christ-Samuel Manassé Dié (P) 94'",
+        "Yanis Hadjem (P) 96'"
       ]
     }
   ]
