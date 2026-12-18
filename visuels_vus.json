@@ -3209,7 +3209,8 @@
         "g_LEEUWEN_3_0",
         "g_STOKKERS_3_0",
         "g_LEEUWEN_4_0",
-        "g_STOKKERS_4_0"
+        "g_STOKKERS_4_0",
+        "g_PLAS_4_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
@@ -3410,19 +3411,26 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_ODZOUMO_1_0"
+        "g_ODZOUMO_1_0",
+        "g_ODZOUMO_2_0",
+        "g_GUILLAUME_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:48:34.725804+03:00",
-        "g_ODZOUMO_1_0": "2026-12-18T22:58:05.199964+03:00"
+        "g_ODZOUMO_1_0": "2026-12-18T22:58:05.199964+03:00",
+        "g_ODZOUMO_2_0": "2026-12-18T23:27:23.614729+03:00",
+        "g_GUILLAUME_2_0": "2026-12-18T23:27:23.614729+03:00"
       }
     },
     "espn_401878914": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_NARH_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T22:48:34.725804+03:00"
+        "kickoff_time": "2026-12-18T22:48:34.725804+03:00",
+        "g_NARH_1_0": "2026-12-18T23:27:23.614729+03:00"
       }
     },
     "espn_401880057": {
