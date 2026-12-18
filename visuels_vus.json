@@ -3392,12 +3392,16 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_TODOROV_1_0"
+        "g_TODOROV_1_0",
+        "g_TODOROV_1_1",
+        "g_TIFFONEY_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:31:00.774118+03:00",
         "g_TODOROV_1_0": "2026-12-18T23:18:27.717648+03:00",
-        "ht_time": "2026-12-18T23:24:31.960831+03:00"
+        "ht_time": "2026-12-18T23:24:31.960831+03:00",
+        "g_TODOROV_1_1": "2026-12-19T00:18:32.652644+03:00",
+        "g_TIFFONEY_1_1": "2026-12-19T00:18:32.652644+03:00"
       }
     },
     "espn_401884700": {
@@ -3590,7 +3594,8 @@
         "g_JENSEN_1_5",
         "g_KONÉ_1_5",
         "g_BERNARDEAU_1_5",
-        "g_AIYEGUN_1_5"
+        "g_AIYEGUN_1_5",
+        "g_LAVIGNETTE_1_5"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:48:34.725804+03:00",
@@ -3704,7 +3709,8 @@
       "ht": true,
       "goals": [
         "g_WHITWELL_1_0",
-        "g_WHITWELL_2_0"
+        "g_WHITWELL_2_0",
+        "g_NZINGOULA_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T23:10:22.394249+03:00",
