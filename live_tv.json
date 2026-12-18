@@ -1,36 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:36:30.165180+03:00",
+  "updated_at": "2026-12-19T00:39:25.641274+03:00",
   "matches": [
-    {
-      "id": "espn_401874996",
-      "competition": "Italian Serie A",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Lecce",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Internazionale",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "score": 5
-      },
-      "scorersHome": [
-        "Willem Geubbels 55'"
-      ],
-      "scorersAway": [
-        "Pio Esposito 15'",
-        "Nicolò Barella 17'",
-        "Nicolò Barella 43'",
-        "Marcus Thuram 64'",
-        "Ange-Yoan Bonny 83'"
-      ]
-    },
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "90'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -50,83 +24,9 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401937571",
-      "competition": "Coupe de France",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Clermont Foot",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
-        "score": 5
-      },
-      "away": {
-        "name": "Red Star FC 93",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Rominigue Kouamé 2'",
-        "Abdellah Baallal 45'+1'",
-        "Ibrahim Coulibaly 48'",
-        "Abdellah Baallal 55'",
-        "Enzo Cantero 89'"
-      ],
-      "scorersAway": [
-        "Kévin Cabral 70'"
-      ]
-    },
-    {
-      "id": "espn_401937579",
-      "competition": "Coupe de France",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Stade Bordelais",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "Lorient",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-        "score": 5
-      },
-      "scorersHome": [
-        "Robin Lavignette 70'"
-      ],
-      "scorersAway": [
-        "Isak Jensen 22'",
-        "Mamadou Koné 30'",
-        "Mamadou Koné 42'",
-        "Gabin Bernardeau 62'",
-        "Tosin Aiyegun 68'"
-      ]
-    },
-    {
-      "id": "espn_401937593",
-      "competition": "Coupe de France",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Versailles 78",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
-        "score": 3
-      },
-      "away": {
-        "name": "Nantes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Cedric Odzoumo 11'",
-        "Shelton Guillaume 41'",
-        "Maxime Dupé (CSC) 64'"
-      ],
-      "scorersAway": []
-    },
-    {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "78'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
