@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:36:29.372331+03:00",
+  "updated_at": "2026-12-18T23:39:28.809393+03:00",
   "matches": [
     {
       "id": "espn_401874996",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -151,7 +151,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "35'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
