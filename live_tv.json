@@ -1,37 +1,15 @@
 {
-  "updated_at": "2026-12-19T00:39:25.641274+03:00",
+  "updated_at": "2026-12-19T00:42:46.087322+03:00",
   "matches": [
-    {
-      "id": "espn_401937569",
-      "competition": "Coupe de France",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Bayonne",
-        "logo": "",
-        "score": 3
-      },
-      "away": {
-        "name": "Angers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Mario Fortunato 50'",
-        "Youssouf Koné 78'",
-        "Mehdi Nfati 88'"
-      ],
-      "scorersAway": []
-    },
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "81'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Saint-Étienne",
