@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T22:15:52.746163+03:00",
+  "updated_at": "2026-12-18T22:18:28.045452+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -17,7 +17,8 @@
         "score": 6
       },
       "scorersHome": [
-        "Antonio Raimondo (P) 82'"
+        "Antonio Raimondo (P) 82'",
+        "Romano Schmid 86'"
       ],
       "scorersAway": [
         "Fisayo Dele-Bashiru 29'",
@@ -49,7 +50,9 @@
         "Karim Tlili (P) 95'",
         "Charif Benhamza (P) 97'",
         "Evrald Loubacky (P) 98'",
-        "Clément Depres (P) 100'"
+        "Clément Depres (P) 100'",
+        "Ansoumana Dansokho (P) 102'",
+        "Pierre Mbemba (P) 103'"
       ],
       "scorersAway": [
         "Raphael Gerbeaud 56'",
@@ -57,7 +60,9 @@
         "Christ-Samuel Manassé Dié (P) 94'",
         "Yanis Hadjem (P) 96'",
         "Cédric Goncalves (P) 97'",
-        "Brice Oggad (P) 99'"
+        "Brice Oggad (P) 99'",
+        "Houssen Abderrahmane (P) 101'",
+        "Loup Hervieu (P) 102'"
       ]
     }
   ]
