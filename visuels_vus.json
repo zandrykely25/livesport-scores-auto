@@ -3159,7 +3159,8 @@
         "g_N'DJOLI_0_2",
         "g_WIERIK_0_2",
         "g_N'DJOLI_0_3",
-        "g_WIERIK_0_3"
+        "g_WIERIK_0_3",
+        "g_VICENTE_0_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
@@ -3232,7 +3233,8 @@
         "g_PLAS_4_0",
         "g_LEEUWEN_5_0",
         "g_STOKKERS_5_0",
-        "g_PLAS_5_0"
+        "g_PLAS_5_0",
+        "g_CASTILLO_5_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:03:46.742653+03:00",
@@ -3301,7 +3303,10 @@
         "g_HINOKE_1_2",
         "g_DUMONT_1_3",
         "g_VENNE_1_3",
-        "g_HINOKE_1_3"
+        "g_HINOKE_1_3",
+        "g_DUMONT_1_4",
+        "g_VENNE_1_4",
+        "g_HINOKE_1_4"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:06:28.808799+03:00",
@@ -3314,7 +3319,11 @@
         "ht_time": "2026-12-18T22:51:28.925589+03:00",
         "g_DUMONT_1_3": "2026-12-18T23:18:27.717648+03:00",
         "g_VENNE_1_3": "2026-12-18T23:18:27.717648+03:00",
-        "g_HINOKE_1_3": "2026-12-18T23:18:27.717648+03:00"
+        "g_HINOKE_1_3": "2026-12-18T23:18:27.717648+03:00",
+        "g_DUMONT_1_4": "2026-12-18T23:39:27.193589+03:00",
+        "g_VENNE_1_4": "2026-12-18T23:39:27.193589+03:00",
+        "g_HINOKE_1_4": "2026-12-18T23:39:27.193589+03:00",
+        "g_LANNOY_1_4": "2026-12-18T23:39:27.193589+03:00"
       }
     },
     "espn_401878503": {
@@ -3405,7 +3414,7 @@
     },
     "espn_401937581": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NANASI_0_2",
         "g_GODO_0_2",
@@ -3431,7 +3440,7 @@
     },
     "espn_401937579": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JENSEN_0_1",
         "g_JENSEN_0_2",
@@ -3451,7 +3460,7 @@
     },
     "espn_401937593": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ODZOUMO_1_0",
         "g_ODZOUMO_2_0",
@@ -3467,7 +3476,7 @@
     },
     "espn_401878914": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NARH_1_0"
       ],
@@ -3479,7 +3488,7 @@
     },
     "espn_401880057": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-18T22:48:34.725804+03:00",
@@ -3488,7 +3497,7 @@
     },
     "espn_401889146": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_TWAMLEY_0_1"
       ],
