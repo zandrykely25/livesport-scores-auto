@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:21:29.213473+03:00",
+  "updated_at": "2026-12-18T21:24:29.835449+03:00",
   "matches": [
     {
       "id": "espn_401875016",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401937565",
       "competition": "Coupe de France",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401937562",
       "competition": "Coupe de France",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Nimes",
@@ -67,7 +67,7 @@
     {
       "id": "espn_401937597",
       "competition": "Coupe de France",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Stade de Reims",
