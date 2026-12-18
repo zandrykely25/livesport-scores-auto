@@ -14,15 +14,6 @@
     "2026-12-18"
   ],
   "matchs": {
-    "espn_401882435": {
-      "lineup": true,
-      "ht": true,
-      "goals": [],
-      "seen_at": {
-        "kickoff_time": "2026-12-13T19:33:22.320106+03:00",
-        "ht_time": "2026-12-13T20:18:22.361102+03:00"
-      }
-    },
     "espn_401874761": {
       "lineup": true,
       "ht": true,
@@ -3551,15 +3542,18 @@
       }
     },
     "espn_401937597": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_TCHOKOUNTE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-18T20:01:13.224392+03:00"
+        "kickoff_time": "2026-12-18T20:01:13.224392+03:00",
+        "g_TCHOKOUNTE_0_1": "2026-12-18T20:06:29.079671+03:00"
       }
     },
     "espn_401937565": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3580,6 +3574,17 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-18T20:03:59.273342+03:00"
+      }
+    },
+    "espn_401937562": {
+      "lineup": false,
+      "ht": false,
+      "goals": [
+        "g_BENNOUR_1_0"
+      ],
+      "seen_at": {
+        "kickoff_time": "2026-12-18T20:06:29.079671+03:00",
+        "g_BENNOUR_1_0": "2026-12-18T20:06:29.079671+03:00"
       }
     }
   }
