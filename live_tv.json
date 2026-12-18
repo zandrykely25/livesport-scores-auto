@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:18:29.721754+03:00",
+  "updated_at": "2026-12-19T00:21:24.608142+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -70,7 +70,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -95,7 +95,7 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Oberlauterbach",
@@ -121,7 +121,7 @@
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -147,7 +147,7 @@
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -169,7 +169,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "59'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
