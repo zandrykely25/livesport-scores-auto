@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:27:24.024846+03:00",
+  "updated_at": "2026-12-19T00:31:17.088586+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -14,7 +14,7 @@
       "away": {
         "name": "Internazionale",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [
         "Willem Geubbels 55'"
@@ -23,13 +23,14 @@
         "Pio Esposito 15'",
         "Nicolò Barella 17'",
         "Nicolò Barella 43'",
-        "Marcus Thuram 64'"
+        "Marcus Thuram 64'",
+        "Ange-Yoan Bonny 83'"
       ]
     },
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "81'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -50,7 +51,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "83'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -75,7 +76,7 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Oberlauterbach",
@@ -102,7 +103,7 @@
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -128,7 +129,7 @@
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "84'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -150,7 +151,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "69'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
