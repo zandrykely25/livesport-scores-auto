@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T23:48:30.744260+03:00",
+  "updated_at": "2026-12-18T23:51:26.069277+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Lecce",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -64,8 +64,8 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Clermont Foot",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
@@ -85,7 +85,7 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Oberlauterbach",
@@ -108,8 +108,8 @@
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
         "logo": "",
@@ -130,8 +130,8 @@
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Versailles 78",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
@@ -151,8 +151,8 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Pontarlier",
         "logo": "",
