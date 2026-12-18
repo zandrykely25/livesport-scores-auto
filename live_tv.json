@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:03:25.188050+03:00",
+  "updated_at": "2026-12-19T00:09:25.100838+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "58'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -28,7 +28,7 @@
     {
       "id": "espn_401884700",
       "competition": "German Bundesliga",
-      "status": "73'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Bayern Munich",
@@ -49,7 +49,7 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "56'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -69,7 +69,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "60'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -92,7 +92,7 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "62'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Oberlauterbach",
@@ -111,13 +111,14 @@
         "Jacobo Ortega Conde 29'",
         "Sebastian Nanasi 36'",
         "Jacobo Ortega Conde 55'",
-        "Jacobo Ortega Conde 60'"
+        "Jacobo Ortega Conde 60'",
+        "Jacobo Ortega Conde 67'"
       ]
     },
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "58'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -127,24 +128,25 @@
       "away": {
         "name": "Lorient",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [],
       "scorersAway": [
         "Isak Jensen 22'",
         "Mamadou Koné 30'",
-        "Mamadou Koné 42'"
+        "Mamadou Koné 42'",
+        "Gabin Bernardeau 62'"
       ]
     },
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "59'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Nantes",
@@ -153,15 +155,16 @@
       },
       "scorersHome": [
         "Cedric Odzoumo 11'",
-        "Shelton Guillaume 41'"
+        "Shelton Guillaume 41'",
+        "Maxime Dupé (CSC) 64'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "51'",
+      "statusType": "live",
       "home": {
         "name": "Pontarlier",
         "logo": "",
