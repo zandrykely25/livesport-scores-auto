@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T23:27:33.781943+03:00",
+  "updated_at": "2026-12-18T23:31:07.227545+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "40'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -14,12 +14,13 @@
       "away": {
         "name": "Internazionale",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Pio Esposito 15'",
-        "Nicolò Barella 17'"
+        "Nicolò Barella 17'",
+        "Nicolò Barella 43'"
       ]
     },
     {
@@ -45,7 +46,7 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "39'",
+      "status": "43'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -63,7 +64,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -83,8 +84,8 @@
     {
       "id": "espn_401937581",
       "competition": "Coupe de France",
-      "status": "42'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Oberlauterbach",
         "logo": "",
@@ -106,7 +107,7 @@
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -116,18 +117,19 @@
       "away": {
         "name": "Lorient",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [],
       "scorersAway": [
         "Isak Jensen 22'",
-        "Mamadou Koné 30'"
+        "Mamadou Koné 30'",
+        "Mamadou Koné 42'"
       ]
     },
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -148,7 +150,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
