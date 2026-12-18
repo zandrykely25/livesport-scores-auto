@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:31:17.088586+03:00",
+  "updated_at": "2026-12-19T00:33:27.584326+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "86'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -30,7 +30,7 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "84'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
@@ -51,7 +51,7 @@
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
@@ -74,36 +74,9 @@
       ]
     },
     {
-      "id": "espn_401937581",
-      "competition": "Coupe de France",
-      "status": "89'",
-      "statusType": "live",
-      "home": {
-        "name": "Oberlauterbach",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Strasbourg",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-        "score": 8
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Sebastian Nanasi (P) 19'",
-        "Martial Godo 23'",
-        "Jacobo Ortega Conde 29'",
-        "Sebastian Nanasi 36'",
-        "Jacobo Ortega Conde 55'",
-        "Jacobo Ortega Conde 60'",
-        "Jacobo Ortega Conde 67'",
-        "Yoann Becker 85'"
-      ]
-    },
-    {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -129,7 +102,7 @@
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "88'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -151,7 +124,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "72'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
