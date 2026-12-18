@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T21:54:28.519843+03:00",
+  "updated_at": "2026-12-18T21:57:29.751227+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -14,7 +14,7 @@
       "away": {
         "name": "Lazio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "score": 5
+        "score": 6
       },
       "scorersHome": [],
       "scorersAway": [
@@ -29,7 +29,7 @@
     {
       "id": "espn_401937562",
       "competition": "Coupe de France",
-      "status": "90'+4'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Nimes",
@@ -51,7 +51,7 @@
     {
       "id": "espn_401937597",
       "competition": "Coupe de France",
-      "status": "90'+6'",
+      "status": "96'",
       "statusType": "live",
       "home": {
         "name": "Stade de Reims",
