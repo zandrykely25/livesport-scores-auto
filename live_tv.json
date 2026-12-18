@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T00:33:27.584326+03:00",
+  "updated_at": "2026-12-19T00:36:30.165180+03:00",
   "matches": [
     {
       "id": "espn_401874996",
       "competition": "Italian Serie A",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Lecce",
@@ -30,12 +30,12 @@
     {
       "id": "espn_401937569",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Bayonne",
         "logo": "",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Angers",
@@ -44,19 +44,20 @@
       },
       "scorersHome": [
         "Mario Fortunato 50'",
-        "Youssouf Koné 78'"
+        "Youssouf Koné 78'",
+        "Mehdi Nfati 88'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937571",
       "competition": "Coupe de France",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Clermont Foot",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
-        "score": 4
+        "score": 5
       },
       "away": {
         "name": "Red Star FC 93",
@@ -67,7 +68,8 @@
         "Rominigue Kouamé 2'",
         "Abdellah Baallal 45'+1'",
         "Ibrahim Coulibaly 48'",
-        "Abdellah Baallal 55'"
+        "Abdellah Baallal 55'",
+        "Enzo Cantero 89'"
       ],
       "scorersAway": [
         "Kévin Cabral 70'"
@@ -76,7 +78,7 @@
     {
       "id": "espn_401937579",
       "competition": "Coupe de France",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Stade Bordelais",
@@ -102,7 +104,7 @@
     {
       "id": "espn_401937593",
       "competition": "Coupe de France",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Versailles 78",
@@ -124,7 +126,7 @@
     {
       "id": "espn_401937563",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "78'",
       "statusType": "live",
       "home": {
         "name": "Pontarlier",
