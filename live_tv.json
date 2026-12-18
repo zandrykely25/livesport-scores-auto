@@ -1,28 +1,4 @@
 {
-  "updated_at": "2026-12-19T00:54:29.870341+03:00",
-  "matches": [
-    {
-      "id": "espn_401937563",
-      "competition": "Coupe de France",
-      "status": "90'+6'",
-      "statusType": "live",
-      "home": {
-        "name": "Pontarlier",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "Saint-Étienne",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Valentin Helfer-Lebert 84'"
-      ],
-      "scorersAway": [
-        "Ben Old 45'",
-        "Ben Old 85'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-19T00:57:27.151465+03:00",
+  "matches": []
 }
