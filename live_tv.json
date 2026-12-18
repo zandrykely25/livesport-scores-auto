@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T22:06:34.047851+03:00",
+  "updated_at": "2026-12-18T22:09:28.642268+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -42,40 +42,12 @@
         "score": 1
       },
       "scorersHome": [
-        "Charif Benhamza 1'"
+        "Charif Benhamza 1'",
+        "Vincent Pires (P) 94'"
       ],
       "scorersAway": [
-        "Raphael Gerbeaud 56'"
-      ]
-    },
-    {
-      "id": "espn_401937597",
-      "competition": "Coupe de France",
-      "status": "96'",
-      "statusType": "live",
-      "home": {
-        "name": "Stade de Reims",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Rouen",
-        "logo": "",
-        "score": 2
-      },
-      "scorersHome": [
-        "Ange Tia 57'",
-        "Papus Naser Ouattara 77'",
-        "Theo Leoni (P) 93'",
-        "Sambou Soumano (P) 95'",
-        "Jean Mambuku (P) 97'",
-        "John Finn (P) 98'"
-      ],
-      "scorersAway": [
-        "Malik Tchokounte 5'",
-        "Issiaka Kazamoko 71'",
-        "Zakary Lamgahez (P) 96'",
-        "Joël Viana (P) 98'"
+        "Raphael Gerbeaud 56'",
+        "Raphael Gerbeaud (P) 93'"
       ]
     }
   ]
