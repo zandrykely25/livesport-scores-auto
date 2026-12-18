@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T21:09:30.385786+03:00",
+  "updated_at": "2026-12-18T21:12:30.909798+03:00",
   "matches": [
     {
       "id": "espn_401875016",
       "competition": "Italian Serie A",
-      "status": "37'",
+      "status": "40'",
       "statusType": "live",
       "home": {
         "name": "Frosinone",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401937565",
       "competition": "Coupe de France",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Nice",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401937562",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Nimes",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401937597",
       "competition": "Coupe de France",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Stade de Reims",
