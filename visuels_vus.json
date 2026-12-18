@@ -3716,7 +3716,7 @@
       }
     },
     "espn_401900849": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_MILLOT_0_1"
