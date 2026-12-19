@@ -3634,12 +3634,14 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_NKUNKU_1_0"
+        "g_NKUNKU_1_0",
+        "g_NKUNKU_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:33:27.014357+03:00",
         "g_NKUNKU_1_0": "2026-12-19T20:42:29.067681+03:00",
-        "ht_time": "2026-12-19T21:21:26.117136+03:00"
+        "ht_time": "2026-12-19T21:21:26.117136+03:00",
+        "g_NKUNKU_2_0": "2026-12-19T22:16:08.704728+03:00"
       }
     },
     "espn_401896708": {
@@ -3647,7 +3649,8 @@
       "ht": true,
       "goals": [
         "g_SANTAMARIA_0_1",
-        "g_SANTAMARIA_0_2"
+        "g_SANTAMARIA_0_2",
+        "g_ZIVKOVIC_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:33:27.014357+03:00",
@@ -3692,7 +3695,8 @@
       "ht": true,
       "goals": [
         "g_OFORI_0_1",
-        "g_OFORI_1_1"
+        "g_OFORI_1_1",
+        "g_SAGAL_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T21:03:29.544614+03:00",
