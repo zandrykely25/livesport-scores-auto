@@ -3624,7 +3624,7 @@
     },
     "espn_401880060": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BROWNLIE_1_0",
         "g_BROWNLIE_2_0",
@@ -3685,7 +3685,7 @@
     },
     "espn_401880053": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JOHNSON_1_1",
         "g_SANTOS_1_1"
