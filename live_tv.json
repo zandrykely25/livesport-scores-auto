@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T20:45:53.845255+03:00",
+  "updated_at": "2026-12-19T20:48:31.769694+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "15'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "45'",
+      "status": "45'+2'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -84,8 +84,8 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Chateaubriant",
         "logo": "",
@@ -102,8 +102,8 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Lannion",
         "logo": "",
@@ -120,8 +120,8 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Racing Club de France",
         "logo": "",
@@ -138,8 +138,8 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "St Paul en Jarez",
         "logo": "",
@@ -160,8 +160,8 @@
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Union Cosnoise",
         "logo": "",
