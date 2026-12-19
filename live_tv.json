@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:31:19.362724+03:00",
+  "updated_at": "2026-12-19T19:33:40.274384+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "68'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "68'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -62,7 +62,7 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "54'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -97,18 +97,21 @@
       },
       "scorersHome": [
         "Théo Braillon 49'",
-        "Florian Raspentino (P) 94'"
+        "Florian Raspentino (P) 94'",
+        "Davis Abanda Mfomo (P) 96'"
       ],
       "scorersAway": [
         "Clément Billemaz 18'",
         "Antoine Larose (P) 91'",
-        "Thibault Rambaud (P) 92'"
+        "Thibault Rambaud (P) 92'",
+        "Pascal Mozie (P) 95'",
+        "Adam Yahi (P) 97'"
       ]
     },
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "90'+4'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
