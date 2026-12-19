@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T23:27:29.816354+03:00",
+  "updated_at": "2026-12-19T23:31:05.066090+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401874813",
       "competition": "Italian Serie A",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
@@ -35,17 +35,18 @@
       "away": {
         "name": "Juventus",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Randal Kolo Muani 18'"
+        "Randal Kolo Muani 18'",
+        "Nick Woltemade (P) 42'"
       ]
     },
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "28'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pierre Milizac",
