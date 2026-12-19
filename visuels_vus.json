@@ -3738,13 +3738,16 @@
     "espn_401892121": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BAYLISS_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T07:01:07.135614+03:00"
+        "kickoff_time": "2026-12-19T07:01:07.135614+03:00",
+        "g_BAYLISS_0_1": "2026-12-19T07:09:28.737881+03:00"
       }
     },
     "espn_401877501": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3752,7 +3755,7 @@
       }
     },
     "espn_401877498": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
