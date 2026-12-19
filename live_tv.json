@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T23:45:53.082888+03:00",
+  "updated_at": "2026-12-19T23:48:34.033453+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "41'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -46,8 +46,8 @@
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Saint-Pierre Milizac",
         "logo": "",
