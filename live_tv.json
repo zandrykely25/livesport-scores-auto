@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T16:54:31.594339+03:00",
+  "updated_at": "2026-12-19T16:57:26.158577+03:00",
   "matches": [
     {
       "id": "espn_401879203",
       "competition": "English Premier League",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -44,26 +44,6 @@
       "scorersHome": [
         "Robbie Ure 14'",
         "Rubén Vargas 34'"
-      ],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401937598",
-      "competition": "Coupe de France",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Les Ulis",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "St-Ouen L'Aumone",
-        "logo": "",
-        "score": 0
-      },
-      "scorersHome": [
-        "Coumada Dole 2'"
       ],
       "scorersAway": []
     }
