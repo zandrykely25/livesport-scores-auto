@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T16:42:31.825781+03:00",
+  "updated_at": "2026-12-19T16:45:46.402407+03:00",
   "matches": [
     {
       "id": "espn_401879203",
       "competition": "English Premier League",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -28,7 +28,7 @@
     {
       "id": "espn_401882758",
       "competition": "Spanish LALIGA",
-      "status": "41'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Sevilla",
@@ -49,7 +49,7 @@
     {
       "id": "espn_401937598",
       "competition": "Coupe de France",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Les Ulis",
