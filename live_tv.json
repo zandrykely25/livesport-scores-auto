@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T15:48:32.410761+03:00",
+  "updated_at": "2026-12-19T15:51:35.783656+03:00",
   "matches": [
     {
       "id": "espn_401879203",
       "competition": "English Premier League",
-      "status": "19'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -24,8 +24,8 @@
     {
       "id": "espn_401937598",
       "competition": "Coupe de France",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Les Ulis",
         "logo": "",
