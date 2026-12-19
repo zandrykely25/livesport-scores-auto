@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T00:27:25.807300+03:00",
+  "updated_at": "2026-12-20T00:31:00.968097+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "60'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401874813",
       "competition": "Italian Serie A",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "69'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pierre Milizac",
