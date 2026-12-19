@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:45:49.442235+03:00",
+  "updated_at": "2026-12-19T19:48:29.666099+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "89'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -14,17 +14,19 @@
       "away": {
         "name": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "António Silva 45'+1'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Tatsuhiro Sakamoto 89'"
+      ]
     },
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "82'",
+      "status": "84'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -44,7 +46,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "83'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -65,7 +67,7 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "69'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
