@@ -15,18 +15,6 @@
     "2026-12-19"
   ],
   "matchs": {
-    "espn_401938086": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_NOUREDDINE_1_0"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-15T21:03:22.957576+03:00",
-        "ht_time": "2026-12-15T21:48:24.124818+03:00",
-        "g_NOUREDDINE_1_0": "2026-12-15T22:42:23.899227+03:00"
-      }
-    },
     "espn_401938071": {
       "lineup": true,
       "ht": true,
@@ -3709,6 +3697,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:01:22.562776+03:00"
+      }
+    },
+    "espn_401937598": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-19T15:03:35.434448+03:00"
       }
     }
   }
