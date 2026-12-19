@@ -3657,7 +3657,7 @@
       }
     },
     "espn_401937567": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3665,11 +3665,14 @@
       }
     },
     "espn_401937561": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_RIVIÈRE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T17:36:30.539813+03:00"
+        "kickoff_time": "2026-12-19T17:36:30.539813+03:00",
+        "g_RIVIÈRE_0_1": "2026-12-19T17:39:24.045171+03:00"
       }
     }
   }
