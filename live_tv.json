@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-19T21:03:29.718601+03:00",
+  "updated_at": "2026-12-19T21:09:25.612044+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Tottenham Hotspur",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Cody Gakpo 37'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "32'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -32,21 +34,22 @@
       "away": {
         "name": "Villarreal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Aimar Oroz 5'"
       ],
       "scorersAway": [
         "Carlos Romero 8'",
-        "Georges Mikautadze 31'"
+        "Georges Mikautadze 31'",
+        "Georges Mikautadze 35'"
       ]
     },
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "AC Milan",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -65,7 +68,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "33'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -85,8 +88,8 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "49'",
+      "statusType": "live",
       "home": {
         "name": "Chateaubriant",
         "logo": "",
@@ -103,7 +106,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "46'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -121,8 +124,8 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "52'",
+      "statusType": "live",
       "home": {
         "name": "Racing Club de France",
         "logo": "",
@@ -139,7 +142,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "47'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -149,20 +152,21 @@
       "away": {
         "name": "Troyes",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": 3
+        "score": 5
       },
       "scorersHome": [],
       "scorersAway": [
         "Lucas Maronnier 12'",
         "Hugo Picard 13'",
         "Christ Batola 41'",
-        "Idrissa Soukouna 47'"
+        "Idrissa Soukouna 47'",
+        "Idrissa Soukouna 51'"
       ]
     },
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "54'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
