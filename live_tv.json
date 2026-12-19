@@ -1,29 +1,4 @@
 {
-  "updated_at": "2026-12-19T22:27:43.845426+03:00",
-  "matches": [
-    {
-      "id": "espn_401882760",
-      "competition": "Spanish LALIGA",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Osasuna",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Villarreal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Aimar Oroz 5'"
-      ],
-      "scorersAway": [
-        "Carlos Romero 8'",
-        "Georges Mikautadze 31'",
-        "Georges Mikautadze 35'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-19T22:31:02.302115+03:00",
+  "matches": []
 }
