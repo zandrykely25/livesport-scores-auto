@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T22:24:28.782323+03:00",
+  "updated_at": "2026-12-19T22:27:43.845426+03:00",
   "matches": [
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "90'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
