@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T00:15:53.227863+03:00",
+  "updated_at": "2026-12-20T00:24:28.257429+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "49'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Real Sociedad",
@@ -18,14 +18,15 @@
       },
       "scorersHome": [
         "Raphinha 1'",
-        "Raphinha 5'"
+        "Raphinha 5'",
+        "João Cancelo 51'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401874813",
       "competition": "Italian Serie A",
-      "status": "71'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
@@ -46,7 +47,7 @@
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "58'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pierre Milizac",
