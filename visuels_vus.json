@@ -3456,7 +3456,7 @@
       }
     },
     "espn_401883084": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3464,7 +3464,7 @@
       }
     },
     "espn_401882285": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3472,7 +3472,7 @@
       }
     },
     "espn_401879200": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3480,15 +3480,18 @@
       }
     },
     "espn_401882760": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_OROZ_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T20:33:27.014357+03:00"
+        "kickoff_time": "2026-12-19T20:33:27.014357+03:00",
+        "g_OROZ_1_0": "2026-12-19T20:36:53.386918+03:00"
       }
     },
     "espn_401884699": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3496,7 +3499,7 @@
       }
     },
     "espn_401896708": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
