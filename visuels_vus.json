@@ -3556,7 +3556,12 @@
         "g_COLWILL_1_3",
         "g_BALLARD_1_3",
         "g_MOYLAN_1_3",
-        "g_TURNBULL_1_3"
+        "g_TURNBULL_1_3",
+        "g_COLWILL_1_4",
+        "g_BALLARD_1_4",
+        "g_MOYLAN_1_4",
+        "g_TURNBULL_1_4",
+        "g_SALECH_1_4"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:31:08.826325+03:00",
@@ -3570,7 +3575,12 @@
         "g_COLWILL_1_3": "2026-12-19T16:48:31.094847+03:00",
         "g_BALLARD_1_3": "2026-12-19T16:48:31.094847+03:00",
         "g_MOYLAN_1_3": "2026-12-19T16:48:31.094847+03:00",
-        "g_TURNBULL_1_3": "2026-12-19T16:48:31.094847+03:00"
+        "g_TURNBULL_1_3": "2026-12-19T16:48:31.094847+03:00",
+        "g_COLWILL_1_4": "2026-12-19T17:09:24.699543+03:00",
+        "g_BALLARD_1_4": "2026-12-19T17:09:24.699543+03:00",
+        "g_MOYLAN_1_4": "2026-12-19T17:09:24.699543+03:00",
+        "g_TURNBULL_1_4": "2026-12-19T17:09:24.699543+03:00",
+        "g_SALECH_1_4": "2026-12-19T17:09:24.699543+03:00"
       }
     },
     "espn_401880083": {
@@ -3748,7 +3758,7 @@
       }
     },
     "espn_401899488": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3756,7 +3766,7 @@
       }
     },
     "espn_401899487": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3764,7 +3774,7 @@
       }
     },
     "espn_401899483": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3772,7 +3782,7 @@
       }
     },
     "espn_401899481": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3780,7 +3790,7 @@
       }
     },
     "espn_401899482": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
