@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:27:27.607510+03:00",
+  "updated_at": "2026-12-19T21:31:21.405950+03:00",
   "matches": [
     {
       "id": "espn_401879200",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -90,7 +90,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "67'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -108,7 +108,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "70'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -128,7 +128,7 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "70'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -150,7 +150,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "71'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -160,7 +160,7 @@
       "away": {
         "name": "Troyes",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": 6
+        "score": 7
       },
       "scorersHome": [],
       "scorersAway": [
@@ -169,13 +169,14 @@
         "Christ Batola 41'",
         "Idrissa Soukouna 47'",
         "Idrissa Soukouna 51'",
-        "Christ Batola 61'"
+        "Christ Batola 61'",
+        "Christ Batola 75'"
       ]
     },
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "72'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
