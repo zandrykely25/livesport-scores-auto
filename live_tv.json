@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:24:28.412168+03:00",
+  "updated_at": "2026-12-19T16:27:27.736081+03:00",
   "matches": [
     {
       "id": "espn_401879203",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401882758",
       "competition": "Spanish LALIGA",
-      "status": "23'",
+      "status": "25'",
       "statusType": "live",
       "home": {
         "name": "Sevilla",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401937598",
       "competition": "Coupe de France",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Les Ulis",
