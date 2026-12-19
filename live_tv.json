@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:39:24.384230+03:00",
+  "updated_at": "2026-12-19T19:42:46.323859+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "82'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -24,30 +24,32 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Fulham",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Dominic Calvert-Lewin 78'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "76'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Hull City",
@@ -55,14 +57,15 @@
         "score": 0
       },
       "scorersHome": [
-        "Erling Haaland 42'"
+        "Erling Haaland 42'",
+        "Erling Haaland 76'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -96,10 +99,14 @@
         "score": 1
       },
       "scorersHome": [
-        "Carnejy Antoine (P) 90'+2'"
+        "Carnejy Antoine (P) 90'+2'",
+        "Antoine Bernasque (P) 92'",
+        "Mody Doucouré (P) 94'",
+        "Carnejy Antoine (P) 95'"
       ],
       "scorersAway": [
-        "Robin Legendre (P) 45'+1'"
+        "Robin Legendre (P) 45'+1'",
+        "Mamadou Sylla (P) 93'"
       ]
     }
   ]
