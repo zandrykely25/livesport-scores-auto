@@ -3569,12 +3569,13 @@
     },
     "espn_401899488": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SALVEMINI_1_0",
         "g_SALVEMINI_2_0",
         "g_SALVEMINI_2_1",
-        "g_OKEREKE_2_1"
+        "g_OKEREKE_2_1",
+        "g_VURAL_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:03:27.503832+03:00",
@@ -3589,7 +3590,7 @@
     },
     "espn_401899487": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ABIUSO_1_0"
       ],
@@ -3601,7 +3602,7 @@
     },
     "espn_401899483": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NARDO_1_0"
       ],
@@ -3628,7 +3629,7 @@
     },
     "espn_401899482": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:06:30.294502+03:00",
