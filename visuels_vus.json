@@ -3569,11 +3569,12 @@
     },
     "espn_401885019": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GRONNING_0_1",
         "g_AHLSTRAND_0_1",
-        "g_AHLSTRAND_0_2"
+        "g_AHLSTRAND_0_2",
+        "g_THORSTEINSSON_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:01:22.562776+03:00",
@@ -3586,7 +3587,7 @@
     },
     "espn_401885020": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GRODOWSKI_0_1",
         "g_GRODOWSKI_1_1",
@@ -3676,11 +3677,13 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_BROWNLIE_1_0"
+        "g_BROWNLIE_1_0",
+        "g_BROWNLIE_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:31:08.826325+03:00",
-        "g_BROWNLIE_1_0": "2026-12-19T15:45:45.521116+03:00"
+        "g_BROWNLIE_1_0": "2026-12-19T15:45:45.521116+03:00",
+        "g_BROWNLIE_2_0": "2026-12-19T15:54:28.818913+03:00"
       }
     },
     "espn_401880088": {
