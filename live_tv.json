@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T21:45:48.557856+03:00",
+  "updated_at": "2026-12-19T21:51:45.573549+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "59'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "51'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "83'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -72,7 +72,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "55'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -92,7 +92,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "85'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -108,30 +108,9 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401937576",
-      "competition": "Coupe de France",
-      "status": "88'",
-      "statusType": "live",
-      "home": {
-        "name": "Lannion",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Le Mans",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-        "score": 2
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "William Harhouz 52'",
-        "Dame Guèye 78'"
-      ]
-    },
-    {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "88'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -141,45 +120,20 @@
       "away": {
         "name": "Le Havre AC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Cheickne Samassa 61'"
       ],
       "scorersAway": [
-        "Kaito Mizuta 60'"
-      ]
-    },
-    {
-      "id": "espn_401937560",
-      "competition": "Coupe de France",
-      "status": "89'",
-      "statusType": "live",
-      "home": {
-        "name": "St Paul en Jarez",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Troyes",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": 7
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Lucas Maronnier 12'",
-        "Hugo Picard 13'",
-        "Christ Batola 41'",
-        "Idrissa Soukouna 47'",
-        "Idrissa Soukouna 51'",
-        "Christ Batola 61'",
-        "Christ Batola 75'"
+        "Kaito Mizuta 60'",
+        "Josh Maja (P) 89'"
       ]
     },
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "90'",
+      "status": "94'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
