@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T23:51:24.088186+03:00",
+  "updated_at": "2026-12-19T23:54:29.044275+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "45'+1'",
+      "status": "45'+5'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401874813",
       "competition": "Italian Serie A",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
