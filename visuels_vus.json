@@ -3539,26 +3539,31 @@
       }
     },
     "espn_401883086": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LATASA_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T23:03:27.172611+03:00"
+        "kickoff_time": "2026-12-19T23:03:27.172611+03:00",
+        "g_LATASA_0_1": "2026-12-19T23:09:29.654901+03:00"
       }
     },
     "espn_401882762": {
       "lineup": false,
       "ht": false,
       "goals": [
-        "g_RAPHINHA_0_0"
+        "g_RAPHINHA_0_0",
+        "g_RAPHINHA_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T23:06:27.965511+03:00",
-        "g_RAPHINHA_0_0": "2026-12-19T23:06:27.965511+03:00"
+        "g_RAPHINHA_0_0": "2026-12-19T23:06:27.965511+03:00",
+        "g_RAPHINHA_1_0": "2026-12-19T23:09:29.654901+03:00"
       }
     },
     "espn_401875510": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
