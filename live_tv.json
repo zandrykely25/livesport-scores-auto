@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:21:23.543519+03:00",
+  "updated_at": "2026-12-19T21:24:27.339844+03:00",
   "matches": [
     {
       "id": "espn_401879200",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "45'+6'",
+      "status": "45'+9'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -48,7 +48,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "58'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -88,7 +88,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -106,7 +106,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -126,7 +126,7 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "63'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -148,7 +148,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -173,7 +173,7 @@
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "66'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
