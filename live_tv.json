@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:06:46.515775+03:00",
+  "updated_at": "2026-12-20T00:09:25.801210+03:00",
   "matches": [
     {
       "id": "espn_401882762",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401874813",
       "competition": "Italian Serie A",
-      "status": "62'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "49'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pierre Milizac",
