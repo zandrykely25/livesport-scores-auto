@@ -3686,9 +3686,12 @@
     "espn_401885019": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GRONNING_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T15:01:22.562776+03:00"
+        "kickoff_time": "2026-12-19T15:01:22.562776+03:00",
+        "g_GRONNING_0_1": "2026-12-19T15:09:33.772032+03:00"
       }
     },
     "espn_401885020": {
@@ -3700,7 +3703,7 @@
       }
     },
     "espn_401937598": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_DOLE_1_0"
