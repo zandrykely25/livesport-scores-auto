@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T20:51:28.259667+03:00",
+  "updated_at": "2026-12-19T20:54:32.250313+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
