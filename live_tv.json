@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:42:46.323859+03:00",
+  "updated_at": "2026-12-19T19:45:49.442235+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "80'",
+      "status": "83'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "66'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -81,32 +81,6 @@
       "scorersAway": [
         "Roberto Fernández 9'",
         "Copete (CSC) 45'+1'"
-      ]
-    },
-    {
-      "id": "espn_401937567",
-      "competition": "Coupe de France",
-      "status": "97'",
-      "statusType": "live",
-      "home": {
-        "name": "Saint-Pryvé Saint Hilaire",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "Orléans",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17483.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Carnejy Antoine (P) 90'+2'",
-        "Antoine Bernasque (P) 92'",
-        "Mody Doucouré (P) 94'",
-        "Carnejy Antoine (P) 95'"
-      ],
-      "scorersAway": [
-        "Robin Legendre (P) 45'+1'",
-        "Mamadou Sylla (P) 93'"
       ]
     }
   ]
