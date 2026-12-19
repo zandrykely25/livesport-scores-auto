@@ -3700,17 +3700,21 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_GRONNING_0_1"
+        "g_GRONNING_0_1",
+        "g_AHLSTRAND_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:01:22.562776+03:00",
-        "g_GRONNING_0_1": "2026-12-19T15:09:33.772032+03:00"
+        "g_GRONNING_0_1": "2026-12-19T15:09:33.772032+03:00",
+        "g_AHLSTRAND_0_1": "2026-12-19T15:24:26.654630+03:00"
       }
     },
     "espn_401885020": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_GRODOWSKI_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-19T15:01:22.562776+03:00",
         "g_GRODOWSKI_0_1": "2026-12-19T15:21:25.319172+03:00"
