@@ -3434,13 +3434,16 @@
     "espn_401896706": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_COBNAN_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T18:01:30.640678+03:00"
+        "kickoff_time": "2026-12-19T18:01:30.640678+03:00",
+        "g_COBNAN_0_1": "2026-12-19T18:12:31.158321+03:00"
       }
     },
     "espn_401879199": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3461,13 +3464,16 @@
     "espn_401880081": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BEYUKU_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T18:03:25.881014+03:00"
+        "kickoff_time": "2026-12-19T18:03:25.881014+03:00",
+        "g_BEYUKU_0_1": "2026-12-19T18:12:31.158321+03:00"
       }
     },
     "espn_401878307": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3475,7 +3481,7 @@
       }
     },
     "espn_401878305": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3483,7 +3489,7 @@
       }
     },
     "espn_401878306": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
