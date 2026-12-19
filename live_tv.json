@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T16:39:26.046568+03:00",
+  "updated_at": "2026-12-19T16:42:31.825781+03:00",
   "matches": [
     {
       "id": "espn_401879203",
       "competition": "English Premier League",
-      "status": "49'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -14,20 +14,21 @@
       "away": {
         "name": "Newcastle United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Dango Ouattara 4'"
       ],
       "scorersAway": [
         "Harvey Barnes 34'",
-        "Joelinton 47'"
+        "Joelinton 47'",
+        "Harvey Barnes 51'"
       ]
     },
     {
       "id": "espn_401882758",
       "competition": "Spanish LALIGA",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Sevilla",
@@ -48,7 +49,7 @@
     {
       "id": "espn_401937598",
       "competition": "Coupe de France",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Les Ulis",
