@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:03:25.967347+03:00",
+  "updated_at": "2026-12-19T19:06:47.323666+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -62,7 +62,7 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "45'",
+      "status": "45'+4'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -72,17 +72,18 @@
       "away": {
         "name": "Espanyol",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Roberto Fernández 9'"
+        "Roberto Fernández 9'",
+        "Copete (CSC) 45'+1'"
       ]
     },
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
@@ -102,7 +103,7 @@
     {
       "id": "espn_401884696",
       "competition": "German Bundesliga",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "FC Augsburg",
@@ -116,7 +117,8 @@
       },
       "scorersHome": [
         "Michael Gregoritsch 62'",
-        "Jano Horst (CSC) 71'"
+        "Jano Horst (CSC) 71'",
+        "Alexis Claude-Maurice 75'"
       ],
       "scorersAway": [
         "Steffen Tigges 20'"
@@ -125,7 +127,7 @@
     {
       "id": "espn_401884695",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -149,7 +151,7 @@
     {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "78'",
       "statusType": "live",
       "home": {
         "name": "SV Elversberg",
@@ -171,7 +173,7 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "74'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
@@ -194,12 +196,12 @@
     {
       "id": "espn_401937595",
       "competition": "Coupe de France",
-      "status": "73'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "FC Chambly",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "Epinal",
@@ -209,14 +211,15 @@
       "scorersHome": [
         "Anthony George 45'",
         "Jared Khasa 45'+1'",
-        "Leon Delpech 61'"
+        "Leon Delpech 61'",
+        "Anthony George 74'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "FC Limonest",
@@ -238,7 +241,7 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "72'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
@@ -252,7 +255,8 @@
       },
       "scorersHome": [
         "Everson 17'",
-        "Mamadou Camara 68'"
+        "Mamadou Camara 68'",
+        "Mamadou Camara (P) 71'"
       ],
       "scorersAway": [
         "Loïc Rivière 5'"
@@ -261,7 +265,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "66'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
