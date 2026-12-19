@@ -3321,7 +3321,7 @@
     },
     "espn_401937560": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MARONNIER_0_2",
         "g_PICARD_0_2",
@@ -3341,7 +3341,7 @@
     },
     "espn_401937564": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:01:13.074874+03:00",
@@ -3350,7 +3350,7 @@
     },
     "espn_401885690": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:01:13.074874+03:00",
@@ -3359,7 +3359,7 @@
     },
     "espn_401885594": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:01:13.074874+03:00",
@@ -3398,21 +3398,23 @@
     },
     "espn_401888023": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ROSSI_1_0",
-        "g_ROSSI_1_1"
+        "g_ROSSI_1_1",
+        "g_KOROSEC_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:03:27.432324+03:00",
         "g_ROSSI_1_0": "2026-12-19T20:27:49.193117+03:00",
         "g_ROSSI_1_1": "2026-12-19T20:51:28.505942+03:00",
-        "g_KOROSEC_1_1": "2026-12-19T20:51:28.505942+03:00"
+        "g_KOROSEC_1_1": "2026-12-19T20:51:28.505942+03:00",
+        "ht_time": "2026-12-19T20:54:29.740002+03:00"
       }
     },
     "espn_401885689": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:03:27.432324+03:00",
@@ -3422,7 +3424,9 @@
     "espn_401878913": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_OUATTARA_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:18:40.041817+03:00",
         "g_OUATTARA_1_0": "2026-12-19T20:51:28.505942+03:00"
@@ -3441,11 +3445,14 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_MARCHAL_1_0"
+        "g_MARCHAL_1_0",
+        "g_MARCHAL_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:31:00.105716+03:00",
-        "g_MARCHAL_1_0": "2026-12-19T20:39:32.132658+03:00"
+        "g_MARCHAL_1_0": "2026-12-19T20:39:32.132658+03:00",
+        "g_MARCHAL_1_1": "2026-12-19T20:54:29.740002+03:00",
+        "g_GARCÍA_1_1": "2026-12-19T20:54:29.740002+03:00"
       }
     },
     "espn_401879200": {
@@ -3491,7 +3498,7 @@
       }
     },
     "espn_401875508": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
