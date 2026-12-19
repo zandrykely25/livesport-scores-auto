@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:21:25.921575+03:00",
+  "updated_at": "2026-12-19T19:24:30.359306+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -62,8 +62,8 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "Valencia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
@@ -83,12 +83,12 @@
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "score": 3
+        "score": 4
       },
       "away": {
         "name": "Eintracht Frankfurt",
@@ -98,65 +98,17 @@
       "scorersHome": [
         "Afonso Moreira 11'",
         "Patrik Schick (P) 83'",
-        "Afonso Moreira 88'"
+        "Afonso Moreira 88'",
+        "Nathan Tella 90'+2'"
       ],
       "scorersAway": [
         "Malik Pimpong 90'"
       ]
     },
     {
-      "id": "espn_401884696",
-      "competition": "German Bundesliga",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "FC Augsburg",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-        "score": 3
-      },
-      "away": {
-        "name": "SC Paderborn 07",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Michael Gregoritsch 62'",
-        "Jano Horst (CSC) 71'",
-        "Alexis Claude-Maurice 75'"
-      ],
-      "scorersAway": [
-        "Steffen Tigges 20'",
-        "Marvin Pieringer 82'"
-      ]
-    },
-    {
-      "id": "espn_401884695",
-      "competition": "German Bundesliga",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Mainz",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-        "score": 2
-      },
-      "away": {
-        "name": "FC Cologne",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Phillip Tietz 4'",
-        "Stefan Posch 11'"
-      ],
-      "scorersAway": [
-        "Said El Mala 21'",
-        "Sebastian Sebulonsen 65'"
-      ]
-    },
-    {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "SV Elversberg",
@@ -178,7 +130,7 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
@@ -201,7 +153,7 @@
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "90'+5'",
+      "status": "95'",
       "statusType": "live",
       "home": {
         "name": "FC Limonest",
@@ -223,7 +175,7 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
@@ -249,7 +201,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "84'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
