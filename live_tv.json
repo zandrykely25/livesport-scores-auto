@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19T16:33:29.158335+03:00",
+  "updated_at": "2026-12-19T16:36:30.162264+03:00",
   "matches": [
     {
       "id": "espn_401879203",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Brentford",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
@@ -26,12 +26,12 @@
     {
       "id": "espn_401882758",
       "competition": "Spanish LALIGA",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Sevilla",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Racing Santander",
@@ -39,14 +39,15 @@
         "score": 0
       },
       "scorersHome": [
-        "Robbie Ure 14'"
+        "Robbie Ure 14'",
+        "Rubén Vargas 34'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937598",
       "competition": "Coupe de France",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Les Ulis",
