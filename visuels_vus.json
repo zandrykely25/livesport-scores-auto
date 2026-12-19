@@ -3676,7 +3676,7 @@
       }
     },
     "espn_401885013": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3684,7 +3684,7 @@
       }
     },
     "espn_401885019": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3692,7 +3692,7 @@
       }
     },
     "espn_401885020": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3702,9 +3702,12 @@
     "espn_401937598": {
       "lineup": false,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DOLE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T15:03:35.434448+03:00"
+        "kickoff_time": "2026-12-19T15:03:35.434448+03:00",
+        "g_DOLE_1_0": "2026-12-19T15:06:26.562057+03:00"
       }
     }
   }
