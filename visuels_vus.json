@@ -3733,7 +3733,7 @@
     },
     "espn_401913219": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MCMAHON_1_0"
       ],
