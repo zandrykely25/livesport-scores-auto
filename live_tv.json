@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19T22:09:34.172375+03:00",
+  "updated_at": "2026-12-19T22:15:51.137970+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "83'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Tottenham Hotspur",
@@ -17,7 +17,8 @@
         "score": 1
       },
       "scorersHome": [
-        "Cody Gakpo 37'"
+        "Cody Gakpo 37'",
+        "Cody Gakpo 83'"
       ],
       "scorersAway": [
         "James Maddison 55'"
@@ -26,7 +27,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "76'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -50,12 +51,12 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "79'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Borussia Dortmund",
@@ -63,7 +64,8 @@
         "score": 0
       },
       "scorersHome": [
-        "Christopher Nkunku 10'"
+        "Christopher Nkunku 10'",
+        "Christopher Nkunku 81'"
       ],
       "scorersAway": []
     }
