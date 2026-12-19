@@ -15,18 +15,6 @@
     "2026-12-19"
   ],
   "matchs": {
-    "espn_401925386": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_AIMEN_0_1"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-16T17:03:24.664381+03:00",
-        "g_AIMEN_0_1": "2026-12-16T17:48:25.545441+03:00",
-        "ht_time": "2026-12-16T17:51:24.980958+03:00"
-      }
-    },
     "espn_401931836": {
       "lineup": true,
       "ht": true,
@@ -3752,7 +3740,7 @@
       }
     },
     "espn_401874973": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3789,6 +3777,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:03:27.503832+03:00"
+      }
+    },
+    "espn_401899482": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-19T17:06:30.294502+03:00"
       }
     }
   }
