@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T18:42:28.335976+03:00",
+  "updated_at": "2026-12-19T18:45:47.750662+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -40,25 +40,27 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "41'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Hull City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Enzo Fernández 42'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "24'",
+      "status": "28'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -78,7 +80,7 @@
     {
       "id": "espn_401874973",
       "competition": "Italian Serie A",
-      "status": "84'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Sassuolo",
@@ -100,7 +102,7 @@
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
@@ -120,7 +122,7 @@
     {
       "id": "espn_401884696",
       "competition": "German Bundesliga",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "FC Augsburg",
@@ -140,7 +142,7 @@
     {
       "id": "espn_401884695",
       "competition": "German Bundesliga",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -163,7 +165,7 @@
     {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "53'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "SV Elversberg",
@@ -185,19 +187,21 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "US Quevilly",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7721.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Thibaut Barbason 53'"
+      ],
       "scorersAway": [
         "Djibril Sarr 2'"
       ]
@@ -205,7 +209,7 @@
     {
       "id": "espn_401937595",
       "competition": "Coupe de France",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "FC Chambly",
@@ -226,7 +230,7 @@
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "56'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "FC Limonest",
@@ -248,7 +252,7 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "50'",
+      "status": "54'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
@@ -270,8 +274,8 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "49'",
+      "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
         "logo": "",
