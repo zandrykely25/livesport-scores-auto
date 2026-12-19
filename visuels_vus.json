@@ -3707,9 +3707,12 @@
     "espn_401888217": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_IBRAHIMOGLU_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T13:31:20.746052+03:00"
+        "kickoff_time": "2026-12-19T13:31:20.746052+03:00",
+        "g_IBRAHIMOGLU_1_0": "2026-12-19T14:12:46.899711+03:00"
       }
     },
     "espn_401913218": {
