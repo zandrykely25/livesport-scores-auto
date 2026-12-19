@@ -3284,20 +3284,23 @@
     },
     "espn_401937595": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
-        "g_GEORGE_1_0"
+        "g_GEORGE_1_0",
+        "g_GEORGE_2_0",
+        "g_KHASA_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:30:57.071853+03:00",
         "g_GEORGE_1_0": "2026-12-19T18:15:42.647509+03:00",
         "g_GEORGE_2_0": "2026-12-19T18:18:56.843987+03:00",
-        "ht_time": "2026-12-19T18:18:56.843987+03:00"
+        "ht_time": "2026-12-19T18:18:56.843987+03:00",
+        "g_KHASA_2_0": "2026-12-19T18:24:27.137559+03:00"
       }
     },
     "espn_401937575": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BILLEMAZ_0_1"
       ],
@@ -3318,7 +3321,7 @@
     },
     "espn_401937594": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SARR_0_1"
       ],
@@ -3374,7 +3377,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-19T18:01:30.640678+03:00"
+        "kickoff_time": "2026-12-19T18:01:30.640678+03:00",
+        "g_WILMOT_0_0": "2026-12-19T18:24:27.137559+03:00"
       }
     },
     "espn_401880085": {
@@ -3499,7 +3503,7 @@
       }
     },
     "espn_401882757": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
