@@ -1,31 +1,10 @@
 {
-  "updated_at": "2026-12-19T20:03:26.199294+03:00",
+  "updated_at": "2026-12-19T20:15:48.983185+03:00",
   "matches": [
-    {
-      "id": "espn_401882757",
-      "competition": "Spanish LALIGA",
-      "status": "87'",
-      "statusType": "live",
-      "home": {
-        "name": "Valencia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Espanyol",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-        "score": 2
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Roberto Fernández 9'",
-        "Copete (CSC) 45'+1'"
-      ]
-    },
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "3'",
+      "status": "14'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -43,7 +22,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "2'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -61,7 +40,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "2'",
+      "status": "14'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -79,7 +58,7 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "4'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -97,7 +76,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "3'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -107,7 +86,7 @@
       "away": {
         "name": "Troyes",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": 0
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": []
@@ -115,7 +94,7 @@
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "3'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
