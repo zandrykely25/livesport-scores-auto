@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T18:21:26.623698+03:00",
+  "updated_at": "2026-12-19T18:24:31.040051+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "21'",
+      "status": "25'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "20'",
+      "status": "23'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -58,7 +58,7 @@
     {
       "id": "espn_401882757",
       "competition": "Spanish LALIGA",
-      "status": "4'",
+      "status": "7'",
       "statusType": "live",
       "home": {
         "name": "Valencia",
@@ -76,7 +76,7 @@
     {
       "id": "espn_401874973",
       "competition": "Italian Serie A",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Sassuolo",
@@ -260,7 +260,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "45'+3'",
+      "status": "45'+6'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
