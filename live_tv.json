@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T17:48:28.977595+03:00",
+  "updated_at": "2026-12-19T17:51:25.743814+03:00",
   "matches": [
     {
       "id": "espn_401882758",
       "competition": "Spanish LALIGA",
-      "status": "87'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Sevilla",
@@ -46,7 +46,7 @@
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "19'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
@@ -66,7 +66,7 @@
     {
       "id": "espn_401884696",
       "competition": "German Bundesliga",
-      "status": "18'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "FC Augsburg",
@@ -76,15 +76,17 @@
       "away": {
         "name": "SC Paderborn 07",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Steffen Tigges 20'"
+      ]
     },
     {
       "id": "espn_401884695",
       "competition": "German Bundesliga",
-      "status": "18'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -105,7 +107,7 @@
     {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "17'",
+      "status": "20'",
       "statusType": "live",
       "home": {
         "name": "SV Elversberg",
@@ -123,7 +125,7 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "17'",
+      "status": "20'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
@@ -143,7 +145,7 @@
     {
       "id": "espn_401937595",
       "competition": "Coupe de France",
-      "status": "18'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "FC Chambly",
@@ -161,7 +163,7 @@
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "19'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "FC Limonest",
@@ -181,19 +183,21 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "La Tamponnaise",
         "logo": "",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Everson 17'"
+      ],
       "scorersAway": [
         "Loïc Rivière 5'"
       ]
@@ -201,7 +205,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "16'",
+      "status": "19'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
