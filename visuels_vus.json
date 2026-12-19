@@ -3377,7 +3377,8 @@
       "ht": true,
       "goals": [
         "g_LEGENDRE_0_1",
-        "g_LEGENDRE_1_1"
+        "g_LEGENDRE_1_1",
+        "g_ANTOINE_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:33:23.115925+03:00",
