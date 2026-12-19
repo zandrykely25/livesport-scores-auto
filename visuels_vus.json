@@ -3276,7 +3276,8 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_MIZUTA_1_1"
+        "g_MIZUTA_1_1",
+        "g_SAMASSA_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:01:13.074874+03:00",
@@ -3407,7 +3408,8 @@
         "g_SANGARE_1_2",
         "g_ROSSI_2_2",
         "g_KOROSEC_2_2",
-        "g_SANGARE_2_2"
+        "g_SANGARE_2_2",
+        "g_LUSHIMBA_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:03:27.432324+03:00",
@@ -3439,19 +3441,22 @@
       "goals": [
         "g_OUATTARA_1_0",
         "g_OUATTARA_1_1",
-        "g_AKÉ_1_1"
+        "g_AKÉ_1_1",
+        "g_OUATTARA_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-19T20:18:40.041817+03:00",
         "g_OUATTARA_1_0": "2026-12-19T20:51:28.505942+03:00",
         "g_OUATTARA_1_1": "2026-12-19T21:03:29.544614+03:00",
         "g_AKÉ_1_1": "2026-12-19T21:03:29.544614+03:00",
-        "ht_time": "2026-12-19T21:06:55.907152+03:00"
+        "ht_time": "2026-12-19T21:06:55.907152+03:00",
+        "g_OUATTARA_2_1": "2026-12-19T21:24:31.320430+03:00",
+        "g_AKÉ_2_1": "2026-12-19T21:24:31.320430+03:00"
       }
     },
     "espn_401883084": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ASPRILLA_0_1"
       ],
@@ -3546,7 +3551,7 @@
     },
     "espn_401896708": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SANTAMARIA_0_1"
       ],
@@ -3559,9 +3564,12 @@
     "espn_401875508": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_OTTELE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T20:48:28.901757+03:00"
+        "kickoff_time": "2026-12-19T20:48:28.901757+03:00",
+        "g_OTTELE_1_0": "2026-12-19T21:24:31.320430+03:00"
       }
     },
     "espn_401936726": {
