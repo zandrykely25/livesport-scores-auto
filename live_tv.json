@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T19:15:58.327680+03:00",
+  "updated_at": "2026-12-19T19:18:39.520501+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "59'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "52'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -83,12 +83,12 @@
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Eintracht Frankfurt",
@@ -97,14 +97,15 @@
       },
       "scorersHome": [
         "Afonso Moreira 11'",
-        "Patrik Schick (P) 83'"
+        "Patrik Schick (P) 83'",
+        "Afonso Moreira 88'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401884696",
       "competition": "German Bundesliga",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "FC Augsburg",
@@ -129,7 +130,7 @@
     {
       "id": "espn_401884695",
       "competition": "German Bundesliga",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -153,7 +154,7 @@
     {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "SV Elversberg",
@@ -175,7 +176,7 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
@@ -198,7 +199,7 @@
     {
       "id": "espn_401937595",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "FC Chambly",
@@ -221,7 +222,7 @@
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "89'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "FC Limonest",
@@ -243,7 +244,7 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "84'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
@@ -268,7 +269,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "78'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
