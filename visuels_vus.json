@@ -3525,17 +3525,23 @@
     "espn_401937577": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_AKLIOUCHE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T23:01:07.977780+03:00"
+        "kickoff_time": "2026-12-19T23:01:07.977780+03:00",
+        "g_AKLIOUCHE_0_1": "2026-12-19T23:15:47.250186+03:00"
       }
     },
     "espn_401885596": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DUMORNAY_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T23:03:27.172611+03:00"
+        "kickoff_time": "2026-12-19T23:03:27.172611+03:00",
+        "g_DUMORNAY_1_0": "2026-12-19T23:15:47.250186+03:00"
       }
     },
     "espn_401883086": {
