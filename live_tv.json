@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T20:42:43.122127+03:00",
+  "updated_at": "2026-12-19T20:45:53.845255+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "13'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -84,7 +84,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "41'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -102,7 +102,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -120,7 +120,7 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -138,7 +138,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -160,7 +160,7 @@
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
