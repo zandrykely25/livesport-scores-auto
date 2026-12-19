@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:18:30.099275+03:00",
+  "updated_at": "2026-12-19T21:21:23.543519+03:00",
   "matches": [
     {
       "id": "espn_401879200",
@@ -24,12 +24,12 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "45'+3'",
+      "status": "45'+6'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-        "score": 2
+        "score": 1
       },
       "away": {
         "name": "Villarreal",
@@ -37,8 +37,7 @@
         "score": 3
       },
       "scorersHome": [
-        "Aimar Oroz 5'",
-        "Jon Moncayola 45'+2'"
+        "Aimar Oroz 5'"
       ],
       "scorersAway": [
         "Carlos Romero 8'",
@@ -49,7 +48,7 @@
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -69,8 +68,8 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "RB Leipzig",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
@@ -89,7 +88,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -107,7 +106,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -127,19 +126,21 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Le Havre AC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Cheickne Samassa 61'"
+      ],
       "scorersAway": [
         "Kaito Mizuta 60'"
       ]
@@ -147,7 +148,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -172,7 +173,7 @@
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
