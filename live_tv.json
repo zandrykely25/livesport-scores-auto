@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T21:54:28.929542+03:00",
+  "updated_at": "2026-12-19T22:03:24.507183+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "68'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "60'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -48,31 +48,9 @@
       ]
     },
     {
-      "id": "espn_401875044",
-      "competition": "Italian Serie A",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "AC Milan",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Como",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Christian Pulisic 40'"
-      ],
-      "scorersAway": [
-        "Nico Paz 62'"
-      ]
-    },
-    {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "64'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -90,49 +68,6 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401937572",
-      "competition": "Coupe de France",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Chateaubriant",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Brest",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-        "score": 1
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Mama Baldé 90'+1'"
-      ]
-    },
-    {
-      "id": "espn_401937582",
-      "competition": "Coupe de France",
-      "status": "90'+6'",
-      "statusType": "live",
-      "home": {
-        "name": "Racing Club de France",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "Le Havre AC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Cheickne Samassa 61'"
-      ],
-      "scorersAway": [
-        "Kaito Mizuta 60'",
-        "Josh Maja (P) 89'"
-      ]
-    },
-    {
       "id": "espn_401937564",
       "competition": "Coupe de France",
       "status": "94'",
@@ -147,8 +82,18 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
         "score": 0
       },
-      "scorersHome": [],
-      "scorersAway": []
+      "scorersHome": [
+        "Julien Grebert (P) 91'",
+        "Jacques José Fiogbé (P) 95'",
+        "Kevin Balakesa (P) 96'",
+        "William Amalensie (P) 98'"
+      ],
+      "scorersAway": [
+        "Remy Labeau Lascary (P) 92'",
+        "Pierre Ekwah (P) 94'",
+        "Naouirou Ahamada (P) 95'",
+        "Marvin Senaya (P) 97'"
+      ]
     }
   ]
 }
