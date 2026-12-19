@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T18:16:01.170355+03:00",
+  "updated_at": "2026-12-19T18:18:29.393695+03:00",
   "matches": [
     {
       "id": "espn_401878740",
       "competition": "English Premier League",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "AFC Bournemouth",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879201",
       "competition": "English Premier League",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401879199",
       "competition": "English Premier League",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Manchester City",
@@ -58,7 +58,7 @@
     {
       "id": "espn_401874973",
       "competition": "Italian Serie A",
-      "status": "58'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Sassuolo",
@@ -78,7 +78,7 @@
     {
       "id": "espn_401884698",
       "competition": "German Bundesliga",
-      "status": "45'+1'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Bayer Leverkusen",
@@ -98,8 +98,8 @@
     {
       "id": "espn_401884696",
       "competition": "German Bundesliga",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "FC Augsburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
@@ -118,7 +118,7 @@
     {
       "id": "espn_401884695",
       "competition": "German Bundesliga",
-      "status": "45'+1'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Mainz",
@@ -141,8 +141,8 @@
     {
       "id": "espn_401884692",
       "competition": "German Bundesliga",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "SV Elversberg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
@@ -159,7 +159,7 @@
     {
       "id": "espn_401937594",
       "competition": "Coupe de France",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "ES Thaon",
@@ -179,12 +179,12 @@
     {
       "id": "espn_401937595",
       "competition": "Coupe de France",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "FC Chambly",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Epinal",
@@ -192,15 +192,16 @@
         "score": 0
       },
       "scorersHome": [
-        "Anthony George 45'"
+        "Anthony George 45'",
+        "Jared Khasa 45'+2'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401937575",
       "competition": "Coupe de France",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "FC Limonest",
         "logo": "",
@@ -219,7 +220,7 @@
     {
       "id": "espn_401937561",
       "competition": "Coupe de France",
-      "status": "43'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Montpellier",
@@ -241,7 +242,7 @@
     {
       "id": "espn_401937567",
       "competition": "Coupe de France",
-      "status": "43'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pryvé Saint Hilaire",
