@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T00:42:28.688842+03:00",
+  "updated_at": "2026-12-20T00:48:32.273450+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "75'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401937577",
       "competition": "Coupe de France",
-      "status": "84'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Saint-Pierre Milizac",
@@ -36,14 +36,16 @@
       "away": {
         "name": "Paris Saint-Germain",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-        "score": 4
+        "score": 6
       },
       "scorersHome": [],
       "scorersAway": [
         "Maghnes Akliouche 15'",
         "Maghnes Akliouche 36'",
         "Quentin Ndjantou 54'",
-        "Ferran Torres 82'"
+        "Ferran Torres 82'",
+        "Younes Idder 86'",
+        "Senny Mayulu 89'"
       ]
     }
   ]
