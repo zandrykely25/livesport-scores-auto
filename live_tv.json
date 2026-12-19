@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T22:03:24.507183+03:00",
+  "updated_at": "2026-12-19T22:06:31.246034+03:00",
   "matches": [
     {
       "id": "espn_401879200",
       "competition": "English Premier League",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401882760",
       "competition": "Spanish LALIGA",
-      "status": "69'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Osasuna",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401884699",
       "competition": "German Bundesliga",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "RB Leipzig",
@@ -66,34 +66,6 @@
         "Christopher Nkunku 10'"
       ],
       "scorersAway": []
-    },
-    {
-      "id": "espn_401937564",
-      "competition": "Coupe de France",
-      "status": "94'",
-      "statusType": "live",
-      "home": {
-        "name": "Union Cosnoise",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "AJ Auxerre",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Julien Grebert (P) 91'",
-        "Jacques José Fiogbé (P) 95'",
-        "Kevin Balakesa (P) 96'",
-        "William Amalensie (P) 98'"
-      ],
-      "scorersAway": [
-        "Remy Labeau Lascary (P) 92'",
-        "Pierre Ekwah (P) 94'",
-        "Naouirou Ahamada (P) 95'",
-        "Marvin Senaya (P) 97'"
-      ]
     }
   ]
 }
