@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T00:48:32.273450+03:00",
+  "updated_at": "2026-12-20T00:54:46.472233+03:00",
   "matches": [
     {
       "id": "espn_401882762",
       "competition": "Spanish LALIGA",
-      "status": "81'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Barcelona",
@@ -22,31 +22,6 @@
         "João Cancelo 51'"
       ],
       "scorersAway": []
-    },
-    {
-      "id": "espn_401937577",
-      "competition": "Coupe de France",
-      "status": "90'",
-      "statusType": "live",
-      "home": {
-        "name": "Saint-Pierre Milizac",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "Paris Saint-Germain",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-        "score": 6
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Maghnes Akliouche 15'",
-        "Maghnes Akliouche 36'",
-        "Quentin Ndjantou 54'",
-        "Ferran Torres 82'",
-        "Younes Idder 86'",
-        "Senny Mayulu 89'"
-      ]
     }
   ]
 }
