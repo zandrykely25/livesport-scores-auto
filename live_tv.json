@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T20:15:48.983185+03:00",
+  "updated_at": "2026-12-19T20:18:31.428016+03:00",
   "matches": [
     {
       "id": "espn_401875044",
       "competition": "Italian Serie A",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "AC Milan",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401937572",
       "competition": "Coupe de France",
-      "status": "13'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Chateaubriant",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401937576",
       "competition": "Coupe de France",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Lannion",
@@ -58,7 +58,7 @@
     {
       "id": "espn_401937582",
       "competition": "Coupe de France",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Racing Club de France",
@@ -76,7 +76,7 @@
     {
       "id": "espn_401937560",
       "competition": "Coupe de France",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "St Paul en Jarez",
@@ -89,12 +89,15 @@
         "score": 2
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Lucas Maronnier 12'",
+        "Hugo Picard 13'"
+      ]
     },
     {
       "id": "espn_401937564",
       "competition": "Coupe de France",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Union Cosnoise",
