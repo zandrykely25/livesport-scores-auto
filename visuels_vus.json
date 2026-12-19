@@ -15,38 +15,6 @@
     "2026-12-19"
   ],
   "matchs": {
-    "espn_401931838": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_SILVA_0_1",
-        "g_SILVA_1_1",
-        "g_BUTZKE_1_1",
-        "g_SILVA_2_1",
-        "g_BUTZKE_2_1",
-        "g_SILVA_3_1",
-        "g_BUTZKE_3_1",
-        "g_TEJÓN_3_1",
-        "g_SILVA_4_1",
-        "g_BUTZKE_4_1",
-        "g_TEJÓN_4_1"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-16T21:01:43.101655+03:00",
-        "g_SILVA_0_1": "2026-12-16T21:03:25.446069+03:00",
-        "g_SILVA_1_1": "2026-12-16T21:39:25.070712+03:00",
-        "g_BUTZKE_1_1": "2026-12-16T21:39:25.070712+03:00",
-        "g_SILVA_2_1": "2026-12-16T21:45:43.033934+03:00",
-        "g_BUTZKE_2_1": "2026-12-16T21:45:43.033934+03:00",
-        "ht_time": "2026-12-16T21:48:25.403885+03:00",
-        "g_SILVA_3_1": "2026-12-16T22:06:24.304212+03:00",
-        "g_BUTZKE_3_1": "2026-12-16T22:06:24.304212+03:00",
-        "g_TEJÓN_3_1": "2026-12-16T22:06:24.304212+03:00",
-        "g_SILVA_4_1": "2026-12-16T22:24:41.853323+03:00",
-        "g_BUTZKE_4_1": "2026-12-16T22:24:41.853323+03:00",
-        "g_TEJÓN_4_1": "2026-12-16T22:24:41.853323+03:00"
-      }
-    },
     "espn_401938088": {
       "lineup": true,
       "ht": true,
@@ -3627,7 +3595,7 @@
       }
     },
     "espn_401884698": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3635,7 +3603,7 @@
       }
     },
     "espn_401884696": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3643,15 +3611,18 @@
       }
     },
     "espn_401884695": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_TIETZ_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-19T17:30:57.071853+03:00"
+        "kickoff_time": "2026-12-19T17:30:57.071853+03:00",
+        "g_TIETZ_1_0": "2026-12-19T17:36:30.539813+03:00"
       }
     },
     "espn_401937595": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3659,7 +3630,7 @@
       }
     },
     "espn_401937575": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3667,7 +3638,7 @@
       }
     },
     "espn_401884692": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3675,7 +3646,7 @@
       }
     },
     "espn_401937594": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_SARR_0_1"
@@ -3691,6 +3662,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-19T17:33:23.115925+03:00"
+      }
+    },
+    "espn_401937561": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-19T17:36:30.539813+03:00"
       }
     }
   }
