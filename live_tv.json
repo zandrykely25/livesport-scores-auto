@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T00:45:51.255916+03:00",
+  "updated_at": "2026-12-21T00:51:27.806196+03:00",
   "matches": [
     {
       "id": "espn_401882763",
       "competition": "Spanish LALIGA",
-      "status": "87'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -22,27 +22,6 @@
         "Kylian Mbappé 65'",
         "Jude Bellingham 78'"
       ]
-    },
-    {
-      "id": "espn_401937580",
-      "competition": "Coupe de France",
-      "status": "90'",
-      "statusType": "live",
-      "home": {
-        "name": "Lens",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Reipertswiller",
-        "logo": "",
-        "score": 0
-      },
-      "scorersHome": [
-        "Michaël Cuisance 14'",
-        "Florian Sotoca 27'"
-      ],
-      "scorersAway": []
     }
   ]
 }
