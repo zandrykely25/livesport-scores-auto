@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T18:31:08.855208+03:00",
+  "updated_at": "2026-12-20T18:33:27.691654+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -26,7 +26,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "67'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "71'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -70,7 +70,7 @@
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -88,7 +88,7 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "71'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -108,7 +108,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "72'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -151,7 +151,7 @@
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "89'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Castanet",
@@ -175,7 +175,7 @@
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -198,7 +198,7 @@
     {
       "id": "espn_401937599",
       "competition": "Coupe de France",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Paris FC",
@@ -223,7 +223,7 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "88'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Sablé FC",
@@ -248,7 +248,7 @@
     {
       "id": "espn_401937596",
       "competition": "Coupe de France",
-      "status": "87'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Valenciennes",
