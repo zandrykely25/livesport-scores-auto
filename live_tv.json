@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:57:27.072198+03:00",
+  "updated_at": "2026-12-20T18:03:25.162252+03:00",
   "matches": [
     {
       "id": "espn_401878739",
@@ -107,7 +107,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "27'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
@@ -127,7 +127,7 @@
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "55'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Castanet",
@@ -137,20 +137,21 @@
       "away": {
         "name": "Marseille",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [],
       "scorersAway": [
         "Igor Paixão 21'",
         "Amine Harit 31'",
         "Alexi Koum 47'",
-        "Amine Gouiri 51'"
+        "Amine Gouiri 51'",
+        "Amine Gouiri 57'"
       ]
     },
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "52'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -173,7 +174,7 @@
     {
       "id": "espn_401937599",
       "competition": "Coupe de France",
-      "status": "53'",
+      "status": "59'",
       "statusType": "live",
       "home": {
         "name": "Paris FC",
@@ -195,7 +196,7 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "54'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "Sablé FC",
@@ -218,7 +219,7 @@
     {
       "id": "espn_401937596",
       "competition": "Coupe de France",
-      "status": "54'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "Valenciennes",
