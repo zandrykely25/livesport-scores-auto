@@ -3587,13 +3587,14 @@
     },
     "espn_401930666": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BROWN_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T13:36:27.993025+03:00",
-        "g_BROWN_1_0": "2026-12-20T13:51:22.634384+03:00"
+        "g_BROWN_1_0": "2026-12-20T13:51:22.634384+03:00",
+        "ht_time": "2026-12-20T14:24:30.914102+03:00"
       }
     },
     "espn_401936916": {
@@ -3627,7 +3628,7 @@
       }
     },
     "espn_401875506": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3643,7 +3644,7 @@
       }
     },
     "espn_401882124": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
