@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T21:03:29.506598+03:00",
+  "updated_at": "2026-12-20T21:09:27.648067+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "74'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "32'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Alavés",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "32'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "46'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -83,19 +83,21 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "74'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
         "score": 4
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Leopold Querfeld 79'"
+      ],
       "scorersAway": [
         "Adam Daghim 6'",
         "Adam Hlozek 14'",
@@ -106,7 +108,7 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -130,19 +132,21 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "71'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Concarneau",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Kevin Farade (P) 74'"
+      ],
       "scorersAway": [
         "Kaïs Benabdelouahed 11'"
       ]
@@ -150,7 +154,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "73'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -174,7 +178,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "72'",
+      "status": "78'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -192,13 +196,14 @@
         "Matthis Abline 26'",
         "Folarin Balogun 30'",
         "Sadibou Sané 37'",
-        "Folarin Balogun 45'+3'"
+        "Folarin Balogun 45'+3'",
+        "Ansu Fati 78'"
       ]
     },
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "71'",
+      "status": "77'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
