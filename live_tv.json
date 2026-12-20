@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:24:29.430692+03:00",
+  "updated_at": "2026-12-20T20:27:29.427881+03:00",
   "matches": [
     {
       "id": "espn_401879204",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
