@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T23:45:50.133551+03:00",
+  "updated_at": "2026-12-20T23:48:31.126260+03:00",
   "matches": [
     {
       "id": "espn_401882763",
       "competition": "Spanish LALIGA",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Deportivo",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
@@ -47,8 +47,8 @@
     {
       "id": "espn_401937580",
       "competition": "Coupe de France",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Lens",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
