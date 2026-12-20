@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T22:51:26.407624+03:00",
+  "updated_at": "2026-12-20T22:54:47.368641+03:00",
   "matches": [
     {
       "id": "espn_401874777",
       "competition": "Italian Serie A",
-      "status": "6'",
+      "status": "10'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401884693",
       "competition": "German Bundesliga",
-      "status": "63'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Schalke 04",
