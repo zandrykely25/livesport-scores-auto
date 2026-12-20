@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T17:42:30.154948+03:00",
+  "updated_at": "2026-12-20T17:45:52.145744+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "42'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -24,25 +24,27 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "42'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Everton",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Dan Ndoye 42'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "43'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -62,7 +64,7 @@
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "82'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -72,7 +74,7 @@
       "away": {
         "name": "Málaga",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Alfonso Herrero (CSC) 23'",
@@ -80,13 +82,14 @@
         "Jorge de Frutos 52'"
       ],
       "scorersAway": [
-        "Adrián Niño 3'"
+        "Adrián Niño 3'",
+        "Adrián Niño 82'"
       ]
     },
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "41'",
+      "status": "44'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -106,7 +109,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "41'",
+      "status": "45'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -128,7 +131,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "12'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
