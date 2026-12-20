@@ -3161,7 +3161,8 @@
       "ht": true,
       "goals": [
         "g_DESSERS_1_0",
-        "g_DESSERS_2_0"
+        "g_DESSERS_2_0",
+        "g_TETTEH_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T18:33:27.633940+03:00",
@@ -3200,12 +3201,16 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_KELDER_0_1"
+        "g_KELDER_0_1",
+        "g_KELDER_0_2",
+        "g_RODDENHOF_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T18:48:42.617277+03:00",
         "g_KELDER_0_1": "2026-12-20T19:31:57.130199+03:00",
-        "ht_time": "2026-12-20T19:31:57.130199+03:00"
+        "ht_time": "2026-12-20T19:31:57.130199+03:00",
+        "g_KELDER_0_2": "2026-12-20T19:54:46.172126+03:00",
+        "g_RODDENHOF_0_2": "2026-12-20T19:54:46.172126+03:00"
       }
     },
     "espn_401888215": {
@@ -3222,7 +3227,7 @@
     },
     "espn_401932151": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-20T19:01:13.103991+03:00",
@@ -3231,7 +3236,7 @@
     },
     "espn_401932155": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-20T19:01:13.103991+03:00",
@@ -3243,12 +3248,13 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-20T19:01:13.103991+03:00"
+        "kickoff_time": "2026-12-20T19:01:13.103991+03:00",
+        "ht_time": "2026-12-20T19:54:46.172126+03:00"
       }
     },
     "espn_401889136": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JENKS_1_0",
         "g_JENKS_2_0",
