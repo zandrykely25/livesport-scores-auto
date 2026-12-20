@@ -3378,7 +3378,7 @@
     },
     "espn_401882759": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NIÑO_0_1",
         "g_NIÑO_1_1",
@@ -3388,18 +3388,20 @@
         "kickoff_time": "2026-12-20T16:03:33.346840+03:00",
         "g_NIÑO_0_1": "2026-12-20T16:06:25.595269+03:00",
         "g_NIÑO_1_1": "2026-12-20T16:27:27.134747+03:00",
-        "g_HERRERO_1_1": "2026-12-20T16:27:27.134747+03:00"
+        "g_HERRERO_1_1": "2026-12-20T16:27:27.134747+03:00",
+        "ht_time": "2026-12-20T16:51:28.904371+03:00"
       }
     },
     "espn_401882287": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CERDÀ_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T16:03:33.346840+03:00",
-        "g_CERDÀ_0_1": "2026-12-20T16:27:27.134747+03:00"
+        "g_CERDÀ_0_1": "2026-12-20T16:27:27.134747+03:00",
+        "ht_time": "2026-12-20T16:51:28.904371+03:00"
       }
     },
     "espn_401930665": {
@@ -3447,7 +3449,7 @@
       }
     },
     "espn_401937566": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3455,7 +3457,7 @@
       }
     },
     "espn_401937584": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3463,7 +3465,7 @@
       }
     },
     "espn_401937599": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3471,7 +3473,7 @@
       }
     },
     "espn_401937568": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3479,7 +3481,7 @@
       }
     },
     "espn_401937596": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
