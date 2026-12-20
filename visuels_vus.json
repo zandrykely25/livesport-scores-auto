@@ -3562,9 +3562,12 @@
     "espn_401875506": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_TADIC_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T14:18:38.937404+03:00"
+        "kickoff_time": "2026-12-20T14:18:38.937404+03:00",
+        "g_TADIC_1_0": "2026-12-20T14:36:31.847312+03:00"
       }
     },
     "espn_401882128": {
@@ -3595,7 +3598,7 @@
       }
     },
     "espn_401925383": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
