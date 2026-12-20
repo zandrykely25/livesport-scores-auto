@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T17:27:25.509478+03:00",
+  "updated_at": "2026-12-20T17:33:28.080362+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "67'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -84,12 +84,12 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "26'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Torino",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Cagliari",
@@ -102,7 +102,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "26'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -112,18 +112,38 @@
       "away": {
         "name": "Monza",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Akor Adams 21'"
       ],
+      "scorersAway": [
+        "Ebenezer Akinsanmiro 28'"
+      ]
+    },
+    {
+      "id": "espn_401884697",
+      "competition": "German Bundesliga",
+      "status": "4'",
+      "statusType": "live",
+      "home": {
+        "name": "SC Freiburg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+        "score": 0
+      },
+      "away": {
+        "name": "VfB Stuttgart",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "score": 0
+      },
+      "scorersHome": [],
       "scorersAway": []
     },
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "42'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Castanet",
         "logo": "",
@@ -143,12 +163,12 @@
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "AS Nancy Lorraine",
@@ -156,7 +176,8 @@
         "score": 1
       },
       "scorersHome": [
-        "Ruben Kluivert 25'"
+        "Ruben Kluivert 25'",
+        "Keito Nakamura 45'+1'"
       ],
       "scorersAway": [
         "Enzo Tacafred 13'"
@@ -165,8 +186,8 @@
     {
       "id": "espn_401937599",
       "competition": "Coupe de France",
-      "status": "42'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Paris FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
@@ -185,7 +206,7 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "42'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Sablé FC",
@@ -195,20 +216,21 @@
       "away": {
         "name": "Stade Rennais",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [],
       "scorersAway": [
         "Mahamadou Nagida 23'",
         "Esteban Lepaul (P) 28'",
-        "Boulaye Dia 32'"
+        "Boulaye Dia 32'",
+        "Esteban Lepaul 45'+2'"
       ]
     },
     {
       "id": "espn_401937596",
       "competition": "Coupe de France",
-      "status": "42'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Valenciennes",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6732.png",
