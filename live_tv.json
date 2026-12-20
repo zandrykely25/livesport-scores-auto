@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T18:18:29.515945+03:00",
+  "updated_at": "2026-12-20T18:31:08.855208+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "59'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 1
+        "score": 3
       },
       "away": {
         "name": "Ipswich Town",
@@ -17,19 +17,21 @@
         "score": 0
       },
       "scorersHome": [
-        "Diego Gómez 36'"
+        "Diego Gómez 36'",
+        "Diego Gómez 59'",
+        "Pascal Gross 68'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "54'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Everton",
@@ -37,14 +39,15 @@
         "score": 0
       },
       "scorersHome": [
-        "Dan Ndoye 42'"
+        "Dan Ndoye 42'",
+        "Liam Delap 60'"
       ],
       "scorersAway": []
     },
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "58'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -67,7 +70,7 @@
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "3'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -85,12 +88,12 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "58'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "Torino",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "score": 2
+        "score": 1
       },
       "away": {
         "name": "Cagliari",
@@ -105,7 +108,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "59'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -115,20 +118,21 @@
       "away": {
         "name": "Monza",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Akor Adams 21'"
       ],
       "scorersAway": [
-        "Ebenezer Akinsanmiro 28'"
+        "Ebenezer Akinsanmiro 28'",
+        "Gustavo Varela 63'"
       ]
     },
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "SC Freiburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -147,7 +151,7 @@
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "76'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Castanet",
@@ -171,7 +175,7 @@
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "74'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -194,12 +198,12 @@
     {
       "id": "espn_401937599",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Paris FC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Sochaux",
@@ -207,7 +211,8 @@
         "score": 3
       },
       "scorersHome": [
-        "Lassine Sinayoko 11'"
+        "Lassine Sinayoko 11'",
+        "Jean-Phillipe Krasso 78'"
       ],
       "scorersAway": [
         "Benjamin Gomel 52'",
@@ -218,7 +223,7 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Sablé FC",
@@ -243,7 +248,7 @@
     {
       "id": "espn_401937596",
       "competition": "Coupe de France",
-      "status": "75'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Valenciennes",
