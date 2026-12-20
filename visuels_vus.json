@@ -3654,15 +3654,18 @@
       }
     },
     "espn_401936916": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LAUREN_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T14:03:30.307389+03:00"
+        "kickoff_time": "2026-12-20T14:03:30.307389+03:00",
+        "g_LAUREN_0_1": "2026-12-20T14:09:25.457535+03:00"
       }
     },
     "espn_401936727": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3670,7 +3673,7 @@
       }
     },
     "espn_401936919": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
