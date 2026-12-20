@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-20T22:27:24.521999+03:00",
+  "updated_at": "2026-12-20T22:31:28.160270+03:00",
   "matches": [
-    {
-      "id": "espn_401882761",
-      "competition": "Spanish LALIGA",
-      "status": "90'+7'",
-      "statusType": "live",
-      "home": {
-        "name": "Getafe",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Levante",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Enes Ünal (P) 90'+1'"
-      ],
-      "scorersAway": []
-    },
     {
       "id": "espn_401884693",
       "competition": "German Bundesliga",
