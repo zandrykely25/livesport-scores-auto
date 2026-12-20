@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T19:39:25.309978+03:00",
+  "updated_at": "2026-12-20T19:42:40.882904+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "66'",
+      "status": "69'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "9'",
+      "status": "13'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -82,7 +82,7 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -100,7 +100,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "8'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -120,7 +120,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "8'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -138,7 +138,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "7'",
+      "status": "11'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
