@@ -3454,7 +3454,8 @@
         "g_BROWN_2_0",
         "g_SINGH_2_0",
         "g_BROWN_3_0",
-        "g_SINGH_3_0"
+        "g_SINGH_3_0",
+        "g_JOSEPH_3_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T13:36:27.993025+03:00",
@@ -3561,7 +3562,7 @@
     },
     "espn_401925383": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MANDIĆ_0_1"
       ],
