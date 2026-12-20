@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T17:45:52.145744+03:00",
+  "updated_at": "2026-12-20T17:48:29.926399+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "45'+1'",
+      "status": "45'+4'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "45'+1'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -58,13 +58,14 @@
       },
       "scorersHome": [],
       "scorersAway": [
-        "Darío Osorio 18'"
+        "Darío Osorio 18'",
+        "Darío Osorio 45'+3'"
       ]
     },
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "85'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -89,7 +90,7 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "44'",
+      "status": "45'+2'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -109,8 +110,8 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Venezia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -131,26 +132,28 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "16'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "VfB Stuttgart",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Yuito Suzuki 16'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Castanet",
         "logo": "",
