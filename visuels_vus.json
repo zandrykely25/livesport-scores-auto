@@ -3405,7 +3405,8 @@
       "ht": true,
       "goals": [
         "g_MANDIĆ_0_1",
-        "g_MANDIĆ_1_1"
+        "g_MANDIĆ_1_1",
+        "g_RODRIGUINHO_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T14:33:26.458704+03:00",
@@ -3470,7 +3471,8 @@
       "ht": false,
       "goals": [
         "g_NEUBAUER_1_0",
-        "g_NEUBAUER_1_1"
+        "g_NEUBAUER_1_1",
+        "g_SAUER_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T15:31:15.348514+03:00",
@@ -3533,7 +3535,7 @@
       }
     },
     "espn_401882759": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_NIÑO_0_1"
@@ -3544,7 +3546,7 @@
       }
     },
     "espn_401882287": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3552,7 +3554,7 @@
       }
     },
     "espn_401930665": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
