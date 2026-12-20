@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T23:03:28.604194+03:00",
+  "updated_at": "2026-12-20T23:09:28.683846+03:00",
   "matches": [
     {
       "id": "espn_401882763",
       "competition": "Spanish LALIGA",
-      "status": "3'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401874777",
       "competition": "Italian Serie A",
-      "status": "18'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401884693",
       "competition": "German Bundesliga",
-      "status": "75'",
+      "status": "81'",
       "statusType": "live",
       "home": {
         "name": "Schalke 04",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401937580",
       "competition": "Coupe de France",
-      "status": "3'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Lens",
