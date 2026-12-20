@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T19:21:26.274274+03:00",
+  "updated_at": "2026-12-20T19:24:32.615584+03:00",
   "matches": [
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
