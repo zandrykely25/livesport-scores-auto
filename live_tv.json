@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:51:27.582498+03:00",
+  "updated_at": "2026-12-20T17:54:28.987968+03:00",
   "matches": [
     {
       "id": "espn_401878739",
@@ -24,8 +24,8 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "45'+7'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -132,7 +132,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "21'",
+      "status": "24'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
@@ -152,7 +152,7 @@
     {
       "id": "espn_401937566",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Castanet",
@@ -162,19 +162,20 @@
       "away": {
         "name": "Marseille",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [],
       "scorersAway": [
         "Igor Paixão 21'",
         "Amine Harit 31'",
-        "Alexi Koum 47'"
+        "Alexi Koum 47'",
+        "Amine Gouiri 51'"
       ]
     },
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Lyon",
@@ -197,7 +198,7 @@
     {
       "id": "espn_401937599",
       "competition": "Coupe de France",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Paris FC",
@@ -217,7 +218,7 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Sablé FC",
@@ -240,7 +241,7 @@
     {
       "id": "espn_401937596",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Valenciennes",
