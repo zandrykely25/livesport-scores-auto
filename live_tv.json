@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T15:18:28.385064+03:00",
+  "updated_at": "2026-12-20T15:21:24.984431+03:00",
   "matches": [
     {
       "id": "espn_401874836",
       "competition": "Italian Serie A",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Fiorentina",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
