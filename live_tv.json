@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T20:15:53.894153+03:00",
+  "updated_at": "2026-12-20T20:21:43.496363+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
@@ -14,18 +14,20 @@
       "away": {
         "name": "Manchester United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Christos Tzolis 7'",
         "Piero Hincapié 32'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Bruno Fernandes (P) 45'+4'"
+      ]
     },
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "15'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -43,8 +45,8 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "1. FC Union Berlin",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
@@ -65,8 +67,8 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Bressuire",
         "logo": "",
@@ -75,20 +77,21 @@
       "away": {
         "name": "Anglet Genets",
         "logo": "",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Anatole Dabin (P) 41'"
       ],
       "scorersAway": [
-        "Jimmy Estève 36'"
+        "Jimmy Estève 36'",
+        "Loan Husson 45'"
       ]
     },
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "FC Fleury 91",
         "logo": "",
@@ -107,8 +110,8 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Pays de Saint-Omer",
         "logo": "",
@@ -130,8 +133,8 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "44'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Riviera",
         "logo": "",
@@ -140,21 +143,22 @@
       "away": {
         "name": "AS Monaco",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [],
       "scorersAway": [
         "Ilies Belmokhtar 17'",
         "Matthis Abline 26'",
         "Folarin Balogun 30'",
-        "Sadibou Sané 37'"
+        "Sadibou Sané 37'",
+        "Folarin Balogun 45'+3'"
       ]
     },
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "43'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "US Marseille Endoume",
         "logo": "",
