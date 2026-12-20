@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T21:21:30.934946+03:00",
+  "updated_at": "2026-12-20T21:24:31.550503+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -81,59 +81,9 @@
       "scorersAway": []
     },
     {
-      "id": "espn_401884694",
-      "competition": "German Bundesliga",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "1. FC Union Berlin",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-        "score": 1
-      },
-      "away": {
-        "name": "TSG Hoffenheim",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 5
-      },
-      "scorersHome": [
-        "Leopold Querfeld 79'"
-      ],
-      "scorersAway": [
-        "Adam Daghim 6'",
-        "Adam Hlozek 14'",
-        "Adam Daghim 43'",
-        "Vladimír Coufal 64'",
-        "Valentin Lässig 90'"
-      ]
-    },
-    {
-      "id": "espn_401937570",
-      "competition": "Coupe de France",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Bressuire",
-        "logo": "",
-        "score": 1
-      },
-      "away": {
-        "name": "Anglet Genets",
-        "logo": "",
-        "score": 3
-      },
-      "scorersHome": [
-        "Anatole Dabin (P) 41'"
-      ],
-      "scorersAway": [
-        "Jimmy Estève 36'",
-        "Loan Husson 45'",
-        "Jimmy Estève 66'"
-      ]
-    },
-    {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -156,7 +106,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -178,46 +128,23 @@
       ]
     },
     {
-      "id": "espn_401937573",
-      "competition": "Coupe de France",
-      "status": "90'",
-      "statusType": "live",
-      "home": {
-        "name": "Riviera",
-        "logo": "",
-        "score": 0
-      },
-      "away": {
-        "name": "AS Monaco",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-        "score": 6
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Ilies Belmokhtar 17'",
-        "Matthis Abline 26'",
-        "Folarin Balogun 30'",
-        "Sadibou Sané 37'",
-        "Folarin Balogun 45'+3'",
-        "Ansu Fati 78'"
-      ]
-    },
-    {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
         "logo": "",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Bourg-Peronnas",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11895.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Alexandre Mangoni 90'"
+      ],
       "scorersAway": []
     }
   ]
