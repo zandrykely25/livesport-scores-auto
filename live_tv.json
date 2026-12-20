@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T16:15:47.783719+03:00",
+  "updated_at": "2026-12-20T16:18:29.896200+03:00",
   "matches": [
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "14'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401874836",
       "competition": "Italian Serie A",
-      "status": "82'",
+      "status": "85'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
