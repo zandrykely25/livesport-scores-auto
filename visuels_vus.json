@@ -3367,7 +3367,7 @@
     },
     "espn_401896704": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GONZÁLEZ_0_0",
         "g_GONZÁLEZ_1_0"
@@ -3381,7 +3381,7 @@
     },
     "espn_401878909": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BAZDAR_2_0",
         "g_SEBAOUI_2_0"
@@ -3430,7 +3430,7 @@
       }
     },
     "espn_401875507": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3438,7 +3438,7 @@
       }
     },
     "espn_401882126": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
