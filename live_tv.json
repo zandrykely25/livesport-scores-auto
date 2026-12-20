@@ -1,43 +1,24 @@
 {
-  "updated_at": "2026-12-20T22:18:45.225622+03:00",
+  "updated_at": "2026-12-20T22:24:29.881560+03:00",
   "matches": [
-    {
-      "id": "espn_401882766",
-      "competition": "Spanish LALIGA",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Alavés",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Elche",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Toni Martínez 59'",
-        "Lucas Boyé 71'"
-      ],
-      "scorersAway": []
-    },
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "88'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Levante",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Enes Ünal (P) 90'+1'"
+      ],
       "scorersAway": []
     },
     {
