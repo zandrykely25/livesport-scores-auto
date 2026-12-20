@@ -3509,7 +3509,7 @@
     },
     "espn_401940160": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_BRIZUELA_0_1"
       ],
