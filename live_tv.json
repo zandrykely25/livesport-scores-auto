@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T17:33:28.080362+03:00",
+  "updated_at": "2026-12-20T17:36:29.910199+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -40,7 +40,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "34'",
+      "status": "37'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -60,7 +60,7 @@
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "73'",
+      "status": "76'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -84,7 +84,7 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -96,13 +96,15 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Rolando Mandragora (P) 31'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -124,7 +126,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "4'",
+      "status": "6'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
@@ -163,8 +165,8 @@
     {
       "id": "espn_401937584",
       "competition": "Coupe de France",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Lyon",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
@@ -206,8 +208,8 @@
     {
       "id": "espn_401937568",
       "competition": "Coupe de France",
-      "status": "45'+3'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Sablé FC",
         "logo": "",
