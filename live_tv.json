@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T21:12:29.324353+03:00",
+  "updated_at": "2026-12-20T21:18:33.294967+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "83'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,8 +29,8 @@
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "41'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Alavés",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "41'",
+      "status": "45'+2'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "55'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "83'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -108,7 +108,7 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "83'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -132,7 +132,7 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "80'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -142,19 +142,20 @@
       "away": {
         "name": "Concarneau",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Kevin Farade (P) 74'"
       ],
       "scorersAway": [
-        "Kaïs Benabdelouahed 11'"
+        "Kaïs Benabdelouahed 11'",
+        "Flavio Da Silva 85'"
       ]
     },
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "82'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -178,7 +179,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "81'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -203,7 +204,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "80'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
