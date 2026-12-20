@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T20:36:26.774977+03:00",
+  "updated_at": "2026-12-20T20:39:27.999020+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -18,7 +18,8 @@
       },
       "scorersHome": [
         "Christos Tzolis 7'",
-        "Piero Hincapié 32'"
+        "Piero Hincapié 32'",
+        "Kai Havertz 49'"
       ],
       "scorersAway": [
         "Bruno Fernandes (P) 45'+4'"
@@ -27,7 +28,7 @@
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "5'",
+      "status": "8'",
       "statusType": "live",
       "home": {
         "name": "Alavés",
@@ -45,7 +46,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "4'",
+      "status": "7'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -63,7 +64,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "35'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -81,7 +82,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -103,7 +104,7 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -126,8 +127,8 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
         "logo": "",
@@ -146,7 +147,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "46'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -169,8 +170,8 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "Riviera",
         "logo": "",
@@ -193,8 +194,8 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
         "logo": "",
