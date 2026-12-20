@@ -3229,20 +3229,25 @@
     "espn_401937566": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_PAIXÃO_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T16:48:28.099147+03:00"
+        "kickoff_time": "2026-12-20T16:48:28.099147+03:00",
+        "g_PAIXÃO_0_1": "2026-12-20T17:09:21.756293+03:00"
       }
     },
     "espn_401937584": {
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_FERNANDEZ_0_1"
+        "g_FERNANDEZ_0_1",
+        "g_TACAFRED_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T16:48:28.099147+03:00",
-        "g_FERNANDEZ_0_1": "2026-12-20T17:01:20.757911+03:00"
+        "g_FERNANDEZ_0_1": "2026-12-20T17:01:20.757911+03:00",
+        "g_TACAFRED_0_1": "2026-12-20T17:09:21.756293+03:00"
       }
     },
     "espn_401937599": {
@@ -3259,9 +3264,12 @@
     "espn_401937568": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_NAGIDA_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T16:48:28.099147+03:00"
+        "kickoff_time": "2026-12-20T16:48:28.099147+03:00",
+        "g_NAGIDA_0_1": "2026-12-20T17:09:21.756293+03:00"
       }
     },
     "espn_401937596": {
@@ -3276,7 +3284,7 @@
       }
     },
     "espn_401878739": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3284,7 +3292,7 @@
       }
     },
     "espn_401879198": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3292,7 +3300,7 @@
       }
     },
     "espn_401878738": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3300,7 +3308,7 @@
       }
     },
     "espn_401874785": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3308,7 +3316,7 @@
       }
     },
     "espn_401875118": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3316,7 +3324,7 @@
       }
     },
     "espn_401899486": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3324,7 +3332,7 @@
       }
     },
     "espn_401889137": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3332,7 +3340,7 @@
       }
     },
     "espn_401925382": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
