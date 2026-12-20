@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:12:48.223243+03:00",
+  "updated_at": "2026-12-20T19:15:51.560038+03:00",
   "matches": [
     {
       "id": "espn_401882764",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
