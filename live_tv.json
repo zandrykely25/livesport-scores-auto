@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T17:39:25.410263+03:00",
+  "updated_at": "2026-12-20T17:42:30.154948+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "39'",
+      "status": "43'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -62,7 +62,7 @@
     {
       "id": "espn_401882759",
       "competition": "Spanish LALIGA",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -86,7 +86,7 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -106,7 +106,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -128,7 +128,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "9'",
+      "status": "12'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
