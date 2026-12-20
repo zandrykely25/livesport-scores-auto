@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T21:48:43.905960+03:00",
+  "updated_at": "2026-12-20T21:51:27.996432+03:00",
   "matches": [
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Alavés",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "58'",
+      "status": "60'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "90'+1'",
+      "status": "90'+4'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -63,7 +63,7 @@
     {
       "id": "espn_401884693",
       "competition": "German Bundesliga",
-      "status": "19'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Schalke 04",
