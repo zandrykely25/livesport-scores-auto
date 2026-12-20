@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T23:36:42.979283+03:00",
+  "updated_at": "2026-12-20T23:39:25.700259+03:00",
   "matches": [
     {
       "id": "espn_401882763",
       "competition": "Spanish LALIGA",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401937580",
       "competition": "Coupe de France",
-      "status": "36'",
+      "status": "39'",
       "statusType": "live",
       "home": {
         "name": "Lens",
