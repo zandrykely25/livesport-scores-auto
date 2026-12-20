@@ -3270,13 +3270,16 @@
     },
     "espn_401882764": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
-        "g_LLORENTE_0_0"
+        "g_LLORENTE_0_0",
+        "g_LLORENTE_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-20T18:18:32.516511+03:00",
-        "g_LLORENTE_0_0": "2026-12-20T19:03:23.650643+03:00"
+        "g_LLORENTE_0_0": "2026-12-20T19:03:23.650643+03:00",
+        "g_LLORENTE_0_1": "2026-12-20T19:06:30.186783+03:00",
+        "ht_time": "2026-12-20T19:06:30.186783+03:00"
       }
     },
     "espn_401883080": {
@@ -3335,7 +3338,7 @@
       }
     },
     "espn_401888215": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3343,7 +3346,7 @@
       }
     },
     "espn_401932151": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3351,7 +3354,7 @@
       }
     },
     "espn_401932155": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3359,7 +3362,7 @@
       }
     },
     "espn_401932099": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3375,7 +3378,7 @@
       }
     },
     "espn_401932097": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
