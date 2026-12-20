@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T19:42:40.882904+03:00",
+  "updated_at": "2026-12-20T19:48:30.783901+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "12'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "69'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "13'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -54,17 +54,18 @@
       "away": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [],
       "scorersAway": [
-        "Adam Daghim 6'"
+        "Adam Daghim 6'",
+        "Adam Hlozek 14'"
       ]
     },
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "11'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -82,7 +83,7 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "11'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -92,15 +93,17 @@
       "away": {
         "name": "Concarneau",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Kaïs Benabdelouahed 11'"
+      ]
     },
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "12'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -120,7 +123,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "11'",
+      "status": "17'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -138,7 +141,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "11'",
+      "status": "16'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
