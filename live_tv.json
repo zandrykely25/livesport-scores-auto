@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T18:45:52.072383+03:00",
+  "updated_at": "2026-12-20T18:51:46.987135+03:00",
   "matches": [
     {
       "id": "espn_401878739",
       "competition": "English Premier League",
-      "status": "87'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401879198",
       "competition": "English Premier League",
-      "status": "82'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401878738",
       "competition": "English Premier League",
-      "status": "86'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -73,7 +73,7 @@
     {
       "id": "espn_401882764",
       "competition": "Spanish LALIGA",
-      "status": "31'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Celta Vigo",
@@ -91,7 +91,7 @@
     {
       "id": "espn_401874785",
       "competition": "Italian Serie A",
-      "status": "86'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -111,7 +111,7 @@
     {
       "id": "espn_401875118",
       "competition": "Italian Serie A",
-      "status": "87'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Venezia",
@@ -134,7 +134,7 @@
     {
       "id": "espn_401884697",
       "competition": "German Bundesliga",
-      "status": "55'",
+      "status": "62'",
       "statusType": "live",
       "home": {
         "name": "SC Freiburg",
@@ -151,30 +151,6 @@
       ],
       "scorersAway": [
         "Maximilian Mittelstädt 48'"
-      ]
-    },
-    {
-      "id": "espn_401937584",
-      "competition": "Coupe de France",
-      "status": "95'",
-      "statusType": "live",
-      "home": {
-        "name": "Lyon",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-        "score": 2
-      },
-      "away": {
-        "name": "AS Nancy Lorraine",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Ruben Kluivert 25'",
-        "Keito Nakamura 45'+1'"
-      ],
-      "scorersAway": [
-        "Enzo Tacafred 13'",
-        "Lucas Schnepp 90'+2'"
       ]
     }
   ]
