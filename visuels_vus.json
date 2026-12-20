@@ -3468,9 +3468,12 @@
     "espn_401936729": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MARTÍNEZ_0_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T22:01:14.072552+03:00"
+        "kickoff_time": "2026-12-20T22:01:14.072552+03:00",
+        "g_MARTÍNEZ_0_0": "2026-12-20T22:09:27.479608+03:00"
       }
     },
     "espn_401932115": {
@@ -3482,7 +3485,7 @@
       }
     },
     "espn_401875505": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
