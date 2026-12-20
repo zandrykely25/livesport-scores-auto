@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T20:57:25.382742+03:00",
+  "updated_at": "2026-12-20T21:03:29.506598+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "68'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "26'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Alavés",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "26'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -65,8 +65,8 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Genoa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "68'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -106,7 +106,7 @@
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "68'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -130,7 +130,7 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "65'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -150,7 +150,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "67'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -174,7 +174,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "66'",
+      "status": "72'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -198,7 +198,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "65'",
+      "status": "71'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
