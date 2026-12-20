@@ -3541,13 +3541,16 @@
     "espn_401885016": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_RICHTER_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-20T15:31:15.348514+03:00"
+        "kickoff_time": "2026-12-20T15:31:15.348514+03:00",
+        "g_RICHTER_1_0": "2026-12-20T15:39:30.468888+03:00"
       }
     },
     "espn_401878910": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3555,7 +3558,7 @@
       }
     },
     "espn_401885018": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
