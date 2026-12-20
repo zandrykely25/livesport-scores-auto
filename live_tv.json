@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T20:54:32.454735+03:00",
+  "updated_at": "2026-12-20T20:57:25.382742+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -29,7 +29,7 @@
     {
       "id": "espn_401882766",
       "competition": "Spanish LALIGA",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Alavés",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Getafe",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -93,19 +93,20 @@
       "away": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 3
+        "score": 4
       },
       "scorersHome": [],
       "scorersAway": [
         "Adam Daghim 6'",
         "Adam Hlozek 14'",
-        "Adam Daghim 43'"
+        "Adam Daghim 43'",
+        "Vladimír Coufal 64'"
       ]
     },
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "65'",
+      "status": "68'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -115,20 +116,21 @@
       "away": {
         "name": "Anglet Genets",
         "logo": "",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Anatole Dabin (P) 41'"
       ],
       "scorersAway": [
         "Jimmy Estève 36'",
-        "Loan Husson 45'"
+        "Loan Husson 45'",
+        "Jimmy Estève 66'"
       ]
     },
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "62'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -148,7 +150,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -158,20 +160,21 @@
       "away": {
         "name": "Racing Besancon",
         "logo": "",
-        "score": 2
+        "score": 3
       },
       "scorersHome": [
         "Enzo Hairion 41'"
       ],
       "scorersAway": [
         "Alexis Chaillet 5'",
-        "Alexis Chaillet 18'"
+        "Alexis Chaillet 18'",
+        "Alexis Chaillet 65'"
       ]
     },
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -195,7 +198,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "63'",
+      "status": "65'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
