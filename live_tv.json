@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T23:12:25.959468+03:00",
+  "updated_at": "2026-12-20T23:15:49.523997+03:00",
   "matches": [
     {
       "id": "espn_401882763",
       "competition": "Spanish LALIGA",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Deportivo",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401874777",
       "competition": "Italian Serie A",
-      "status": "27'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Atalanta",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401884693",
       "competition": "German Bundesliga",
-      "status": "84'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Schalke 04",
@@ -64,19 +64,21 @@
     {
       "id": "espn_401937580",
       "competition": "Coupe de France",
-      "status": "12'",
+      "status": "15'",
       "statusType": "live",
       "home": {
         "name": "Lens",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Reipertswiller",
         "logo": "",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Michaël Cuisance 14'"
+      ],
       "scorersAway": []
     }
   ]
