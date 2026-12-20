@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T21:18:33.294967+03:00",
+  "updated_at": "2026-12-20T21:21:30.934946+03:00",
   "matches": [
     {
       "id": "espn_401879204",
       "competition": "English Premier League",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -47,8 +47,8 @@
     {
       "id": "espn_401882761",
       "competition": "Spanish LALIGA",
-      "status": "45'+2'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Getafe",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401875045",
       "competition": "Italian Serie A",
-      "status": "61'",
+      "status": "64'",
       "statusType": "live",
       "home": {
         "name": "Genoa",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401884694",
       "competition": "German Bundesliga",
-      "status": "89'",
+      "status": "90'+2'",
       "statusType": "live",
       "home": {
         "name": "1. FC Union Berlin",
@@ -93,7 +93,7 @@
       "away": {
         "name": "TSG Hoffenheim",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-        "score": 4
+        "score": 5
       },
       "scorersHome": [
         "Leopold Querfeld 79'"
@@ -102,13 +102,14 @@
         "Adam Daghim 6'",
         "Adam Hlozek 14'",
         "Adam Daghim 43'",
-        "Vladimír Coufal 64'"
+        "Vladimír Coufal 64'",
+        "Valentin Lässig 90'"
       ]
     },
     {
       "id": "espn_401937570",
       "competition": "Coupe de France",
-      "status": "90'",
+      "status": "90'+3'",
       "statusType": "live",
       "home": {
         "name": "Bressuire",
@@ -132,7 +133,7 @@
     {
       "id": "espn_401937578",
       "competition": "Coupe de France",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "FC Fleury 91",
@@ -155,7 +156,7 @@
     {
       "id": "espn_401937583",
       "competition": "Coupe de France",
-      "status": "88'",
+      "status": "90'+1'",
       "statusType": "live",
       "home": {
         "name": "Pays de Saint-Omer",
@@ -179,7 +180,7 @@
     {
       "id": "espn_401937573",
       "competition": "Coupe de France",
-      "status": "87'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "Riviera",
@@ -204,7 +205,7 @@
     {
       "id": "espn_401937574",
       "competition": "Coupe de France",
-      "status": "87'",
+      "status": "90'",
       "statusType": "live",
       "home": {
         "name": "US Marseille Endoume",
