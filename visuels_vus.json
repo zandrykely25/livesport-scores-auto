@@ -3387,10 +3387,13 @@
     "espn_401937574": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_MANGONI_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-20T19:33:56.096615+03:00",
-        "ht_time": "2026-12-20T20:21:39.839865+03:00"
+        "ht_time": "2026-12-20T20:21:39.839865+03:00",
+        "g_MANGONI_1_0": "2026-12-20T21:24:56.008681+03:00"
       }
     },
     "espn_401875045": {
@@ -3422,7 +3425,7 @@
     },
     "espn_401878908": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PERRE_1_0",
         "g_PERRE_1_1",
@@ -3469,7 +3472,7 @@
     },
     "espn_401896707": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-20T20:33:26.225089+03:00",
