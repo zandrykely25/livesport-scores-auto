@@ -3461,7 +3461,7 @@
     },
     "espn_401933657": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GORODOVOY_1_0"
       ],
