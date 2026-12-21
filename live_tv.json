@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T00:18:31.388249+03:00",
+  "updated_at": "2026-12-22T00:21:25.389624+03:00",
   "matches": [
     {
       "id": "espn_401879202",
       "competition": "English Premier League",
-      "status": "60'",
+      "status": "63'",
       "statusType": "live",
       "home": {
         "name": "Chelsea",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401882765",
       "competition": "Spanish LALIGA",
-      "status": "55'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Athletic Club",
