@@ -3451,7 +3451,7 @@
       }
     },
     "espn_401888220": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3459,7 +3459,7 @@
       }
     },
     "espn_401933657": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3467,11 +3467,14 @@
       }
     },
     "espn_401900903": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BROWNHILL_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-21T20:03:25.042507+03:00"
+        "kickoff_time": "2026-12-21T20:03:25.042507+03:00",
+        "g_BROWNHILL_0_1": "2026-12-21T20:07:01.964300+03:00"
       }
     }
   }
