@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-12-22T00:27:42.707908+03:00",
+  "updated_at": "2026-12-22T00:33:28.395686+03:00",
   "matches": [
     {
       "id": "espn_401879202",
       "competition": "English Premier League",
-      "status": "69'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Aston Villa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
         "score": 2
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "João Pedro 74'"
+      ],
       "scorersAway": [
         "Alysson 9'",
         "Alysson 37'"
@@ -25,12 +27,12 @@
     {
       "id": "espn_401882765",
       "competition": "Spanish LALIGA",
-      "status": "64'",
+      "status": "70'",
       "statusType": "live",
       "home": {
         "name": "Athletic Club",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Real Betis",
@@ -38,7 +40,8 @@
         "score": 1
       },
       "scorersHome": [
-        "Robert Navarro 49'"
+        "Robert Navarro 49'",
+        "Nico Williams 66'"
       ],
       "scorersAway": [
         "Nelson Deossa 10'"
