@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T23:42:28.089035+03:00",
+  "updated_at": "2026-12-21T23:57:27.434525+03:00",
   "matches": [
     {
       "id": "espn_401879202",
       "competition": "English Premier League",
-      "status": "43'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Chelsea",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
@@ -25,8 +25,8 @@
     {
       "id": "espn_401882765",
       "competition": "Spanish LALIGA",
-      "status": "41'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Athletic Club",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
