@@ -3487,17 +3487,18 @@
     },
     "espn_401882765": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_DEOSSA_0_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-21T23:03:53.292957+03:00",
-        "g_DEOSSA_0_1": "2026-12-21T23:12:30.500388+03:00"
+        "g_DEOSSA_0_1": "2026-12-21T23:12:30.500388+03:00",
+        "ht_time": "2026-12-21T23:54:30.012369+03:00"
       }
     },
     "espn_401885362": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
