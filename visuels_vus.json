@@ -3531,7 +3531,7 @@
     },
     "espn_401880833": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ABBOTT_0_0",
         "g_ABBOTT_1_0"
