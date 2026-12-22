@@ -3479,7 +3479,7 @@
     },
     "espn_401936555": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MULLINS_1_0",
         "g_MULLINS_2_0",
