@@ -1,54 +1,10 @@
 {
-  "updated_at": "2026-12-26T19:51:30.742547+03:00",
+  "updated_at": "2026-12-26T19:54:29.346922+03:00",
   "matches": [
-    {
-      "id": "espn_401879197",
-      "competition": "English Premier League",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Everton",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Sunderland",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "score": 2
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Nilson Angulo 41'",
-        "Noah Sadiki 70'"
-      ]
-    },
-    {
-      "id": "espn_401878734",
-      "competition": "English Premier League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Fulham",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Brighton & Hove Albion",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 4
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "Jack Hinshelwood 6'",
-        "Jack Hinshelwood 50'",
-        "Charalambos Kostoulas 57'",
-        "Yasin Ayari 90'"
-      ]
-    },
     {
       "id": "espn_401879196",
       "competition": "English Premier League",
-      "status": "90'+3'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -61,26 +17,6 @@
         "score": 0
       },
       "scorersHome": [],
-      "scorersAway": []
-    },
-    {
-      "id": "espn_401878731",
-      "competition": "English Premier League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Tottenham Hotspur",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "score": 1
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "James Maddison 12'"
-      ],
       "scorersAway": []
     }
   ]
