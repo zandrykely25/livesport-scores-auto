@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T19:42:34.423885+03:00",
+  "updated_at": "2026-12-26T19:45:50.894201+03:00",
   "matches": [
     {
       "id": "espn_401879197",
       "competition": "English Premier League",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Everton",
@@ -25,7 +25,7 @@
     {
       "id": "espn_401878734",
       "competition": "English Premier League",
-      "status": "84'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -47,7 +47,7 @@
     {
       "id": "espn_401879196",
       "competition": "English Premier League",
-      "status": "84'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401878731",
       "competition": "English Premier League",
-      "status": "85'",
+      "status": "88'",
       "statusType": "live",
       "home": {
         "name": "Tottenham Hotspur",
