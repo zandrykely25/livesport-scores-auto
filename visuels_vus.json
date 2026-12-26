@@ -3600,7 +3600,8 @@
       "lineup": true,
       "ht": true,
       "goals": [
-        "g_BLAIR_0_0"
+        "g_BLAIR_0_0",
+        "g_BLAIR_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T15:33:26.802764+03:00",
