@@ -2445,7 +2445,8 @@
       "ht": false,
       "goals": [
         "g_EDWARDS_1_0",
-        "g_EDWARDS_2_0"
+        "g_EDWARDS_2_0",
+        "g_LEONARD_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
@@ -2465,9 +2466,12 @@
     "espn_401880700": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_VINCENT-YOUNG_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:01:14.218835+03:00"
+        "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
+        "g_VINCENT-YOUNG_1_0": "2026-12-26T18:33:45.063205+03:00"
       }
     },
     "espn_401880699": {
@@ -2524,11 +2528,13 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_SCOTT-MORRISS_0_1"
+        "g_SCOTT-MORRISS_0_1",
+        "g_SCOTT-MORRISS_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
-        "g_SCOTT-MORRISS_0_1": "2026-12-26T18:09:29.040446+03:00"
+        "g_SCOTT-MORRISS_0_1": "2026-12-26T18:09:29.040446+03:00",
+        "g_SCOTT-MORRISS_1_1": "2026-12-26T18:33:45.063205+03:00"
       }
     },
     "espn_401880692": {
@@ -2582,11 +2588,13 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_KELLY_0_1"
+        "g_KELLY_0_1",
+        "g_KELLY_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
-        "g_KELLY_0_1": "2026-12-26T18:27:31.939498+03:00"
+        "g_KELLY_0_1": "2026-12-26T18:27:31.939498+03:00",
+        "g_KELLY_0_2": "2026-12-26T18:33:45.063205+03:00"
       }
     },
     "espn_401878499": {
@@ -2702,9 +2710,12 @@
     "espn_401878300": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ESSELINK_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:03:32.735340+03:00"
+        "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
+        "g_ESSELINK_0_1": "2026-12-26T18:33:45.063205+03:00"
       }
     },
     "espn_401878297": {
