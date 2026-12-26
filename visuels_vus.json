@@ -2349,7 +2349,8 @@
         "g_SHADE_3_0",
         "g_BAILEY_3_1",
         "g_SWANSON_3_1",
-        "g_SHADE_3_1"
+        "g_SHADE_3_1",
+        "g_BRAVO_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
@@ -2423,7 +2424,7 @@
     },
     "espn_401880046": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_YATES_0_1"
       ],
@@ -2479,7 +2480,7 @@
     },
     "espn_401880039": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_EDWARDS_1_0",
         "g_EDWARDS_2_0",
@@ -2516,7 +2517,7 @@
     },
     "espn_401880699": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PRESSLEY_0_1",
         "g_PRESSLEY_0_2",
@@ -2532,7 +2533,7 @@
     },
     "espn_401880698": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LYNCH_0_1"
       ],
@@ -2572,13 +2573,14 @@
     },
     "espn_401880693": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SCOTT-MORRISS_0_1",
         "g_SCOTT-MORRISS_1_1",
         "g_SCOTT-MORRISS_2_1",
         "g_SCOTT-MORRISS_3_1",
-        "g_HILL_3_1"
+        "g_HILL_3_1",
+        "g_ROBSON_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
@@ -2683,7 +2685,7 @@
     },
     "espn_401878498": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LLOYD_1_1",
         "g_SINCLAIR_1_1",
@@ -2692,7 +2694,8 @@
         "g_MCGOWAN_2_1",
         "g_LLOYD_2_2",
         "g_SINCLAIR_2_2",
-        "g_MCGOWAN_2_2"
+        "g_MCGOWAN_2_2",
+        "g_O'REILLY_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
@@ -2757,7 +2760,7 @@
     },
     "espn_401880073": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_GODDEN_1_0",
         "g_GODDEN_1_1",
@@ -2782,7 +2785,7 @@
     },
     "espn_401880070": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
@@ -2807,7 +2810,7 @@
     },
     "espn_401879679": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CASTELLANOS_1_0",
         "g_CASTELLANOS_1_1",
@@ -2823,9 +2826,10 @@
     },
     "espn_401878301": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
-        "g_FIELDSON_1_1"
+        "g_FIELDSON_1_1",
+        "g_WESTLEY_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
@@ -2850,7 +2854,7 @@
     },
     "espn_401878297": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_NISBET_0_1",
         "g_NISBET_1_1",
@@ -2916,7 +2920,7 @@
     },
     "espn_401880696": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_HALE_0_1",
         "g_HALE_1_1",
@@ -2943,7 +2947,7 @@
     },
     "espn_401889133": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_OLOMOLA_0_1",
         "g_OLOMOLA_1_1",
@@ -2965,7 +2969,7 @@
     },
     "espn_401889131": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SCOTT_1_0",
         "g_SCOTT_1_1",
@@ -2986,7 +2990,7 @@
     },
     "espn_401889129": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JOHN-LEWIS_1_1",
         "g_DEEMING_1_1",
@@ -3007,7 +3011,7 @@
     },
     "espn_401889127": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
@@ -3038,7 +3042,7 @@
     },
     "espn_401889411": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_TWAMLEY_1_0"
       ],
@@ -3050,7 +3054,7 @@
     },
     "espn_401889125": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
