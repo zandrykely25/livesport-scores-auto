@@ -3601,7 +3601,7 @@
       }
     },
     "espn_401892116": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_BORRELLO_1_0"
