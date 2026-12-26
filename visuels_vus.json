@@ -21,40 +21,6 @@
     "2026-12-26"
   ],
   "matchs": {
-    "espn_401875509": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_ZECHIËL_1_0",
-        "g_ZECHIËL_1_1",
-        "g_WEIDMANN_1_1",
-        "g_ZECHIËL_1_2",
-        "g_WEIDMANN_1_2",
-        "g_ZECHIËL_1_3",
-        "g_WEIDMANN_1_3",
-        "g_TAHA_1_3",
-        "g_ZECHIËL_1_4",
-        "g_WEIDMANN_1_4",
-        "g_TAHA_1_4",
-        "g_HLYNSSON_1_4"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-20T16:33:24.762210+03:00",
-        "g_ZECHIËL_1_0": "2026-12-20T16:42:24.082752+03:00",
-        "ht_time": "2026-12-20T17:21:25.161237+03:00",
-        "g_ZECHIËL_1_1": "2026-12-20T17:48:29.303368+03:00",
-        "g_WEIDMANN_1_1": "2026-12-20T17:48:29.303368+03:00",
-        "g_ZECHIËL_1_2": "2026-12-20T17:57:38.545936+03:00",
-        "g_WEIDMANN_1_2": "2026-12-20T17:57:38.545936+03:00",
-        "g_ZECHIËL_1_3": "2026-12-20T18:03:49.682460+03:00",
-        "g_WEIDMANN_1_3": "2026-12-20T18:03:49.682460+03:00",
-        "g_TAHA_1_3": "2026-12-20T18:03:49.682460+03:00",
-        "g_ZECHIËL_1_4": "2026-12-20T18:09:44.257098+03:00",
-        "g_WEIDMANN_1_4": "2026-12-20T18:09:44.257098+03:00",
-        "g_TAHA_1_4": "2026-12-20T18:09:44.257098+03:00",
-        "g_HLYNSSON_1_4": "2026-12-20T18:09:44.257098+03:00"
-      }
-    },
     "espn_401875504": {
       "lineup": true,
       "ht": true,
@@ -2349,7 +2315,7 @@
       }
     },
     "espn_401879197": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2357,15 +2323,18 @@
       }
     },
     "espn_401878734": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_HINSHELWOOD_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:01:14.218835+03:00"
+        "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
+        "g_HINSHELWOOD_0_1": "2026-12-26T18:06:47.809758+03:00"
       }
     },
     "espn_401879196": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2373,7 +2342,7 @@
       }
     },
     "espn_401880074": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2381,7 +2350,7 @@
       }
     },
     "espn_401880071": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2389,7 +2358,7 @@
       }
     },
     "espn_401880069": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2397,7 +2366,7 @@
       }
     },
     "espn_401879678": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2405,7 +2374,7 @@
       }
     },
     "espn_401878302": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2413,7 +2382,7 @@
       }
     },
     "espn_401880049": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2421,7 +2390,7 @@
       }
     },
     "espn_401880048": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2429,7 +2398,7 @@
       }
     },
     "espn_401880046": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2437,15 +2406,18 @@
       }
     },
     "espn_401880044": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_WELLS_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:01:14.218835+03:00"
+        "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
+        "g_WELLS_1_0": "2026-12-26T18:06:47.809758+03:00"
       }
     },
     "espn_401880042": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2453,7 +2425,7 @@
       }
     },
     "espn_401880041": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2461,7 +2433,7 @@
       }
     },
     "espn_401880039": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2469,7 +2441,7 @@
       }
     },
     "espn_401880038": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2477,7 +2449,7 @@
       }
     },
     "espn_401880700": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2485,7 +2457,7 @@
       }
     },
     "espn_401880699": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2493,7 +2465,7 @@
       }
     },
     "espn_401880698": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2501,15 +2473,16 @@
       }
     },
     "espn_401880697": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:01:14.218835+03:00"
+        "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
+        "g_BONIS_1_0": "2026-12-26T18:06:47.809758+03:00"
       }
     },
     "espn_401880695": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_ETETE_0_1"
@@ -2520,7 +2493,7 @@
       }
     },
     "espn_401880693": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2528,7 +2501,7 @@
       }
     },
     "espn_401880692": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2536,7 +2509,7 @@
       }
     },
     "espn_401880691": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2544,7 +2517,7 @@
       }
     },
     "espn_401880690": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2552,7 +2525,7 @@
       }
     },
     "espn_401880689": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2560,7 +2533,7 @@
       }
     },
     "espn_401889130": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2568,7 +2541,7 @@
       }
     },
     "espn_401889128": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2576,7 +2549,7 @@
       }
     },
     "espn_401878499": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2584,7 +2557,7 @@
       }
     },
     "espn_401878498": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2592,7 +2565,7 @@
       }
     },
     "espn_401878497": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_SMYTH_1_0"
@@ -2603,7 +2576,7 @@
       }
     },
     "espn_401878731": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2611,7 +2584,7 @@
       }
     },
     "espn_401880076": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2627,7 +2600,7 @@
       }
     },
     "espn_401880072": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2643,7 +2616,7 @@
       }
     },
     "espn_401879680": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2667,7 +2640,7 @@
       }
     },
     "espn_401878300": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2691,7 +2664,7 @@
       }
     },
     "espn_401880045": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2699,7 +2672,7 @@
       }
     },
     "espn_401880043": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2707,7 +2680,7 @@
       }
     },
     "espn_401880040": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2715,23 +2688,25 @@
       }
     },
     "espn_401880696": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:03:32.735340+03:00"
+        "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
+        "g_HALE_0_1": "2026-12-26T18:06:47.809758+03:00"
       }
     },
     "espn_401889133": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:03:32.735340+03:00"
+        "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
+        "g_OLOMOLA_0_1": "2026-12-26T18:06:47.809758+03:00"
       }
     },
     "espn_401889131": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2755,7 +2730,7 @@
       }
     },
     "espn_401889126": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2776,6 +2751,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:03:32.735340+03:00"
+      }
+    },
+    "espn_401878903": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-26T18:06:47.809758+03:00"
       }
     }
   }
