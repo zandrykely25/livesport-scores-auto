@@ -3509,7 +3509,7 @@
       }
     },
     "espn_401880075": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3517,7 +3517,7 @@
       }
     },
     "espn_401879681": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3525,7 +3525,7 @@
       }
     },
     "espn_401878737": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3541,7 +3541,7 @@
       }
     },
     "espn_401889135": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3549,7 +3549,7 @@
       }
     },
     "espn_401889132": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
