@@ -1,28 +1,4 @@
 {
-  "updated_at": "2026-12-27T00:57:43.810272+03:00",
-  "matches": [
-    {
-      "id": "espn_401878732",
-      "competition": "English Premier League",
-      "status": "90'+8'",
-      "statusType": "live",
-      "home": {
-        "name": "Newcastle United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Manchester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Jacob Murphy 41'"
-      ],
-      "scorersAway": [
-        "Erling Haaland 17'",
-        "Jérémy Doku 44'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-27T01:01:22.811331+03:00",
+  "matches": []
 }
