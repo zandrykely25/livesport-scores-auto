@@ -2452,7 +2452,7 @@
     },
     "espn_401880042": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MIZOUNI_0_1",
         "g_MIZOUNI_1_1",
@@ -2676,7 +2676,7 @@
     },
     "espn_401878499": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:01:14.218835+03:00",
@@ -2878,7 +2878,7 @@
     },
     "espn_401880047": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_MAY_1_0"
       ],
@@ -3063,7 +3063,7 @@
     },
     "espn_401878903": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-26T18:06:47.809758+03:00",
@@ -3073,9 +3073,12 @@
     "espn_401880694": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CANNON_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-26T18:31:04.680860+03:00"
+        "kickoff_time": "2026-12-26T18:31:04.680860+03:00",
+        "g_CANNON_1_0": "2026-12-26T19:01:14.929924+03:00"
       }
     }
   }
