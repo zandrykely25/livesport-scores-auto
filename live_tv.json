@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T23:15:53.483239+03:00",
+  "updated_at": "2026-12-26T23:18:30.344829+03:00",
   "matches": [
     {
       "id": "espn_401878732",
       "competition": "English Premier League",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Newcastle United",
@@ -14,10 +14,12 @@
       "away": {
         "name": "Manchester City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Erling Haaland 17'"
+      ]
     }
   ]
 }
