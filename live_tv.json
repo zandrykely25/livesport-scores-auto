@@ -1,26 +1,4 @@
 {
-  "updated_at": "2026-12-27T21:21:27.874344+03:00",
-  "matches": [
-    {
-      "id": "espn_401879195",
-      "competition": "English Premier League",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Manchester United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Nottingham Forest",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Youri Tielemans 47'",
-        "Marcus Rashford 51'"
-      ],
-      "scorersAway": []
-    }
-  ]
+  "updated_at": "2026-12-27T21:27:33.587748+03:00",
+  "matches": []
 }
