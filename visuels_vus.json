@@ -3409,7 +3409,7 @@
     },
     "espn_401899474": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-27T17:03:27.761743+03:00",
@@ -3418,7 +3418,7 @@
     },
     "espn_401899471": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ABIUSO_0_1",
         "g_ABIUSO_0_2",
@@ -3434,7 +3434,7 @@
     },
     "espn_401899470": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FRANZONI_0_0",
         "g_FRANZONI_1_0"
