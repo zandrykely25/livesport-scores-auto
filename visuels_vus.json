@@ -3480,11 +3480,14 @@
       }
     },
     "espn_401892115": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DELBRIDGE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-27T10:01:33.163877+03:00"
+        "kickoff_time": "2026-12-27T10:01:33.163877+03:00",
+        "g_DELBRIDGE_1_0": "2026-12-27T10:09:25.889612+03:00"
       }
     }
   }
