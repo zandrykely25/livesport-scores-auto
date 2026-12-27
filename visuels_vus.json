@@ -3496,11 +3496,13 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_CVETKOVIC_1_0"
+        "g_CVETKOVIC_1_0",
+        "g_COOSEMANS_1_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-27T15:33:29.300520+03:00",
-        "g_CVETKOVIC_1_0": "2026-12-27T15:45:46.871231+03:00"
+        "g_CVETKOVIC_1_0": "2026-12-27T15:45:46.871231+03:00",
+        "g_COOSEMANS_1_0": "2026-12-27T15:57:33.337756+03:00"
       }
     }
   }
