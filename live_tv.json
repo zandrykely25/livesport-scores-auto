@@ -1,29 +1,4 @@
 {
-  "updated_at": "2026-12-27T18:51:28.179382+03:00",
-  "matches": [
-    {
-      "id": "espn_401878736",
-      "competition": "English Premier League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Coventry City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Chelsea",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "score": 3
-      },
-      "scorersHome": [
-        "Ephron Mason-Clark 76'"
-      ],
-      "scorersAway": [
-        "João Pedro 7'",
-        "João Pedro 56'",
-        "João Pedro 62'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-27T18:57:25.331657+03:00",
+  "matches": []
 }
