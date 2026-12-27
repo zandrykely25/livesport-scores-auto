@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T22:45:55.666153+03:00",
+  "updated_at": "2026-12-27T22:48:41.924323+03:00",
   "matches": [
     {
       "id": "espn_401878735",
       "competition": "English Premier League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Crystal Palace",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
