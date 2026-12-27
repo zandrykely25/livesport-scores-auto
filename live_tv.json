@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-12-27T23:36:30.426115+03:00",
+  "updated_at": "2026-12-27T23:39:23.944166+03:00",
   "matches": [
     {
       "id": "espn_401878735",
       "competition": "English Premier League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Axel Disasi 80'"
+      ],
       "scorersAway": [
         "Kai Havertz 71'"
       ]
