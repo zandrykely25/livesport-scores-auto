@@ -3358,13 +3358,16 @@
     "espn_401878736": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_PEDRO_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-27T17:01:09.792782+03:00"
+        "kickoff_time": "2026-12-27T17:01:09.792782+03:00",
+        "g_PEDRO_0_1": "2026-12-27T17:09:25.897874+03:00"
       }
     },
     "espn_401899479": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3372,7 +3375,7 @@
       }
     },
     "espn_401899477": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3380,7 +3383,7 @@
       }
     },
     "espn_401899475": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3388,7 +3391,7 @@
       }
     },
     "espn_401899474": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3396,15 +3399,18 @@
       }
     },
     "espn_401899471": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ABIUSO_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-27T17:03:27.761743+03:00"
+        "kickoff_time": "2026-12-27T17:03:27.761743+03:00",
+        "g_ABIUSO_0_1": "2026-12-27T17:09:25.897874+03:00"
       }
     },
     "espn_401899470": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
