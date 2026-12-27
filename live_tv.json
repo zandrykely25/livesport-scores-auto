@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T17:45:50.090987+03:00",
+  "updated_at": "2026-12-27T17:48:30.617017+03:00",
   "matches": [
     {
       "id": "espn_401878736",
       "competition": "English Premier League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
