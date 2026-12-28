@@ -3216,15 +3216,18 @@
       }
     },
     "espn_401889410": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CLARKE_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-28T18:03:29.958098+03:00"
+        "kickoff_time": "2026-12-28T18:03:29.958098+03:00",
+        "g_CLARKE_0_1": "2026-12-28T18:10:15.736161+03:00"
       }
     },
     "espn_401889121": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3232,7 +3235,7 @@
       }
     },
     "espn_401889120": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_NORWOOD_0_1"
@@ -3243,7 +3246,7 @@
       }
     },
     "espn_401889117": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3259,7 +3262,7 @@
       }
     },
     "espn_401889123": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3267,7 +3270,7 @@
       }
     },
     "espn_401889114": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
