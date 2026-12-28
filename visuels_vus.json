@@ -3264,7 +3264,8 @@
       "ht": true,
       "goals": [
         "g_NORWOOD_0_1",
-        "g_NORWOOD_0_2"
+        "g_NORWOOD_0_2",
+        "g_HEWITT_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-28T18:03:29.958098+03:00",
