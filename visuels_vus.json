@@ -23,34 +23,6 @@
     "2026-12-28"
   ],
   "matchs": {
-    "espn_401937574": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_MANGONI_1_0"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-20T19:33:56.096615+03:00",
-        "ht_time": "2026-12-20T20:21:39.839865+03:00",
-        "g_MANGONI_1_0": "2026-12-20T21:24:56.008681+03:00"
-      }
-    },
-    "espn_401875045": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_ZARRAGA_0_1",
-        "g_ZARRAGA_0_2",
-        "g_GUEYE_0_2"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-20T20:03:25.824929+03:00",
-        "ht_time": "2026-12-20T20:51:23.315059+03:00",
-        "g_ZARRAGA_0_1": "2026-12-20T21:27:27.062733+03:00",
-        "g_ZARRAGA_0_2": "2026-12-20T21:36:55.713666+03:00",
-        "g_GUEYE_0_2": "2026-12-20T21:36:55.713666+03:00"
-      }
-    },
     "espn_401882766": {
       "lineup": true,
       "ht": true,
@@ -3228,7 +3200,7 @@
       }
     },
     "espn_401889124": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3236,7 +3208,7 @@
       }
     },
     "espn_401889118": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3262,9 +3234,12 @@
     "espn_401889120": {
       "lineup": false,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_NORWOOD_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-28T18:03:29.958098+03:00"
+        "kickoff_time": "2026-12-28T18:03:29.958098+03:00",
+        "g_NORWOOD_0_1": "2026-12-28T18:06:28.566339+03:00"
       }
     },
     "espn_401889117": {
@@ -3276,11 +3251,27 @@
       }
     },
     "espn_401889115": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-28T18:03:29.958098+03:00"
+      }
+    },
+    "espn_401889123": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-28T18:06:28.566339+03:00"
+      }
+    },
+    "espn_401889114": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2026-12-28T18:06:28.566339+03:00"
       }
     }
   }
