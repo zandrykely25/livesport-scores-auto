@@ -3447,9 +3447,12 @@
     "espn_401913213": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_TAYLOR-YOUNG_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-28T09:01:18.223353+03:00"
+        "kickoff_time": "2026-12-28T09:01:18.223353+03:00",
+        "g_TAYLOR-YOUNG_0_1": "2026-12-28T09:18:27.741957+03:00"
       }
     }
   }
