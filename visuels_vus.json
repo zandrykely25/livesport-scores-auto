@@ -3263,7 +3263,7 @@
     },
     "espn_401889117": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CARTER_1_0",
         "g_HARRIES_1_0",
@@ -3274,7 +3274,8 @@
         "g_AUSTIN_1_2",
         "g_CARTER_1_3",
         "g_HARRIES_1_3",
-        "g_AUSTIN_1_3"
+        "g_AUSTIN_1_3",
+        "g_HALL_1_3"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-28T18:03:29.958098+03:00",
@@ -3312,7 +3313,7 @@
     },
     "espn_401889114": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CUMMINGS_0_1"
       ],
