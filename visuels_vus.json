@@ -2712,9 +2712,12 @@
     "espn_401880684": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_DOYLE_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T22:48:49.220342+03:00"
+        "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
+        "g_DOYLE_1_0": "2026-12-29T23:06:32.646333+03:00"
       }
     },
     "espn_401880683": {
@@ -2796,7 +2799,7 @@
       }
     },
     "espn_401880026": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2804,7 +2807,7 @@
       }
     },
     "espn_401879677": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
