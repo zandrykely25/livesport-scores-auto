@@ -2624,7 +2624,7 @@
     },
     "espn_401879669": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WIDELL_0_1",
         "g_WIDELL_1_1",
@@ -2669,7 +2669,7 @@
     },
     "espn_401880037": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WELLS_0_1",
         "g_WELLS_0_2"
@@ -2683,7 +2683,7 @@
     },
     "espn_401880036": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KIRK_1_0"
       ],
@@ -2695,7 +2695,7 @@
     },
     "espn_401880035": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CONNOLLY_0_1",
         "g_CONNOLLY_0_2",
@@ -2720,7 +2720,7 @@
     },
     "espn_401880032": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
@@ -2742,7 +2742,7 @@
     },
     "espn_401880030": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LIONGOLA_1_0"
       ],
@@ -2754,7 +2754,7 @@
     },
     "espn_401880029": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_DIAMOND_1_0"
       ],
@@ -2767,7 +2767,7 @@
     },
     "espn_401880688": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_WALTON_1_0",
         "g_WALTON_2_0",
@@ -2860,7 +2860,7 @@
     },
     "espn_401880680": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
@@ -2869,7 +2869,7 @@
     },
     "espn_401880679": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
@@ -2890,7 +2890,7 @@
     },
     "espn_401880677": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_STONES_1_0"
       ],
@@ -2902,7 +2902,7 @@
     },
     "espn_401889122": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_HMAMI_0_1",
         "g_HMAMI_0_2",
@@ -2918,7 +2918,7 @@
     },
     "espn_401889116": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JAIYESIMI_1_0"
       ],
