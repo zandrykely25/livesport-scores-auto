@@ -3409,11 +3409,14 @@
       }
     },
     "espn_401892112": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MCGARRY_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T11:48:31.427797+03:00"
+        "kickoff_time": "2026-12-29T11:48:31.427797+03:00",
+        "g_MCGARRY_0_1": "2026-12-29T11:54:29.548314+03:00"
       }
     }
   }
