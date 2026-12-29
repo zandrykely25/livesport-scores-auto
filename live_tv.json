@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T22:57:41.103826+03:00",
+  "updated_at": "2026-12-29T23:03:49.532172+03:00",
   "matches": [
     {
       "id": "espn_401879190",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Hull City",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879186",
       "competition": "English Premier League",
-      "status": "28'",
+      "status": "34'",
       "statusType": "live",
       "home": {
         "name": "Tottenham Hotspur",
@@ -34,12 +34,14 @@
       "away": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Omar Marmoush 4'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Charalambos Kostoulas 33'"
+      ]
     }
   ]
 }
