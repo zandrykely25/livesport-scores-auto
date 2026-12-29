@@ -2624,17 +2624,23 @@
     "espn_401880037": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_WELLS_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T22:48:49.220342+03:00"
+        "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
+        "g_WELLS_0_1": "2026-12-29T22:54:26.656631+03:00"
       }
     },
     "espn_401880036": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_KIRK_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T22:48:49.220342+03:00"
+        "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
+        "g_KIRK_1_0": "2026-12-29T22:54:26.656631+03:00"
       }
     },
     "espn_401880035": {
@@ -2654,7 +2660,7 @@
       }
     },
     "espn_401880032": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2670,7 +2676,7 @@
       }
     },
     "espn_401880030": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2686,7 +2692,7 @@
       }
     },
     "espn_401880688": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2705,11 +2711,13 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_LAKIN_0_1"
+        "g_LAKIN_0_1",
+        "g_LAKIN_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
-        "g_LAKIN_0_1": "2026-12-29T22:48:49.220342+03:00"
+        "g_LAKIN_0_1": "2026-12-29T22:48:49.220342+03:00",
+        "g_LAKIN_1_1": "2026-12-29T22:54:26.656631+03:00"
       }
     },
     "espn_401880684": {
@@ -2745,7 +2753,7 @@
       }
     },
     "espn_401880680": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2753,7 +2761,7 @@
       }
     },
     "espn_401880679": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2769,7 +2777,7 @@
       }
     },
     "espn_401880677": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_STONES_1_0"
@@ -2788,7 +2796,7 @@
       }
     },
     "espn_401889116": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
