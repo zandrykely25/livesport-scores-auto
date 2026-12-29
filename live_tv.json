@@ -1,23 +1,4 @@
 {
-  "updated_at": "2026-12-30T01:06:29.724751+03:00",
-  "matches": [
-    {
-      "id": "espn_401879192",
-      "competition": "English Premier League",
-      "status": "90'+1'",
-      "statusType": "live",
-      "home": {
-        "name": "Everton",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "score": 0
-      },
-      "away": {
-        "name": "Manchester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "score": 0
-      },
-      "scorersHome": [],
-      "scorersAway": []
-    }
-  ]
+  "updated_at": "2026-12-30T01:09:29.356021+03:00",
+  "matches": []
 }
