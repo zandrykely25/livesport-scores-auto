@@ -3371,19 +3371,25 @@
       }
     },
     "espn_401879186": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_MARMOUSH_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T22:31:03.302503+03:00"
+        "kickoff_time": "2026-12-29T22:31:03.302503+03:00",
+        "g_MARMOUSH_1_0": "2026-12-29T22:36:28.437949+03:00"
       }
     },
     "espn_401879190": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CALVERT-LEWIN_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2026-12-29T22:33:27.084109+03:00"
+        "kickoff_time": "2026-12-29T22:33:27.084109+03:00",
+        "g_CALVERT-LEWIN_0_1": "2026-12-29T22:36:28.437949+03:00"
       }
     }
   }
