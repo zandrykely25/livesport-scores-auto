@@ -3067,7 +3067,9 @@
     "espn_401880681": {
       "lineup": true,
       "ht": true,
-      "goals": [],
+      "goals": [
+        "g_FIGUEROA_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
         "ht_time": "2026-12-29T23:33:52.168915+03:00",
@@ -3100,7 +3102,8 @@
       "ht": true,
       "goals": [
         "g_KOROMA_0_1",
-        "g_KOROMA_1_1"
+        "g_KOROMA_1_1",
+        "g_SMITH_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-29T22:48:49.220342+03:00",
