@@ -3409,7 +3409,7 @@
       }
     },
     "espn_401879666": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
