@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-12-30T22:57:29.455345+03:00",
+  "updated_at": "2026-12-30T23:01:30.486200+03:00",
   "matches": [
     {
       "id": "espn_401878730",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Brentford",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
         "score": 1
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Jack Rudoni 27'"
+      ],
       "scorersAway": [
         "Jaidon Anthony 5'"
       ]
@@ -24,7 +26,7 @@
     {
       "id": "espn_401879193",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -42,7 +44,7 @@
     {
       "id": "espn_401879191",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -64,7 +66,7 @@
     {
       "id": "espn_401879188",
       "competition": "English Premier League",
-      "status": "28'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Manchester United",
@@ -84,7 +86,7 @@
     {
       "id": "espn_401879187",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Newcastle United",
