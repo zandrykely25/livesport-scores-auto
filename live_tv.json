@@ -1,31 +1,10 @@
 {
-  "updated_at": "2026-12-31T00:27:27.059958+03:00",
+  "updated_at": "2026-12-31T00:33:26.628349+03:00",
   "matches": [
-    {
-      "id": "espn_401879193",
-      "competition": "English Premier League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Crystal Palace",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "score": 0
-      },
-      "away": {
-        "name": "AFC Bournemouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "score": 2
-      },
-      "scorersHome": [],
-      "scorersAway": [
-        "David Brooks 72'",
-        "Justin Kluivert (P) 90'+2'"
-      ]
-    },
     {
       "id": "espn_401879194",
       "competition": "English Premier League",
-      "status": "47'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Aston Villa",
@@ -48,7 +27,7 @@
     {
       "id": "espn_401879189",
       "competition": "English Premier League",
-      "status": "55'",
+      "status": "61'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
