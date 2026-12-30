@@ -1,32 +1,4 @@
 {
-  "updated_at": "2026-12-31T01:15:55.638916+03:00",
-  "matches": [
-    {
-      "id": "espn_401879194",
-      "competition": "English Premier League",
-      "status": "90'+5'",
-      "statusType": "live",
-      "home": {
-        "name": "Aston Villa",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Liverpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": 5
-      },
-      "scorersHome": [
-        "Pau Torres 21'",
-        "John McGinn (P) 26'"
-      ],
-      "scorersAway": [
-        "Trey Nyoni 45'+8'",
-        "Alexis Mac Allister 62'",
-        "Federico Chiesa 71'",
-        "Lewis Koumas 87'",
-        "Florian Wirtz 89'"
-      ]
-    }
-  ]
+  "updated_at": "2026-12-31T01:18:32.082797+03:00",
+  "matches": []
 }
