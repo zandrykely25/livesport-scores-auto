@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T00:06:33.121646+03:00",
+  "updated_at": "2026-12-31T00:09:29.028266+03:00",
   "matches": [
     {
       "id": "espn_401878730",
       "competition": "English Premier League",
-      "status": "76'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401879193",
       "competition": "English Premier League",
-      "status": "73'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -40,12 +40,14 @@
         "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "David Brooks 72'"
+      ]
     },
     {
       "id": "espn_401879191",
       "competition": "English Premier League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -68,7 +70,7 @@
     {
       "id": "espn_401879188",
       "competition": "English Premier League",
-      "status": "78'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Manchester United",
@@ -89,7 +91,7 @@
     {
       "id": "espn_401879187",
       "competition": "English Premier League",
-      "status": "78'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Newcastle United",
@@ -113,7 +115,7 @@
     {
       "id": "espn_401879194",
       "competition": "English Premier League",
-      "status": "45'+5'",
+      "status": "45'+8'",
       "statusType": "live",
       "home": {
         "name": "Aston Villa",
