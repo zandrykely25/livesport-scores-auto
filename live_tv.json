@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T23:33:27.119338+03:00",
+  "updated_at": "2026-12-30T23:36:33.935720+03:00",
   "matches": [
     {
       "id": "espn_401878730",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Coventry City",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
@@ -45,8 +45,8 @@
     {
       "id": "espn_401879191",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "49'",
+      "statusType": "live",
       "home": {
         "name": "Fulham",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
@@ -68,8 +68,8 @@
     {
       "id": "espn_401879188",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "48'",
+      "statusType": "live",
       "home": {
         "name": "Manchester United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -88,8 +88,8 @@
     {
       "id": "espn_401879187",
       "competition": "English Premier League",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "47'",
+      "statusType": "live",
       "home": {
         "name": "Newcastle United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -109,7 +109,7 @@
     {
       "id": "espn_401879194",
       "competition": "English Premier League",
-      "status": "17'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Aston Villa",
@@ -127,7 +127,7 @@
     {
       "id": "espn_401879189",
       "competition": "English Premier League",
-      "status": "18'",
+      "status": "22'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
