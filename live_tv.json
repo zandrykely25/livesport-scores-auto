@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T22:54:30.391876+03:00",
+  "updated_at": "2026-12-30T22:57:29.455345+03:00",
   "matches": [
     {
       "id": "espn_401878730",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401879193",
       "competition": "English Premier League",
-      "status": "25'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401879191",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -64,7 +64,7 @@
     {
       "id": "espn_401879188",
       "competition": "English Premier League",
-      "status": "25'",
+      "status": "28'",
       "statusType": "live",
       "home": {
         "name": "Manchester United",
@@ -84,7 +84,7 @@
     {
       "id": "espn_401879187",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Newcastle United",
