@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T23:42:28.533645+03:00",
+  "updated_at": "2026-12-30T23:45:53.192944+03:00",
   "matches": [
     {
       "id": "espn_401878730",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Coventry City",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401879193",
       "competition": "English Premier League",
-      "status": "49'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Crystal Palace",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401879191",
       "competition": "English Premier League",
-      "status": "54'",
+      "status": "58'",
       "statusType": "live",
       "home": {
         "name": "Fulham",
@@ -68,7 +68,7 @@
     {
       "id": "espn_401879188",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "57'",
       "statusType": "live",
       "home": {
         "name": "Manchester United",
@@ -88,7 +88,7 @@
     {
       "id": "espn_401879187",
       "competition": "English Premier League",
-      "status": "53'",
+      "status": "56'",
       "statusType": "live",
       "home": {
         "name": "Newcastle United",
@@ -111,7 +111,7 @@
     {
       "id": "espn_401879194",
       "competition": "English Premier League",
-      "status": "26'",
+      "status": "30'",
       "statusType": "live",
       "home": {
         "name": "Aston Villa",
@@ -132,7 +132,7 @@
     {
       "id": "espn_401879189",
       "competition": "English Premier League",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Ipswich Town",
