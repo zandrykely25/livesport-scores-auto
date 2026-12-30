@@ -3112,11 +3112,15 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_BASSEY_1_0"
+        "g_BASSEY_1_0",
+        "g_BASSEY_1_1",
+        "g_HINCAPIÉ_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-30T22:33:27.840703+03:00",
-        "g_BASSEY_1_0": "2026-12-30T22:45:51.587452+03:00"
+        "g_BASSEY_1_0": "2026-12-30T22:45:51.587452+03:00",
+        "g_BASSEY_1_1": "2026-12-30T22:51:51.678192+03:00",
+        "g_HINCAPIÉ_1_1": "2026-12-30T22:51:51.678192+03:00"
       }
     },
     "espn_401879188": {
@@ -3134,15 +3138,17 @@
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_BARNES_1_0"
+        "g_BARNES_1_0",
+        "g_BARNES_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2026-12-30T22:33:27.840703+03:00",
-        "g_BARNES_1_0": "2026-12-30T22:42:32.533310+03:00"
+        "g_BARNES_1_0": "2026-12-30T22:42:32.533310+03:00",
+        "g_BARNES_2_0": "2026-12-30T22:51:51.678192+03:00"
       }
     },
     "espn_401878296": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3158,7 +3164,7 @@
       }
     },
     "espn_401878294": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3166,7 +3172,7 @@
       }
     },
     "espn_401878293": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
