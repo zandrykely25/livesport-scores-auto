@@ -2822,20 +2822,27 @@
     "espn_401880674": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_FONDOP-TALOM_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2027-01-01T18:01:08.526623+03:00"
+        "kickoff_time": "2027-01-01T18:01:08.526623+03:00",
+        "g_FONDOP-TALOM_0_1": "2027-01-01T18:33:21.385656+03:00"
       }
     },
     "espn_401880672": {
       "lineup": true,
       "ht": false,
       "goals": [
-        "g_FAULKNER_0_1"
+        "g_FAULKNER_0_1",
+        "g_FAULKNER_0_2",
+        "g_WHITAKER_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-01T18:01:08.526623+03:00",
-        "g_FAULKNER_0_1": "2027-01-01T18:15:42.694196+03:00"
+        "g_FAULKNER_0_1": "2027-01-01T18:15:42.694196+03:00",
+        "g_FAULKNER_0_2": "2027-01-01T18:33:21.385656+03:00",
+        "g_WHITAKER_0_2": "2027-01-01T18:33:21.385656+03:00"
       }
     },
     "espn_401880669": {
@@ -2969,7 +2976,9 @@
     "espn_401880014": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_JAKOBSEN_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2027-01-01T18:03:52.547115+03:00",
         "g_JAKOBSEN_0_0": "2027-01-01T18:27:46.617932+03:00",
