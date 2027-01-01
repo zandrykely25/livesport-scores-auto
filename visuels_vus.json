@@ -3384,7 +3384,7 @@
       }
     },
     "espn_401892108": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_FRASER_0_1"
