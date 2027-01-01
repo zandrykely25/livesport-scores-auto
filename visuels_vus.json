@@ -3348,11 +3348,14 @@
       }
     },
     "espn_401900845": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_BATSHUAYI_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2027-01-01T15:51:19.633578+03:00"
+        "kickoff_time": "2027-01-01T15:51:19.633578+03:00",
+        "g_BATSHUAYI_1_0": "2027-01-01T15:57:23.794920+03:00"
       }
     }
   }
