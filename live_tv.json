@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T00:39:25.014260+03:00",
+  "updated_at": "2027-01-02T00:42:25.167051+03:00",
   "matches": [
     {
       "id": "espn_401879182",
       "competition": "English Premier League",
-      "status": "79'",
+      "status": "82'",
       "statusType": "live",
       "home": {
         "name": "Leeds United",
@@ -14,14 +14,16 @@
       "away": {
         "name": "Everton",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Noah Okafor 9'",
         "Sean Longstaff 24'",
         "Dominic Calvert-Lewin 45'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Charly Alcaraz 80'"
+      ]
     }
   ]
 }
