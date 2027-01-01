@@ -2759,7 +2759,7 @@
     },
     "espn_401880562": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CHAIR_0_1"
       ],
@@ -2853,7 +2853,7 @@
     },
     "espn_401880672": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FAULKNER_0_1",
         "g_FAULKNER_0_2",
@@ -2875,7 +2875,7 @@
     },
     "espn_401880669": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_COUGHLAN_0_1"
       ],
@@ -2983,7 +2983,7 @@
     },
     "espn_401879657": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_VIPOTNIK_1_0",
         "g_VIPOTNIK_2_0",
@@ -2992,7 +2992,9 @@
         "g_IORPENDA_2_1",
         "g_GRANT_2_1",
         "g_VIPOTNIK_3_1",
-        "g_IORPENDA_3_1"
+        "g_IORPENDA_3_1",
+        "g_GRANT_3_1",
+        "g_JI-SUNG_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-01T18:03:52.547115+03:00",
@@ -3005,12 +3007,13 @@
         "g_VIPOTNIK_3_1": "2027-01-01T18:51:41.415993+03:00",
         "g_IORPENDA_3_1": "2027-01-01T18:51:41.415993+03:00",
         "g_GRANT_3_1": "2027-01-01T18:51:41.415993+03:00",
-        "ht_time": "2027-01-01T18:54:24.904118+03:00"
+        "ht_time": "2027-01-01T18:54:24.904118+03:00",
+        "g_JI-SUNG_3_1": "2027-01-01T18:57:25.057027+03:00"
       }
     },
     "espn_401880024": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SMYTH_0_1",
         "g_SMYTH_1_1",
@@ -3040,7 +3043,8 @@
         "g_YATES_1_1": "2027-01-01T18:48:27.653462+03:00",
         "g_BYRNE_1_1": "2027-01-01T18:48:27.653462+03:00",
         "g_YATES_2_1": "2027-01-01T18:54:24.904118+03:00",
-        "g_BYRNE_2_1": "2027-01-01T18:54:24.904118+03:00"
+        "g_BYRNE_2_1": "2027-01-01T18:54:24.904118+03:00",
+        "g_COLLINS_2_1": "2027-01-01T18:57:25.057027+03:00"
       }
     },
     "espn_401880020": {
@@ -3063,7 +3067,7 @@
     },
     "espn_401880014": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_JAKOBSEN_0_1"
       ],
@@ -3076,7 +3080,7 @@
     },
     "espn_401880671": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_DIBLEY-DIAS_1_0"
       ],
@@ -3100,7 +3104,7 @@
     },
     "espn_401880015": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_SAYDEE_1_0"
       ],
