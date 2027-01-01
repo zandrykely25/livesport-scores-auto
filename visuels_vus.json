@@ -3281,7 +3281,7 @@
       }
     },
     "espn_401879663": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_AYEW_0_1"
