@@ -27,36 +27,6 @@
     "2027-01-01"
   ],
   "matchs": {
-    "espn_401889126": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_WHITMORE_0_1",
-        "g_WHITMORE_1_1",
-        "g_MILLS_1_1",
-        "g_WHITMORE_2_1",
-        "g_MILLS_2_1",
-        "g_WAKELING_2_1",
-        "g_WHITMORE_3_1",
-        "g_MILLS_3_1",
-        "g_WAKELING_3_1",
-        "g_JOHNSON_3_1"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-26T18:03:32.735340+03:00",
-        "g_WHITMORE_0_1": "2026-12-26T18:18:29.814608+03:00",
-        "g_WHITMORE_1_1": "2026-12-26T18:27:31.939498+03:00",
-        "g_MILLS_1_1": "2026-12-26T18:27:31.939498+03:00",
-        "g_WHITMORE_2_1": "2026-12-26T18:39:27.425738+03:00",
-        "g_MILLS_2_1": "2026-12-26T18:39:27.425738+03:00",
-        "g_WAKELING_2_1": "2026-12-26T18:39:27.425738+03:00",
-        "ht_time": "2026-12-26T18:48:37.374638+03:00",
-        "g_WHITMORE_3_1": "2026-12-26T19:18:31.143633+03:00",
-        "g_MILLS_3_1": "2026-12-26T19:18:31.143633+03:00",
-        "g_WAKELING_3_1": "2026-12-26T19:18:31.143633+03:00",
-        "g_JOHNSON_3_1": "2026-12-26T19:18:31.143633+03:00"
-      }
-    },
     "espn_401889411": {
       "lineup": true,
       "ht": true,
@@ -2742,18 +2712,22 @@
       "goals": [
         "g_GALENO_0_1",
         "g_GALENO_1_1",
-        "g_KINTEH_1_1"
+        "g_KINTEH_1_1",
+        "g_GALENO_1_2",
+        "g_KINTEH_1_2"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-01T17:01:06.199723+03:00",
         "g_GALENO_0_1": "2027-01-01T17:09:23.628318+03:00",
         "g_GALENO_1_1": "2027-01-01T17:48:25.642201+03:00",
         "g_KINTEH_1_1": "2027-01-01T17:48:25.642201+03:00",
-        "ht_time": "2027-01-01T17:51:24.999793+03:00"
+        "ht_time": "2027-01-01T17:51:24.999793+03:00",
+        "g_GALENO_1_2": "2027-01-01T18:06:25.528388+03:00",
+        "g_KINTEH_1_2": "2027-01-01T18:06:25.528388+03:00"
       }
     },
     "espn_401879664": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_CASTELLANOS_0_1"
@@ -2764,7 +2738,7 @@
       }
     },
     "espn_401879658": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2772,7 +2746,7 @@
       }
     },
     "espn_401880562": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [
         "g_CHAIR_0_1"
@@ -2783,7 +2757,7 @@
       }
     },
     "espn_401880563": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2791,7 +2765,7 @@
       }
     },
     "espn_401880564": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2799,7 +2773,7 @@
       }
     },
     "espn_401880025": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2807,7 +2781,7 @@
       }
     },
     "espn_401880022": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2815,7 +2789,7 @@
       }
     },
     "espn_401880017": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2823,7 +2797,7 @@
       }
     },
     "espn_401880676": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2831,7 +2805,7 @@
       }
     },
     "espn_401880674": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2839,7 +2813,7 @@
       }
     },
     "espn_401880672": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2847,7 +2821,7 @@
       }
     },
     "espn_401880669": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2855,7 +2829,7 @@
       }
     },
     "espn_401880668": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2863,7 +2837,7 @@
       }
     },
     "espn_401880666": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2911,7 +2885,7 @@
       }
     },
     "espn_401880024": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2927,7 +2901,7 @@
       }
     },
     "espn_401880020": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2961,9 +2935,20 @@
     "espn_401880665": {
       "lineup": false,
       "ht": false,
+      "goals": [
+        "g_BOYES_1_0"
+      ],
+      "seen_at": {
+        "kickoff_time": "2027-01-01T18:03:52.547115+03:00",
+        "g_BOYES_1_0": "2027-01-01T18:06:25.528388+03:00"
+      }
+    },
+    "espn_401880015": {
+      "lineup": false,
+      "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2027-01-01T18:03:52.547115+03:00"
+        "kickoff_time": "2027-01-01T18:06:25.528388+03:00"
       }
     }
   }
