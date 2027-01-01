@@ -2886,7 +2886,8 @@
       "ht": false,
       "goals": [
         "g_MORRIS_1_0",
-        "g_MORRIS_2_0"
+        "g_MORRIS_2_0",
+        "g_CONWAY_2_0"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-01T18:03:52.547115+03:00",
