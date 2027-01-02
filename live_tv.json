@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T17:31:09.467967+03:00",
+  "updated_at": "2027-01-02T17:33:21.631364+03:00",
   "matches": [
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "71'",
+      "status": "73'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
-      "status": "30'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401875042",
       "competition": "Italian Serie A",
-      "status": "29'",
+      "status": "32'",
       "statusType": "live",
       "home": {
         "name": "Torino",
@@ -60,12 +60,14 @@
       "away": {
         "name": "Venezia",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Cesare Casadei 7'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Enrique Perez 29'"
+      ]
     }
   ]
 }
