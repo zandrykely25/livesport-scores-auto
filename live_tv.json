@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:27:22.714717+03:00",
+  "updated_at": "2027-01-02T16:31:14.102744+03:00",
   "matches": [
     {
       "id": "espn_401878728",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "27'",
+      "status": "31'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
