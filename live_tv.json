@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T17:33:21.631364+03:00",
+  "updated_at": "2027-01-02T17:39:44.257055+03:00",
   "matches": [
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "73'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -27,7 +27,7 @@
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
-      "status": "32'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
@@ -50,7 +50,7 @@
     {
       "id": "espn_401875042",
       "competition": "Italian Serie A",
-      "status": "32'",
+      "status": "38'",
       "statusType": "live",
       "home": {
         "name": "Torino",
