@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T16:15:46.750526+03:00",
+  "updated_at": "2027-01-02T16:18:28.114986+03:00",
   "matches": [
     {
       "id": "espn_401878728",
       "competition": "English Premier League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "15'",
+      "status": "18'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -42,7 +42,7 @@
     {
       "id": "espn_401875057",
       "competition": "Italian Serie A",
-      "status": "86'",
+      "status": "89'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
