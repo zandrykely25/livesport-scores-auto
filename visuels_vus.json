@@ -3285,19 +3285,25 @@
       }
     },
     "espn_401875014": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_PELLEGRINO_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2027-01-02T17:03:21.454518+03:00"
+        "kickoff_time": "2027-01-02T17:03:21.454518+03:00",
+        "g_PELLEGRINO_1_0": "2027-01-02T17:09:24.555692+03:00"
       }
     },
     "espn_401875042": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CASADEI_1_0"
+      ],
       "seen_at": {
-        "kickoff_time": "2027-01-02T17:03:21.454518+03:00"
+        "kickoff_time": "2027-01-02T17:03:21.454518+03:00",
+        "g_CASADEI_1_0": "2027-01-02T17:09:24.555692+03:00"
       }
     }
   }
