@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T14:54:24.365546+03:00",
+  "updated_at": "2027-01-02T14:57:23.351551+03:00",
   "matches": [
     {
       "id": "espn_401875057",
       "competition": "Italian Serie A",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
@@ -14,10 +14,12 @@
       "away": {
         "name": "Genoa",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [],
-      "scorersAway": []
+      "scorersAway": [
+        "Djibril Sow 24'"
+      ]
     }
   ]
 }
