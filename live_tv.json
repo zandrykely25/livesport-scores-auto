@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T15:54:31.048688+03:00",
+  "updated_at": "2027-01-02T15:57:23.359560+03:00",
   "matches": [
     {
       "id": "espn_401878728",
       "competition": "English Premier League",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401875057",
       "competition": "Italian Serie A",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
