@@ -1,31 +1,10 @@
 {
-  "updated_at": "2027-01-02T19:51:25.493247+03:00",
+  "updated_at": "2027-01-02T19:54:26.933396+03:00",
   "matches": [
-    {
-      "id": "espn_401879185",
-      "competition": "English Premier League",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Arsenal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Ipswich Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-        "score": 0
-      },
-      "scorersHome": [
-        "Martin Ødegaard 54'",
-        "Martin Ødegaard 83'"
-      ],
-      "scorersAway": []
-    },
     {
       "id": "espn_401879184",
       "competition": "English Premier League",
-      "status": "90'+3'",
+      "status": "90'+7'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -50,32 +29,9 @@
       ]
     },
     {
-      "id": "espn_401879181",
-      "competition": "English Premier League",
-      "status": "90'+5'",
-      "statusType": "live",
-      "home": {
-        "name": "Liverpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Coventry City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Trey Nyoni 69'",
-        "Alexis Mac Allister 90'+1'"
-      ],
-      "scorersAway": [
-        "Victor Torp 42'"
-      ]
-    },
-    {
       "id": "espn_401879179",
       "competition": "English Premier League",
-      "status": "90'+3'",
+      "status": "90'+6'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -95,7 +51,7 @@
     {
       "id": "espn_401879178",
       "competition": "English Premier League",
-      "status": "90'+2'",
+      "status": "90'+5'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -133,7 +89,7 @@
     {
       "id": "espn_401882753",
       "competition": "Spanish LALIGA",
-      "status": "77'",
+      "status": "80'",
       "statusType": "live",
       "home": {
         "name": "Levante",
