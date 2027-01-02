@@ -1,28 +1,30 @@
 {
-  "updated_at": "2027-01-02T20:21:24.936819+03:00",
+  "updated_at": "2027-01-02T20:24:37.162112+03:00",
   "matches": [
     {
       "id": "espn_401876367",
       "competition": "French Ligue 1",
-      "status": "63'",
+      "status": "66'",
       "statusType": "live",
       "home": {
         "name": "Brest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-        "score": 0
+        "score": 1
       },
       "away": {
         "name": "Marseille",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
         "score": 0
       },
-      "scorersHome": [],
+      "scorersHome": [
+        "Ludovic Ajorque 65'"
+      ],
       "scorersAway": []
     },
     {
       "id": "espn_401875076",
       "competition": "Italian Serie A",
-      "status": "20'",
+      "status": "23'",
       "statusType": "live",
       "home": {
         "name": "AS Roma",
