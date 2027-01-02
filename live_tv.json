@@ -1,36 +1,10 @@
 {
-  "updated_at": "2027-01-02T17:24:32.858457+03:00",
+  "updated_at": "2027-01-02T17:27:23.754197+03:00",
   "matches": [
-    {
-      "id": "espn_401878728",
-      "competition": "English Premier League",
-      "status": "90'+7'",
-      "statusType": "live",
-      "home": {
-        "name": "Brighton & Hove Albion",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 4
-      },
-      "away": {
-        "name": "Manchester United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Maxim De Cuyper 9'",
-        "Jack Hinshelwood 49'",
-        "Diego Gómez 69'",
-        "Pascal Gross 82'"
-      ],
-      "scorersAway": [
-        "Pascal Struijk (CSC) 47'",
-        "Bryan Mbeumo 51'"
-      ]
-    },
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "64'",
+      "status": "67'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -52,7 +26,7 @@
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
@@ -62,18 +36,20 @@
       "away": {
         "name": "Lazio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "score": 0
+        "score": 1
       },
       "scorersHome": [
         "Mateo Pellegrino 5'",
         "Wilfried Gnonto 12'"
       ],
-      "scorersAway": []
+      "scorersAway": [
+        "Davide Frattesi 24'"
+      ]
     },
     {
       "id": "espn_401875042",
       "competition": "Italian Serie A",
-      "status": "23'",
+      "status": "26'",
       "statusType": "live",
       "home": {
         "name": "Torino",
