@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:24:25.535461+03:00",
+  "updated_at": "2027-01-02T16:27:22.714717+03:00",
   "matches": [
     {
       "id": "espn_401878728",
@@ -24,7 +24,7 @@
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "24'",
+      "status": "27'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
@@ -39,29 +39,6 @@
       "scorersHome": [],
       "scorersAway": [
         "Julián Álvarez 21'"
-      ]
-    },
-    {
-      "id": "espn_401875057",
-      "competition": "Italian Serie A",
-      "status": "90'+5'",
-      "statusType": "live",
-      "home": {
-        "name": "Cagliari",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Genoa",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Alessandro Sugamele 28'",
-        "Alessandro Sugamele 47'"
-      ],
-      "scorersAway": [
-        "Djibril Sow 24'"
       ]
     }
   ]
