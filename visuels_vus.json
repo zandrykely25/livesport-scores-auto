@@ -28,72 +28,6 @@
     "2027-01-02"
   ],
   "matchs": {
-    "espn_401889117": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_CARTER_1_0",
-        "g_HARRIES_1_0",
-        "g_CARTER_1_1",
-        "g_HARRIES_1_1",
-        "g_CARTER_1_2",
-        "g_HARRIES_1_2",
-        "g_AUSTIN_1_2",
-        "g_CARTER_1_3",
-        "g_HARRIES_1_3",
-        "g_AUSTIN_1_3",
-        "g_HALL_1_3",
-        "g_CARTER_1_5",
-        "g_HARRIES_1_5",
-        "g_AUSTIN_1_5",
-        "g_HALL_1_5",
-        "g_STEWART_1_5",
-        "g_CARTER_2_5",
-        "g_HARRIES_2_5",
-        "g_AUSTIN_2_5",
-        "g_HALL_2_5",
-        "g_STEWART_2_5",
-        "g_CULLINANE-LIBURD_2_5",
-        "g_CARTER_2_6",
-        "g_HARRIES_2_6",
-        "g_AUSTIN_2_6",
-        "g_HALL_2_6",
-        "g_STEWART_2_6",
-        "g_CULLINANE-LIBURD_2_6"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-28T18:03:29.958098+03:00",
-        "g_CARTER_1_0": "2026-12-28T18:27:31.939920+03:00",
-        "g_HARRIES_1_0": "2026-12-28T18:27:31.939920+03:00",
-        "g_CARTER_1_1": "2026-12-28T18:31:05.804133+03:00",
-        "g_HARRIES_1_1": "2026-12-28T18:31:05.804133+03:00",
-        "g_CARTER_1_2": "2026-12-28T18:46:18.876035+03:00",
-        "g_HARRIES_1_2": "2026-12-28T18:46:18.876035+03:00",
-        "g_AUSTIN_1_2": "2026-12-28T18:46:18.876035+03:00",
-        "g_CARTER_1_3": "2026-12-28T18:48:27.808235+03:00",
-        "g_HARRIES_1_3": "2026-12-28T18:48:27.808235+03:00",
-        "g_AUSTIN_1_3": "2026-12-28T18:48:27.808235+03:00",
-        "ht_time": "2026-12-28T18:51:30.317075+03:00",
-        "g_HALL_1_3": "2026-12-28T18:54:36.391161+03:00",
-        "g_CARTER_1_5": "2026-12-28T19:21:34.909454+03:00",
-        "g_HARRIES_1_5": "2026-12-28T19:21:34.909454+03:00",
-        "g_AUSTIN_1_5": "2026-12-28T19:21:34.909454+03:00",
-        "g_HALL_1_5": "2026-12-28T19:21:34.909454+03:00",
-        "g_STEWART_1_5": "2026-12-28T19:21:34.909454+03:00",
-        "g_CARTER_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_HARRIES_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_AUSTIN_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_HALL_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_STEWART_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_CULLINANE-LIBURD_2_5": "2026-12-28T19:48:29.674186+03:00",
-        "g_CARTER_2_6": "2026-12-28T19:56:06.090064+03:00",
-        "g_HARRIES_2_6": "2026-12-28T19:56:06.090064+03:00",
-        "g_AUSTIN_2_6": "2026-12-28T19:56:06.090064+03:00",
-        "g_HALL_2_6": "2026-12-28T19:56:06.090064+03:00",
-        "g_STEWART_2_6": "2026-12-28T19:56:06.090064+03:00",
-        "g_CULLINANE-LIBURD_2_6": "2026-12-28T19:56:06.090064+03:00"
-      }
-    },
     "espn_401889115": {
       "lineup": true,
       "ht": true,
@@ -2845,7 +2779,11 @@
         "g_MENDY_1_0",
         "g_BONGONDA_2_1",
         "g_MENDY_2_1",
-        "g_MENSAH_2_1"
+        "g_MENSAH_2_1",
+        "g_BONGONDA_3_1",
+        "g_MENDY_3_1",
+        "g_MENSAH_3_1",
+        "g_FLÁVIO_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T16:30:56.986304+03:00",
@@ -2854,7 +2792,11 @@
         "g_MENDY_1_0": "2027-01-02T17:48:23.482774+03:00",
         "g_BONGONDA_2_1": "2027-01-02T17:51:22.238429+03:00",
         "g_MENDY_2_1": "2027-01-02T17:51:22.238429+03:00",
-        "g_MENSAH_2_1": "2027-01-02T17:54:26.246239+03:00"
+        "g_MENSAH_2_1": "2027-01-02T17:54:26.246239+03:00",
+        "g_BONGONDA_3_1": "2027-01-02T18:06:50.521818+03:00",
+        "g_MENDY_3_1": "2027-01-02T18:06:50.521818+03:00",
+        "g_MENSAH_3_1": "2027-01-02T18:06:50.521818+03:00",
+        "g_FLÁVIO_3_1": "2027-01-02T18:06:50.521818+03:00"
       }
     },
     "espn_401875014": {
@@ -2896,7 +2838,7 @@
       }
     },
     "espn_401879185": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2904,7 +2846,7 @@
       }
     },
     "espn_401879184": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2912,7 +2854,7 @@
       }
     },
     "espn_401879181": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2920,7 +2862,7 @@
       }
     },
     "espn_401879179": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2928,7 +2870,7 @@
       }
     },
     "espn_401880019": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2936,7 +2878,7 @@
       }
     },
     "espn_401880673": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2944,7 +2886,7 @@
       }
     },
     "espn_401889107": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2952,15 +2894,18 @@
       }
     },
     "espn_401889106": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_LOWES_0_1"
+      ],
       "seen_at": {
-        "kickoff_time": "2027-01-02T18:01:35.240085+03:00"
+        "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
+        "g_LOWES_0_1": "2027-01-02T18:06:50.521818+03:00"
       }
     },
     "espn_401878495": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2976,7 +2921,7 @@
       }
     },
     "espn_401878289": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -2984,7 +2929,7 @@
       }
     },
     "espn_401878288": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3008,7 +2953,7 @@
       }
     },
     "espn_401880016": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3016,7 +2961,7 @@
       }
     },
     "espn_401880670": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3024,7 +2969,7 @@
       }
     },
     "espn_401889113": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3048,7 +2993,7 @@
       }
     },
     "espn_401889109": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3056,7 +3001,7 @@
       }
     },
     "espn_401889104": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3064,7 +3009,7 @@
       }
     },
     "espn_401889103": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3076,7 +3021,8 @@
       "ht": false,
       "goals": [],
       "seen_at": {
-        "kickoff_time": "2027-01-02T18:03:21.153808+03:00"
+        "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
+        "g_OAKLEY_1_0": "2027-01-02T18:06:50.521818+03:00"
       }
     },
     "espn_401878492": {
@@ -3085,6 +3031,14 @@
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00"
+      }
+    },
+    "espn_401889112": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2027-01-02T18:06:50.521818+03:00"
       }
     }
   }
