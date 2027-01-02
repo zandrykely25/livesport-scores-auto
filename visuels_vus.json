@@ -2790,7 +2790,8 @@
         "g_PELLEGRINO_5_2",
         "g_GNONTO_5_2",
         "g_FRATTESI_5_2",
-        "g_NDOUR_5_2"
+        "g_NDOUR_5_2",
+        "g_TAYLOR_5_2"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T17:03:21.454518+03:00",
@@ -2826,7 +2827,8 @@
         "g_CASADEI_1_1",
         "g_PEREZ_1_1",
         "g_CASADEI_2_1",
-        "g_PEREZ_2_1"
+        "g_PEREZ_2_1",
+        "g_ADAMS_2_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T17:03:21.454518+03:00",
@@ -2905,7 +2907,7 @@
     },
     "espn_401880673": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
@@ -2914,7 +2916,7 @@
     },
     "espn_401889107": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_CURLEY_0_1",
         "g_CURLEY_0_2",
@@ -2967,7 +2969,7 @@
     },
     "espn_401878495": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_STEWART_1_0",
         "g_STEWART_1_1",
@@ -2983,7 +2985,7 @@
     },
     "espn_401879178": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -2992,7 +2994,7 @@
     },
     "espn_401878289": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KLIDJE_0_1"
       ],
@@ -3004,7 +3006,7 @@
     },
     "espn_401878288": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ALTENA_1_0",
         "g_MANTL_1_0"
@@ -3018,7 +3020,7 @@
     },
     "espn_401878287": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3027,7 +3029,7 @@
     },
     "espn_401880021": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3036,7 +3038,7 @@
     },
     "espn_401880016": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3045,7 +3047,7 @@
     },
     "espn_401880670": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3084,7 +3086,8 @@
         "g_SBARRA_2_1",
         "g_KELLY_3_1",
         "g_AJIBOYE_3_1",
-        "g_SBARRA_3_1"
+        "g_SBARRA_3_1",
+        "g_TIENSIA_3_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3103,7 +3106,7 @@
     },
     "espn_401889109": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
