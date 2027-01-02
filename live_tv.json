@@ -1,29 +1,6 @@
 {
-  "updated_at": "2027-01-02T17:54:25.291808+03:00",
+  "updated_at": "2027-01-02T17:57:21.766267+03:00",
   "matches": [
-    {
-      "id": "espn_401882750",
-      "competition": "Spanish LALIGA",
-      "status": "90'+4'",
-      "statusType": "live",
-      "home": {
-        "name": "Rayo Vallecano",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "score": 1
-      },
-      "away": {
-        "name": "Atlético Madrid",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Álvaro García 45'"
-      ],
-      "scorersAway": [
-        "Julián Álvarez 21'",
-        "Giuliano Simeone 68'"
-      ]
-    },
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
