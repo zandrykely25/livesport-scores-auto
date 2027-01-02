@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T16:39:20.867219+03:00",
+  "updated_at": "2027-01-02T16:42:27.237652+03:00",
   "matches": [
     {
       "id": "espn_401878728",
       "competition": "English Premier League",
-      "status": "51'",
+      "status": "55'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -14,7 +14,7 @@
       "away": {
         "name": "Manchester United",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Maxim De Cuyper 9'",
@@ -28,7 +28,7 @@
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "39'",
+      "status": "42'",
       "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
