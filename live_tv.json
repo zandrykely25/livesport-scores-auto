@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:54:29.099335+03:00",
+  "updated_at": "2027-01-02T18:57:22.151298+03:00",
   "matches": [
     {
       "id": "espn_401879185",
@@ -101,7 +101,7 @@
     {
       "id": "espn_401882753",
       "competition": "Spanish LALIGA",
-      "status": "38'",
+      "status": "41'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -115,56 +115,6 @@
       },
       "scorersHome": [],
       "scorersAway": []
-    },
-    {
-      "id": "espn_401875014",
-      "competition": "Italian Serie A",
-      "status": "90'+2'",
-      "statusType": "live",
-      "home": {
-        "name": "Fiorentina",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-        "score": 5
-      },
-      "away": {
-        "name": "Lazio",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "score": 2
-      },
-      "scorersHome": [
-        "Mateo Pellegrino 5'",
-        "Wilfried Gnonto 12'",
-        "Mateo Pellegrino 49'",
-        "Mateo Pellegrino 53'",
-        "Cher Ndour 64'"
-      ],
-      "scorersAway": [
-        "Davide Frattesi 24'",
-        "Kenneth Taylor (P) 84'"
-      ]
-    },
-    {
-      "id": "espn_401875042",
-      "competition": "Italian Serie A",
-      "status": "90'+3'",
-      "statusType": "live",
-      "home": {
-        "name": "Torino",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "score": 2
-      },
-      "away": {
-        "name": "Venezia",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-        "score": 1
-      },
-      "scorersHome": [
-        "Cesare Casadei 7'",
-        "Ché Adams 86'"
-      ],
-      "scorersAway": [
-        "Enrique Perez 29'"
-      ]
     }
   ]
 }
