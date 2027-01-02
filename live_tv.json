@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T19:06:27.268099+03:00",
+  "updated_at": "2027-01-02T19:09:23.784911+03:00",
   "matches": [
     {
       "id": "espn_401879185",
       "competition": "English Premier League",
-      "status": "49'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879184",
       "competition": "English Premier League",
-      "status": "48'",
+      "status": "52'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -45,7 +45,7 @@
     {
       "id": "espn_401879181",
       "competition": "English Premier League",
-      "status": "50'",
+      "status": "53'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -65,7 +65,7 @@
     {
       "id": "espn_401879179",
       "competition": "English Premier League",
-      "status": "48'",
+      "status": "51'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401879178",
       "competition": "English Premier League",
-      "status": "47'",
+      "status": "50'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -101,7 +101,7 @@
     {
       "id": "espn_401876367",
       "competition": "French Ligue 1",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Brest",
