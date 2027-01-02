@@ -2895,7 +2895,7 @@
     },
     "espn_401880019": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_PEPPLE_1_0"
       ],
@@ -2938,7 +2938,7 @@
     },
     "espn_401889106": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_LOWES_0_1",
         "g_LOWES_1_1",
@@ -3056,18 +3056,23 @@
     },
     "espn_401889113": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
-        "g_ALLEN-HADLEY_1_0"
+        "g_ALLEN-HADLEY_1_0",
+        "g_ALLEN-HADLEY_1_1",
+        "g_RUSH_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
-        "g_ALLEN-HADLEY_1_0": "2027-01-02T18:33:26.982285+03:00"
+        "g_ALLEN-HADLEY_1_0": "2027-01-02T18:33:26.982285+03:00",
+        "g_ALLEN-HADLEY_1_1": "2027-01-02T18:57:21.983729+03:00",
+        "g_RUSH_1_1": "2027-01-02T18:57:21.983729+03:00",
+        "ht_time": "2027-01-02T18:57:21.983729+03:00"
       }
     },
     "espn_401889111": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
@@ -3076,7 +3081,7 @@
     },
     "espn_401889110": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_KELLY_1_0",
         "g_KELLY_2_0",
@@ -3115,7 +3120,7 @@
     },
     "espn_401889104": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_ADARKWA_1_0",
         "g_ADARKWA_2_0",
@@ -3131,7 +3136,7 @@
     },
     "espn_401889103": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_AGUIAR_1_0"
       ],
@@ -3143,7 +3148,7 @@
     },
     "espn_401878493": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_OAKLEY_1_0"
       ],
@@ -3155,7 +3160,7 @@
     },
     "espn_401878492": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_FITZPATRICK_0_1",
         "g_FITZPATRICK_1_1",
@@ -3171,7 +3176,7 @@
     },
     "espn_401889112": {
       "lineup": true,
-      "ht": false,
+      "ht": true,
       "goals": [
         "g_POWELL_0_1",
         "g_POWELL_1_1",
