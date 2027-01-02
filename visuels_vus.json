@@ -2871,7 +2871,9 @@
     "espn_401889107": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_CURLEY_0_1"
+      ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
         "g_CURLEY_0_1": "2027-01-02T18:18:49.154200+03:00"
@@ -2884,7 +2886,9 @@
         "g_LOWES_0_1",
         "g_LOWES_1_1",
         "g_LOWES_2_2",
-        "g_CARSON_2_2"
+        "g_CARSON_2_2",
+        "g_MCCALMONT_2_2",
+        "g_DONNELLY_2_2"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
@@ -2893,7 +2897,8 @@
         "g_CARSON_1_1": "2027-01-02T18:15:39.807845+03:00",
         "g_LOWES_2_2": "2027-01-02T18:18:49.154200+03:00",
         "g_CARSON_2_2": "2027-01-02T18:18:49.154200+03:00",
-        "g_MCCALMONT_2_2": "2027-01-02T18:18:49.154200+03:00"
+        "g_MCCALMONT_2_2": "2027-01-02T18:18:49.154200+03:00",
+        "g_DONNELLY_2_2": "2027-01-02T18:21:22.034509+03:00"
       }
     },
     "espn_401878495": {
@@ -2901,7 +2906,8 @@
       "ht": false,
       "goals": [
         "g_STEWART_1_0",
-        "g_STEWART_1_1"
+        "g_STEWART_1_1",
+        "g_ALADE_1_1"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
@@ -3012,7 +3018,9 @@
     "espn_401889104": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_ADARKWA_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
         "g_ADARKWA_1_0": "2027-01-02T18:15:39.807845+03:00"
@@ -3060,7 +3068,7 @@
       }
     },
     "espn_401882753": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3068,7 +3076,7 @@
       }
     },
     "espn_401883075": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
