@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-02T16:57:22.629344+03:00",
+  "updated_at": "2027-01-02T17:06:25.109095+03:00",
   "matches": [
     {
       "id": "espn_401878728",
       "competition": "English Premier League",
-      "status": "70'",
+      "status": "79'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "score": 2
+        "score": 3
       },
       "away": {
         "name": "Manchester United",
@@ -18,7 +18,8 @@
       },
       "scorersHome": [
         "Maxim De Cuyper 9'",
-        "Jack Hinshelwood 49'"
+        "Jack Hinshelwood 49'",
+        "Diego Gómez 69'"
       ],
       "scorersAway": [
         "Pascal Struijk (CSC) 47'",
@@ -28,8 +29,8 @@
     {
       "id": "espn_401882750",
       "competition": "Spanish LALIGA",
-      "status": "MI-TEMPS",
-      "statusType": "paused",
+      "status": "46'",
+      "statusType": "live",
       "home": {
         "name": "Rayo Vallecano",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -46,6 +47,42 @@
       "scorersAway": [
         "Julián Álvarez 21'"
       ]
+    },
+    {
+      "id": "espn_401875014",
+      "competition": "Italian Serie A",
+      "status": "5'",
+      "statusType": "live",
+      "home": {
+        "name": "Fiorentina",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Lazio",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
+    },
+    {
+      "id": "espn_401875042",
+      "competition": "Italian Serie A",
+      "status": "5'",
+      "statusType": "live",
+      "home": {
+        "name": "Torino",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+        "score": 0
+      },
+      "away": {
+        "name": "Venezia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "score": 0
+      },
+      "scorersHome": [],
+      "scorersAway": []
     }
   ]
 }
