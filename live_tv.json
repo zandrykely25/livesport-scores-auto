@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T18:33:21.666355+03:00",
+  "updated_at": "2027-01-02T18:36:46.957171+03:00",
   "matches": [
     {
       "id": "espn_401879185",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Arsenal",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879184",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -44,7 +44,7 @@
     {
       "id": "espn_401879181",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "37'",
       "statusType": "live",
       "home": {
         "name": "Liverpool",
@@ -62,7 +62,7 @@
     {
       "id": "espn_401879179",
       "competition": "English Premier League",
-      "status": "33'",
+      "status": "36'",
       "statusType": "live",
       "home": {
         "name": "Nottingham Forest",
@@ -80,7 +80,7 @@
     {
       "id": "espn_401879178",
       "competition": "English Premier League",
-      "status": "32'",
+      "status": "35'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -98,7 +98,7 @@
     {
       "id": "espn_401882753",
       "competition": "Spanish LALIGA",
-      "status": "18'",
+      "status": "21'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -116,7 +116,7 @@
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
-      "status": "71'",
+      "status": "74'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
@@ -142,7 +142,7 @@
     {
       "id": "espn_401875042",
       "competition": "Italian Serie A",
-      "status": "72'",
+      "status": "75'",
       "statusType": "live",
       "home": {
         "name": "Torino",
