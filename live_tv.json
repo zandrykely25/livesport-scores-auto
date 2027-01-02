@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T18:45:46.600359+03:00",
+  "updated_at": "2027-01-02T18:48:24.138421+03:00",
   "matches": [
     {
       "id": "espn_401879185",
       "competition": "English Premier League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Arsenal",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
@@ -22,7 +22,7 @@
     {
       "id": "espn_401879184",
       "competition": "English Premier League",
-      "status": "45'",
+      "status": "45'+3'",
       "statusType": "live",
       "home": {
         "name": "Brentford",
@@ -45,8 +45,8 @@
     {
       "id": "espn_401879181",
       "competition": "English Premier League",
-      "status": "45'+1'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Liverpool",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
@@ -65,8 +65,8 @@
     {
       "id": "espn_401879179",
       "competition": "English Premier League",
-      "status": "45'",
-      "statusType": "live",
+      "status": "MI-TEMPS",
+      "statusType": "paused",
       "home": {
         "name": "Nottingham Forest",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -83,7 +83,7 @@
     {
       "id": "espn_401879178",
       "competition": "English Premier League",
-      "status": "44'",
+      "status": "45'+1'",
       "statusType": "live",
       "home": {
         "name": "Sunderland",
@@ -101,7 +101,7 @@
     {
       "id": "espn_401882753",
       "competition": "Spanish LALIGA",
-      "status": "30'",
+      "status": "33'",
       "statusType": "live",
       "home": {
         "name": "Levante",
@@ -119,7 +119,7 @@
     {
       "id": "espn_401875014",
       "competition": "Italian Serie A",
-      "status": "83'",
+      "status": "86'",
       "statusType": "live",
       "home": {
         "name": "Fiorentina",
@@ -129,7 +129,7 @@
       "away": {
         "name": "Lazio",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "score": 1
+        "score": 2
       },
       "scorersHome": [
         "Mateo Pellegrino 5'",
@@ -139,13 +139,14 @@
         "Cher Ndour 64'"
       ],
       "scorersAway": [
-        "Davide Frattesi 24'"
+        "Davide Frattesi 24'",
+        "Kenneth Taylor (P) 84'"
       ]
     },
     {
       "id": "espn_401875042",
       "competition": "Italian Serie A",
-      "status": "84'",
+      "status": "87'",
       "statusType": "live",
       "home": {
         "name": "Torino",
