@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T15:36:30.437785+03:00",
+  "updated_at": "2027-01-02T15:39:20.732177+03:00",
   "matches": [
     {
       "id": "espn_401878728",
       "competition": "English Premier League",
-      "status": "6'",
+      "status": "9'",
       "statusType": "live",
       "home": {
         "name": "Brighton & Hove Albion",
@@ -22,12 +22,12 @@
     {
       "id": "espn_401875057",
       "competition": "Italian Serie A",
-      "status": "47'",
+      "status": "49'",
       "statusType": "live",
       "home": {
         "name": "Cagliari",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-        "score": 1
+        "score": 2
       },
       "away": {
         "name": "Genoa",
@@ -35,7 +35,8 @@
         "score": 1
       },
       "scorersHome": [
-        "Alessandro Sugamele 28'"
+        "Alessandro Sugamele 28'",
+        "Alessandro Sugamele 47'"
       ],
       "scorersAway": [
         "Djibril Sow 24'"
