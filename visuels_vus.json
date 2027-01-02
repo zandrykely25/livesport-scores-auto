@@ -28,32 +28,6 @@
     "2027-01-02"
   ],
   "matchs": {
-    "espn_401892115": {
-      "lineup": true,
-      "ht": true,
-      "goals": [
-        "g_DELBRIDGE_1_0",
-        "g_BAYLISS_1_0",
-        "g_DELBRIDGE_2_0",
-        "g_BAYLISS_2_0",
-        "g_DELBRIDGE_3_0",
-        "g_BAYLISS_3_0",
-        "g_MABIL_3_0",
-        "g_CAPUTO_3_0"
-      ],
-      "seen_at": {
-        "kickoff_time": "2026-12-27T10:01:33.163877+03:00",
-        "g_DELBRIDGE_1_0": "2026-12-27T10:09:25.889612+03:00",
-        "ht_time": "2026-12-27T10:51:25.154456+03:00",
-        "g_BAYLISS_1_0": "2026-12-27T11:09:29.448973+03:00",
-        "g_DELBRIDGE_2_0": "2026-12-27T11:12:27.538561+03:00",
-        "g_BAYLISS_2_0": "2026-12-27T11:12:27.538561+03:00",
-        "g_DELBRIDGE_3_0": "2026-12-27T11:15:50.400125+03:00",
-        "g_BAYLISS_3_0": "2026-12-27T11:15:50.400125+03:00",
-        "g_MABIL_3_0": "2026-12-27T11:15:50.400125+03:00",
-        "g_CAPUTO_3_0": "2026-12-27T11:39:28.167591+03:00"
-      }
-    },
     "espn_401892114": {
       "lineup": true,
       "ht": true,
@@ -3267,7 +3241,7 @@
       }
     },
     "espn_401882750": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3275,7 +3249,7 @@
       }
     },
     "espn_401883077": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
@@ -3283,11 +3257,19 @@
       }
     },
     "espn_401930664": {
-      "lineup": false,
+      "lineup": true,
       "ht": false,
       "goals": [],
       "seen_at": {
         "kickoff_time": "2027-01-02T16:03:21.148684+03:00"
+      }
+    },
+    "espn_401889105": {
+      "lineup": false,
+      "ht": false,
+      "goals": [],
+      "seen_at": {
+        "kickoff_time": "2027-01-02T16:06:58.225906+03:00"
       }
     }
   }
