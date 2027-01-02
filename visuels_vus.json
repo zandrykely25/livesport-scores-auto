@@ -2888,7 +2888,8 @@
       "ht": false,
       "goals": [
         "g_CURLEY_0_1",
-        "g_CURLEY_0_2"
+        "g_CURLEY_0_2",
+        "g_HMAMI_0_2"
       ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:01:35.240085+03:00",
@@ -3062,7 +3063,9 @@
     "espn_401889103": {
       "lineup": true,
       "ht": false,
-      "goals": [],
+      "goals": [
+        "g_AGUIAR_1_0"
+      ],
       "seen_at": {
         "kickoff_time": "2027-01-02T18:03:21.153808+03:00",
         "g_AGUIAR_1_0": "2027-01-02T18:33:26.982285+03:00"
